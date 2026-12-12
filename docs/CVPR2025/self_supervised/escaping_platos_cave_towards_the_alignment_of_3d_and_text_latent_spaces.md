@@ -15,6 +15,10 @@ tags:
 **机构**: École Polytechnique / Sapienza Università di Roma / UT Austin  
 **关键词**: 3D-Text对齐、CCA、子空间投影、跨模态检索  
 
+## 一句话总结
+
+即使三维形状与文本在各自高维空间中看起来不对齐，也可能共享有用的低维结构。本文用典型相关分析投影到共享子空间，并配合局部相似性分析改善零额外训练的跨模态检索；所列实验中，Top-1 相对提升 95%，但绝对表现仍低于需要训练的 ULIP。
+
 ## 研究背景与动机
 
 "柏拉图洞穴"假说在多模态学习中有深刻的隐喻意义：不同模态的模型是否在学习同一个底层现实的不同"投影"？Huh等人(2024)的"Platonic Representation Hypothesis"提出，随着模型规模和数据量的增大，不同模态的表征正在趋向收敛。
@@ -35,15 +39,15 @@ tags:
 
 给定3D编码器 $f_{3D}$ 和文本编码器 $f_{text}$，对配对数据 $\{(x_i^{3D}, x_i^{text})\}_{i=1}^N$ 分别提取特征：
 
-$$Z^{3D} = f_{3D}(X^{3D}) \in \mathbb{R}^{N 	imes d_1}, \quad Z^{text} = f_{text}(X^{text}) \in \mathbb{R}^{N 	imes d_2}$$
+$$Z^{3D} = f_{3D}(X^{3D}) \in \mathbb{R}^{N \times d_1}, \quad Z^{text} = f_{text}(X^{text}) \in \mathbb{R}^{N \times d_2}$$
 
 CCA求解以下优化问题，找到投影方向 $w_1, w_2$ 使得投影后的相关性最大化：
 
-$$\max_{w_1, w_2} 	ext{corr}(Z^{3D} w_1, Z^{text} w_2)$$
+$$\max_{w_1, w_2} \text{corr}(Z^{3D} w_1, Z^{text} w_2)$$
 
-取前 $k$ 个典型相关方向，构成投影矩阵 $W_1 \in \mathbb{R}^{d_1 	imes k}$ 和 $W_2 \in \mathbb{R}^{d_2 	imes k}$。
+取前 $k$ 个典型相关方向，构成投影矩阵 $W_1 \in \mathbb{R}^{d_1 \times k}$ 和 $W_2 \in \mathbb{R}^{d_2 \times k}$。
 
-关键发现：当 $k pprox 50$ 时，子空间内的CKA从全空间的0.12显著提升，表明对齐信息确实集中在少数维度中。
+关键发现：当 $k \approx 50$ 时，子空间内的CKA从全空间的0.12显著提升，表明对齐信息确实集中在少数维度中。
 
 ### Step 2: 子空间内的对齐方法
 
@@ -53,11 +57,11 @@ $$\max_{w_1, w_2} 	ext{corr}(Z^{3D} w_1, Z^{text} w_2)$$
 
 $$\hat{z}^{text} = A \cdot (W_1^T z^{3D}) + b$$
 
-其中 $A \in \mathbb{R}^{k 	imes k}$, $b \in \mathbb{R}^k$。使用MSE损失进行优化。
+其中 $A \in \mathbb{R}^{k \times k}$, $b \in \mathbb{R}^k$。使用MSE损失进行优化。
 
 **LocalCKA对齐**：考虑到全局仿射变换可能不够灵活，LocalCKA在局部邻域内计算CKA并优化：
 
-$$\mathcal{L}_{LocalCKA} = -\sum_i 	ext{CKA}(\mathcal{N}_k(z_i^{3D}), \mathcal{N}_k(z_i^{text}))$$
+$$\mathcal{L}_{LocalCKA} = -\sum_i \text{CKA}(\mathcal{N}_k(z_i^{3D}), \mathcal{N}_k(z_i^{text}))$$
 
 其中 $\mathcal{N}_k(z_i)$ 是样本 $z_i$ 的k近邻集合。
 

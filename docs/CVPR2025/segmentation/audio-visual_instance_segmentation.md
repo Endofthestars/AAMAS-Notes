@@ -11,6 +11,10 @@ code: "https://github.com/ruohaoguo/avis"
 
 # Audio-Visual Instance Segmentation
 
+## 一句话总结
+
+音视实例分割不仅要找出画面中哪些物体在发声，还要用独立掩码区分并跟踪它们。AVISM 以跨模态注意力和声音一致性约束融合视听信号，再用时序模块维持实例身份。在所列对比中，FSLA 为 42.78、HOTA 为 61.73；移除音频后 FSLA 降至 32.14。
+
 ## 研究背景与动机
 
 人类在日常生活中自然地将听觉和视觉信息整合，以定位和识别环境中的声源。例如，听到狗叫声时，我们会自动将注意力聚焦到画面中的狗身上，并精确地感知其轮廓。这种**视听联合感知**能力在机器人导航、视频编辑、自动驾驶等领域具有重要应用价值。
@@ -67,11 +71,11 @@ AVISM (Audio-Visual Instance Segmentation and tracking Model) 由两个核心模
 FLSL 负责在每一帧中定位发声物体：
 
 - **音频特征提取**：使用预训练的 AudioSet 模型提取音频嵌入 $\mathbf{a}_t \in \mathbb{R}^{d}$
-- **视觉特征提取**：使用 ResNet-50 / Swin-T 提取视觉特征图 $\mathbf{V}_t \in \mathbb{R}^{d 	imes H 	imes W}$
+- **视觉特征提取**：使用 ResNet-50 / Swin-T 提取视觉特征图 $\mathbf{V}_t \in \mathbb{R}^{d \times H \times W}$
 - **跨模态注意力**：
 
-$$\mathbf{A}_{t} = 	ext{softmax}\left(rac{\mathbf{a}_t \mathbf{V}_t^T}{\sqrt{d}}
-ight) \mathbf{V}_t$$
+$$\mathbf{A}_{t} = \text{softmax}\left(\frac{\mathbf{a}_t \mathbf{V}_t^T}{\sqrt{d}}
+\right) \mathbf{V}_t$$
 
 - **实例预测**：基于注意力增强的特征，使用 Mask2Former 风格的解码器预测实例掩码和类别
 
@@ -83,7 +87,7 @@ VLST 负责跨帧的实例关联和追踪：
 - **音频一致性约束**：确保同一实例在不同帧中与对应音频的相关性一致
 - **匹配策略**：结合外观相似度和音频相关性的二部图匹配
 
-$$	ext{cost}(i, j) = lpha \cdot 	ext{IoU}(m_i^t, m_j^{t+1}) + eta \cdot \cos(\mathbf{e}_i^t, \mathbf{e}_j^{t+1}) + \gamma \cdot 	ext{audio\_sim}(i, j)$$
+$$\text{cost}(i, j) = \alpha \cdot \text{IoU}(m_i^t, m_j^{t+1}) + \beta \cdot \cos(\mathbf{e}_i^t, \mathbf{e}_j^{t+1}) + \gamma \cdot \text{audio\_sim}(i, j)$$
 
 ### 评估指标
 

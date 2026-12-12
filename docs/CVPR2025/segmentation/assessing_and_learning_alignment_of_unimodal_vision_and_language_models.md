@@ -15,6 +15,10 @@ tags:
 **机构**: Mila / Université de Montréal  
 **关键词**: 视觉语言对齐、对比学习、DINOv2、NV-Embed  
 
+## 一句话总结
+
+SAIL 检验视觉和语言模型各自训练后是否仍能以低开销对齐。它冻结 DINOv2 与 NV-Embed，只训练轻量的门控对齐层，并用邻域一致性分析两种表示的关系。在 Winoground 文本任务上，SAIL 得到 40.25%，对比 CLIP 的 30.5%；这并不意味着它在密集像素任务上也占优。
+
 ## 研究背景与动机
 
 ### 现有痛点
@@ -58,7 +62,7 @@ SAIL的核心思路是在两个冻结的单模态编码器之间插入轻量级�
 
 损失函数形式：
 
-$$\mathcal{L} = -rac{1}{N}\sum_{i=1}^{N}\sum_{j \in P(i)} \log \sigma(s_{ij}) + \sum_{j 
+$$\mathcal{L} = -\frac{1}{N}\sum_{i=1}^{N}\sum_{j \in P(i)} \log \sigma(s_{ij}) + \sum_{j 
 otin P(i)} \log \sigma(-s_{ij})$$
 
 其中 $P(i)$ 是样本 $i$ 的所有正样本集合，$s_{ij}$ 是cosine相似度。
@@ -67,7 +71,7 @@ otin P(i)} \log \sigma(-s_{ij})$$
 
 GLU的核心是门控机制：
 
-$$	ext{GLU}(x) = (W_1 x + b_1) \odot \sigma(W_2 x + b_2)$$
+$$\text{GLU}(x) = (W_1 x + b_1) \odot \sigma(W_2 x + b_2)$$
 
 使用8层GLU而非简单的MLP，是因为门控结构能更好地选择性传递信息，在冻结编码器的约束下实现更灵活的空间变换。每层后接LayerNorm和残差连接。
 

@@ -11,6 +11,10 @@ code: "https://chatgarment.github.io/"
 
 # ChatGarment: Garment Estimation, Generation and Editing via Large Language Models
 
+## 一句话总结
+
+ChatGarment 把三维服装表示成可编辑的参数化代码，让视觉语言模型既能从图像估计版型，也能按自然语言修改。它将服装代码从约 900 个词元压到约 350 个，以缩短生成序列。在 Dress4D 上，Chamfer 距离为 3.12 mm，对比 SewFormer 的 27.06 mm。
+
 ## 研究背景与动机
 
 3D 服装建模在虚拟试衣、数字人、游戏和电影制作中具有重要应用价值。传统的3D服装建模依赖于专业的CAD软件和服装设计师，门槛极高。近年来，基于深度学习的方法尝试从图像直接预测3D服装形状，但面临以下问题：
@@ -40,7 +44,7 @@ code: "https://chatgarment.github.io/"
 | 键名缩写 | 使用短键名替代长键名 | ~100 tokens |
 | 默认值省略 | 省略等于默认值的参数 | ~100 tokens |
 
-总压缩比：$900 	o 350$ tokens（约61%压缩率），同时保持生成质量无损。
+总压缩比：$900 \to 350$ tokens（约61%压缩率），同时保持生成质量无损。
 
 ### LLaVA 微调
 
