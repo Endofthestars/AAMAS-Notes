@@ -11,6 +11,10 @@ code: "https://yihao-meng.github.io/AniDoc_demo"
 
 # AniDoc: Animation Creation Made Easier
 
+## 一句话总结
+
+动画逐帧上色容易出现参考颜色错配和跨帧闪烁。AniDoc 给定彩色参考帧与灰度线稿序列，用显式对应关系引导视频扩散，并用稀疏线稿训练适应实际输入。消融中，加入对应关系引导后 FID 从 75.91 降至 54.33。
+
 ## 研究背景与动机
 
 动画制作（Animation）是一个高度劳动密集型的产业。传统动画流程中，**上色**（colorization）是最耗时的环节之一。一部标准动画电影包含数万帧，每帧的上色工作需要专业画师手工完成，这不仅成本高昂，而且极度依赖人力资源。
@@ -59,9 +63,9 @@ AniDoc 建立在视频扩散模型之上，核心流程为：给定一组彩色�
 
 训练时，对输入线稿进行随机二值化处理，模拟不同风格和质量的线稿：
 
-$$I_{bin} = egin{cases} 1, & I_{gray} > 	au + \epsilon \ 0, & 	ext{otherwise} \end{cases}$$
+$$I_{bin} = \begin{cases} 1, & I_{gray} > \tau + \epsilon \ 0, & \text{otherwise} \end{cases}$$
 
-其中 $	au$ 为自适应阈值，$\epsilon \sim \mathcal{U}(-\delta, \delta)$ 为随机扰动。
+其中 $\tau$ 为自适应阈值，$\epsilon \sim \mathcal{U}(-\delta, \delta)$ 为随机扰动。
 
 #### 背景增强 (Background Augmentation)
 

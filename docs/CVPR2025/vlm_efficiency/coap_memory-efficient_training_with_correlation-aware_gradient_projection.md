@@ -11,6 +11,10 @@ code: "https://byteaigc.github.io/coap/"
 
 # COAP: Memory-Efficient Training with Correlation-Aware Gradient Projection
 
+## 一句话总结
+
+低秩梯度投影能节省优化器内存，但频繁用 SVD 重估投影空间本身很贵。COAP 利用相邻投影矩阵的相关性，平时做增量更新，仅间隔执行热启动 SVD。在笔记所列 LLaVA-7B 微调对比中，训练时间从 47.1 小时缩短到 7.6 小时，准确率从 82.4% 提升至 92.3%。
+
 ## 研究背景与动机
 
 大型语言模型（LLM）的训练面临严峻的内存瓶颈。以 LLaMA-7B 为例，模型参数本身占用约14GB（FP16），但 Adam 优化器需要维护一阶矩（momentum）和二阶矩（variance）两组与参数同等大小的状态变量，导致优化器状态额外占用约28GB显存。这使得在单张消费级GPU（如RTX 4090, 24GB）上训练中大模型几乎不可能。
@@ -29,11 +33,11 @@ code: "https://byteaigc.github.io/coap/"
 
 ### 问题形式化
 
-标准低秩梯度投影将 $m 	imes n$ 的梯度矩阵 $G_t$ 投影到秩-$r$ 子空间：
+标准低秩梯度投影将 $m \times n$ 的梯度矩阵 $G_t$ 投影到秩-$r$ 子空间：
 
-$$	ilde{G}_t = P_t P_t^T G_t$$
+$$\tilde{G}_t = P_t P_t^T G_t$$
 
-其中 $P_t \in \mathbb{R}^{m 	imes r}$ 是投影矩阵。优化器状态（momentum, variance）维护在低秩空间 $\mathbb{R}^{r 	imes n}$ 中，内存从 $O(mn)$ 降至 $O(rn + mr)$。
+其中 $P_t \in \mathbb{R}^{m \times r}$ 是投影矩阵。优化器状态（momentum, variance）维护在低秩空间 $\mathbb{R}^{r \times n}$ 中，内存从 $O(mn)$ 降至 $O(rn + mr)$。
 
 ### 相关性感知投影更新
 
@@ -62,7 +66,7 @@ abla_{P} \mathcal{L}$$
 
 本文通过实验验证了相邻投影矩阵间的高相关性：
 
-$$	ext{sim}(P_t, P_{t+T}) = rac{\|P_t^T P_{t+T}\|_F}{\|P_t\|_F \|P_{t+T}\|_F} > 0.95$$
+$$\text{sim}(P_t, P_{t+T}) = \frac{\|P_t^T P_{t+T}\|_F}{\|P_t\|_F \|P_{t+T}\|_F} > 0.95$$
 
 这一观察为SGD增量更新提供了理论基础：投影空间变化缓慢，小步增量更新即可跟踪最优子空间。
 

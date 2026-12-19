@@ -11,6 +11,10 @@ code: "https://kaist-viclab.github.io/BiM-VFI_site/"
 
 # BiM-VFI: Bidirectional Motion Field-Guided Frame Interpolation for Video with Non-uniform Motions
 
+## 一句话总结
+
+非均匀运动会让前后向光流的速度和方向不再简单对称。BiM-VFI 用幅值比和方向偏差组成双向运动描述子，约束中间帧的光流估计，再用内容感知上采样重建细节，并以知识蒸馏压缩模型。在笔记所列对比中，6.88M 参数的 BiM-VFI 在 Vimeo90K 上达到 36.01 dB PSNR，在非均匀运动基准 X-TEST 上达到 30.12 dB，高于 EMA-VFI 的 29.34 dB。
+
 ## 研究背景与动机
 
 视频帧插值（Video Frame Interpolation, VFI）旨在合成两个给定帧之间的中间帧，广泛应用于慢动作生成、视频编解码和帧率提升。现有方法主要基于**光流估计**：先估计前向和后向光流，然后通过 warping 合成中间帧。
@@ -35,7 +39,7 @@ BiM 描述子 $[R, \Phi]$ 由两个分量组成：
 
 #### 幅度比 $R$ (Magnitude Ratio)
 
-$$R = rac{\|\mathbf{f}_{0 \to 1}\|}{\|\mathbf{f}_{1 \to 0}\|}$$
+$$R = \frac{\|\mathbf{f}_{0 \to 1}\|}{\|\mathbf{f}_{1 \to 0}\|}$$
 
 其中 $\mathbf{f}_{0 \to 1}$ 和 $\mathbf{f}_{1 \to 0}$ 分别是前向和后向光流。$R$ 捕获了运动的相对速度信息。
 
@@ -57,7 +61,7 @@ $\Phi$ 衡量前向和后向光流方向的偏差。对于严格的线性运动�
 
 BiM 描述子作为额外输入通道注入光流估计网络：
 
-$$\mathbf{f}_{t} = 	ext{FlowNet}(I_0, I_1, t, R, \Phi)$$
+$$\mathbf{f}_{t} = \text{FlowNet}(I_0, I_1, t, R, \Phi)$$
 
 与传统方法直接估计中间帧光流不同，BiM-guided FlowNet 利用双向运动的全局约束信息，显著提高了运动不均匀区域的光流精度。
 
