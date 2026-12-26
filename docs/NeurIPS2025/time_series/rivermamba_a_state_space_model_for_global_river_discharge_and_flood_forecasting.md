@@ -14,13 +14,17 @@ tags:
   - "GloFAS"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/time_series/rivermamba_a_state_space_model_for_global_river_discharge_and_flood_forecasting/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/rivermamba_a_state_space_model_for_global_river_discharge_and_flood_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RiverMamba: A State Space Model for Global River Discharge and Flood Forecasting
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.22535](https://arxiv.org/abs/2505.22535)  
 **代码**: [Project](https://hakamshams.github.io/RiverMamba)  
 **领域**: 时间序列  
-**关键词**: 河流流量预测, 洪水预报, Mamba, 时空建模, 全球尺度, GloFAS
+**关键词**: 河流流量预测, 洪水预报, Mamba, 时空建模, 全球尺度, GloFAS  
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/rivermamba_a_state_space_model_for_global_river_discharge_and_flood_forecasting/](https://papernotes.org/NeurIPS2025/time_series/rivermamba_a_state_space_model_for_global_river_discharge_and_flood_forecasting/)  
 
 ## 一句话总结
 首个能在 0.05°（~5.5km）全球网格上做 7 天河流流量预报的深度学习模型——用空间填充曲线将 3D 时空点序列化后输入双向 Mamba block，结合 ECMWF HRES 气象预报，在 1.5-500 年重现期洪水检测上 F1 =0.459 超越 LSTM（0.358）和物理模型 GloFAS。
@@ -167,12 +171,6 @@ tags:
 ## 相关工作
 - **vs Google ED-LSTM**: 局部模型。RiverMamba 全球时空
 - **vs GloFAS**: 物理模型，昂贵。RiverMamba 推理更快
-
-## 评分
-- 新颖性: ⭐⭐⭐⭐⭐ 首个全球 AI 洪水模型 + Mamba 在水文学的创新
-- 实验充分度: ⭐⭐⭐⭐⭐ 全球评估 + 3366 GRDC 站
-- 写作质量: ⭐⭐⭐⭐ 方法描述系统
-- 价值: ⭐⭐⭐⭐⭐ 对防灾减灾有直接应用价值
 
 ### 补充技术细节
 - 训练时全球采样 P 个点，推理时可使用任意点集或全球密集网格

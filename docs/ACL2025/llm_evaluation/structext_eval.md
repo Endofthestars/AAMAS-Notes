@@ -13,6 +13,9 @@ tags:
   - "LLM能力边界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_evaluation/structext_eval/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/structext_eval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StrucText-Eval: Evaluating LLM's Reasoning on Structure-Rich Text
 
 **会议**: ACL 2025 (Long Paper)  
@@ -20,6 +23,7 @@ tags:
 **代码**: [MikeGu721/StrucText-Eval](https://github.com/MikeGu721/StrucText-Eval)  
 **领域**: LLM评测  
 **关键词**: 结构化文本推理, benchmark自动生成, 复杂度可控评测, 语义无关评测, LLM能力边界  
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/structext_eval/](https://papernotes.org/ACL2025/llm_evaluation/structext_eval/)  
 
 ## 一句话总结
 提出 StrucText-Eval——通过自动生成语义无关的结构化文本样本，覆盖 8 种结构化语言和 29 个任务共 5,800 个样本，以可控的嵌套深度和宽度调节难度，揭示最强开源 LLM 在困难集上仅 45.8% 而人类达 92.6%，系统性暴露了 LLM 在纯结构推理上的严重短板。
@@ -123,12 +127,6 @@ StrucText-Eval 的核心是一套自动评测数据生成流水线。输入是�
 - 价值: ⭐⭐⭐⭐ 揭示了 LLM 在结构推理上的明显短板并提供了可靠的评测工具，对后续研究有直接指导意义
 - **CoT对结构推理的有效性存疑**：在复杂结构任务中Self-CoT反而降低性能，说明结构推理可能需要不同于语义推理的prompt策略
 - **可控复杂度benchmark的设计范式值得借鉴**：通过参数化生成实现难度可控和防泄露，这一方法论可推广到其他评测场景
-
-## 评分
-- 新颖性: ⭐⭐⭐⭐ 语义无关的纯结构推理评测视角独特，自动生成方法精巧，但benchmark类工作本身范式较为成熟
-- 实验充分度: ⭐⭐⭐⭐ 12个模型、6种prompt策略、8种语言×29任务的系统性评测，不过缺乏系统的fine-tuning实验及更新的模型（如Claude、Gemini Ultra）
-- 写作质量: ⭐⭐⭐⭐ 结构清晰，分类学和实验设置描述详细，但部分表格数据量过大导致可读性降低
-- 对我的价值: ⭐⭐⭐ 评测方法论（可控复杂度+防泄露生成）有参考价值；揭示了LLM结构推理弱点；但对非benchmark研究方向的直接启发有限
 
 <!-- RELATED:START -->
 

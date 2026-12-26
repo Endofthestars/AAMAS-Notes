@@ -12,13 +12,17 @@ tags:
   - "Token剪枝"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/others/match-any-events_zero-shot_motion-robust_feature_matching_across_wide_baselines_/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/others/match-any-events_zero-shot_motion-robust_feature_matching_across_wide_baselines_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Match-Any-Events: Zero-Shot Motion-Robust Feature Matching Across Wide Baselines for Event Cameras
 
 **会议**: ECCV2026  
 **arXiv**: [2604.18744](https://arxiv.org/abs/2604.18744)  
 **代码**: [https://github.com/spikelab-jhu/Match-Any-Events](https://github.com/spikelab-jhu/Match-Any-Events)  
 **领域**: 事件相机特征匹配  
-**关键词**: 事件相机, 宽基线匹配, 零样本泛化, 时空Transformer, Token剪枝
+**关键词**: 事件相机, 宽基线匹配, 零样本泛化, 时空Transformer, Token剪枝  
+**网页版**: [https://papernotes.org/ECCV2026/others/match-any-events_zero-shot_motion-robust_feature_matching_across_wide_baselines_/](https://papernotes.org/ECCV2026/others/match-any-events_zero-shot_motion-robust_feature_matching_across_wide_baselines_/)  
 
 ## 一句话总结
 
@@ -63,13 +67,13 @@ flowchart TD
 
 与早期工作将暂停分数作为模型输出加权平均（ponder cost）不同，SETS将累积暂停分数以偏置项形式直接注入空间注意力权重：
 
-\[
+$$
 \text{bias}_n^\tau = 
 \begin{cases}
 \log(1 - \sum_{i=1}^{\tau-1} h_n^i), & \tau \leq N_n \\
 -\infty, & N_n < \tau \leq T
 \end{cases}
-\]
+$$
 
 高暂停分数的token在后续注意力中指数级衰减从而实现实际"停止"。Ponder损失 L_ponder = (1/HW) Σₙ (Nₙ + Rₙ) 与匹配损失形成推拉机制：匹配损失要求保留所有与匹配有用的特征，ponder损失推动尽早停止，模型自动在二者之间找到平衡。在ECM上，SETS将空间注意力FLOPs降低21.5%（从62.22G到48.87G），且对整体匹配性能影响极小。
 
@@ -77,9 +81,9 @@ flowchart TD
 
 在TAg和SETS提取出运动鲁棒的多尺度特征后，匹配阶段采用粗到细策略。在粗粒度层（stride=14），两个视图的特征图经过交替的交叉注意力和自注意力进行特征交互，构建相关矩阵S，对矩阵的行和列分别做softmax得到匹配概率P，然后通过互近邻（MNN）选取置信度最高的匹配对：
 
-\[
+$$
 (x_i, y_j) = (\arg\max_x S(x, y_j), \arg\max_y S(x_i, y))
-\]
+$$
 
 粗匹配得到的索引用于从细粒度特征图中的对应位置裁剪局部窗口（即待匹配点在细粒度特征中的邻域），在窗口内重复MNN选取。最终在3×3局部区域内计算期望坐标，实现亚像素精度的精化。
 

@@ -13,6 +13,9 @@ tags:
   - "泛化延迟"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/egalitarian_gradient_descent_a_simple_approach_to_accelerated_grokking/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/egalitarian_gradient_descent_a_simple_approach_to_accelerated_grokking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Egalitarian Gradient Descent: A Simple Approach to Accelerated Grokking
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/asahebpa/Egalitarian-Gradient-Descent (官方)  
 **领域**: optimization  
 **关键词**: Grokking, 梯度谱归一化, Fisher 预条件, 随机SVD, 泛化延迟  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/egalitarian_gradient_descent_a_simple_approach_to_accelerated_grokking/](https://papernotes.org/ICLR2026/optimization/egalitarian_gradient_descent_a_simple_approach_to_accelerated_grokking/)  
 
 ## 一句话总结
 论文把 grokking 的长平台归因到梯度谱严重不均衡，并提出 EGD：在不改变梯度主方向的前提下把各奇异方向更新速度拉平，从而将“先记忆后泛化”的延迟显著压缩到很少 epoch。
@@ -62,7 +66,7 @@ flowchart TD
 
 核心变换是
 $$
-	ilde G=(GG^\top)^{-1/2}G.
+\tilde G=(GG^\top)^{-1/2}G.
 $$
 若 $G=USV^\top$，则 $\tilde G=UV^\top$。这意味着左右奇异向量保持不变（仍沿原先“有意义”的主方向优化），但奇异值全部变为 1。作者的观点是：grokking 平台的根因并非“方向错了”，而是“某些方向太慢”；因此只校正速度尺度而不破坏方向结构，是最小侵入且有效的改法。
 
@@ -70,7 +74,7 @@ $$
 
 论文给出关系式
 $$
-	ilde G = F^{1/2}\bar G,\quad \bar G=F^{-1}G,
+\tilde G = F^{1/2}\bar G,\quad \bar G=F^{-1}G,
 $$
 其中 $\bar G$ 是自然梯度形式。EGD 不是直接做 NGD，而是“白化版”更新：它不会像 NGD 那样直接按 $F^{-1}$ 强烈重权，而是以奇异值拉平为目标。这一设计在实践里更稳定，也更贴近“让每个主方向等速前进”的目标。
 

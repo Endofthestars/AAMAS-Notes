@@ -13,13 +13,17 @@ tags:
   - "深度估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/look_before_you_fuse_2d-guided_cross-modal_alignment_for_robust_3d_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/look_before_you_fuse_2d-guided_cross-modal_alignment_for_robust_3d_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Look Before You Fuse: 2D-Guided Cross-Modal Alignment for Robust 3D Detection
 
 **会议**: CVPR 2026  
 **arXiv**: [2507.16861](https://arxiv.org/abs/2507.16861)  
 **代码**: 无  
 **领域**: 自动驾驶  
-**关键词**: 3D目标检测, LiDAR-Camera融合, 跨模态对齐, BEV感知, 深度估计
+**关键词**: 3D目标检测, LiDAR-Camera融合, 跨模态对齐, BEV感知, 深度估计  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/look_before_you_fuse_2d-guided_cross-modal_alignment_for_robust_3d_detection/](https://papernotes.org/CVPR2026/autonomous_driving/look_before_you_fuse_2d-guided_cross-modal_alignment_for_robust_3d_detection/)  
 
 ## 一句话总结
 
@@ -183,12 +187,6 @@ $$\mathcal{L}_{\text{total}} = \mathcal{L}_{\text{focal}} + \mathcal{L}_{\text{e
 - **实验充分度**: ⭐⭐⭐⭐⭐ 消融极其细致（5个表格），2D先验敏感性分析、跨数据集验证齐全
 - **写作质量**: ⭐⭐⭐⭐ 图1的示例非常直观，motivation讲述清晰
 - **价值**: ⭐⭐⭐⭐ BEV融合是工业界主流方案，对齐改进有直接工程价值
-
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
 
 <!-- RELATED:START -->
 

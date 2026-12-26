@@ -13,9 +13,13 @@ tags:
   - "单图像"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_restoration/intrinsic_single-image_hdr_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_restoration/intrinsic_single-image_hdr_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Intrinsic Single-Image HDR Reconstruction
 
-**会议**: ECCV 2024
+**会议**: ECCV 2024  
+**网页版**: [https://papernotes.org/ECCV2024/image_restoration/intrinsic_single-image_hdr_reconstruction/](https://papernotes.org/ECCV2024/image_restoration/intrinsic_single-image_hdr_reconstruction/)  
 
 **论文链接**: [https://arxiv.org/abs/2409.13803](https://arxiv.org/abs/2409.13803)
 
@@ -28,8 +32,6 @@ tags:
 ## 一句话总结
 
 > 提出基于内在图像分解（intrinsic decomposition）的 HDR 重建方法，将问题分解为明暗域（shading）的动态范围扩展和反照率域（albedo）的颜色恢复两个子任务，分别训练网络以提升重建质量。
-
----
 
 ## 研究背景与动机
 
@@ -48,8 +50,6 @@ tags:
 ### 核心矛盾
 
 **核心矛盾**：自然图像可以分解为反照率（albedo，表面颜色）和明暗（shading，光照效果）两个内在分量。HDR 重建中丢失的信息本质上来自两个不同的来源：(1) 过曝区域的亮度信息丢失（shading 域）；(2) 饱和像素的颜色信息丢失（albedo 域）。将问题分解可以降低单个子任务的复杂度。
-
----
 
 ## 方法详解
 

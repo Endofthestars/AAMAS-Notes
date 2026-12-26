@@ -7,6 +7,9 @@ tags:
   - "可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/interpretability/deltashap_explaining_prediction_evolutions_in_online_patient_monitoring_with_sha/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/interpretability/deltashap_explaining_prediction_evolutions_in_online_patient_monitoring_with_sha/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeltaSHAP: Explaining Prediction Evolutions in Online Patient Monitoring with Shapley Values
 
 - **会议**: ICML 2025
@@ -14,12 +17,11 @@ tags:
 - **代码**: [https://github.com/AITRICS/DeltaSHAP](https://github.com/AITRICS/DeltaSHAP)
 - **领域**: 医学/可解释AI (Medical XAI / Online Patient Monitoring)
 - **关键词**: Shapley值, 可解释AI, 在线患者监护, 时间序列归因, 临床决策支持
+- **网页版**: [https://papernotes.org/ICML2025/interpretability/deltashap_explaining_prediction_evolutions_in_online_patient_monitoring_with_sha/](https://papernotes.org/ICML2025/interpretability/deltashap_explaining_prediction_evolutions_in_online_patient_monitoring_with_sha/)
 
 ## 一句话总结
 
 DeltaSHAP 是一种专为在线患者监护系统设计的可解释AI算法，通过将 Shapley 值适配到时序场景，解释连续预测之间的**变化量**而非绝对预测值，同时提供特征归因的**方向和幅度**，在 MIMIC-III 基准上实现 62% 的解释质量提升和 33% 的计算时间缩减。
-
----
 
 ## 研究背景与动机
 
@@ -49,8 +51,6 @@ DeltaSHAP 是一种专为在线患者监护系统设计的可解释AI算法，�
 - FIT 基于KL散度框架量化特征归因，但**只提供归因幅度、不提供方向**
 - WinIT 扩展了延迟影响的建模，但同样缺乏方向性信息
 - 两者都依赖条件生成模型来生成反事实样本，**计算成本高昂**，不适合时间敏感的临床场景
-
----
 
 ## 方法详解
 

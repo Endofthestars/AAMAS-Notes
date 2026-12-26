@@ -13,19 +13,21 @@ tags:
   - "结构化编辑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/interpretability/toc_tree-of-claims_search_with_multi-agent_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/toc_tree-of-claims_search_with_multi-agent_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ToC: Tree-of-Claims Search with Multi-Agent Language Models
 
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.16972](https://arxiv.org/abs/2511.16972)  
 **代码**: [ysy2003/ToC](https://github.com/ysy2003/ToC)  
 **领域**: 可解释性  
-**关键词**: 专利权利要求优化, 蒙特卡洛树搜索, 多智能体协作, 不确定性感知, 结构化编辑
+**关键词**: 专利权利要求优化, 蒙特卡洛树搜索, 多智能体协作, 不确定性感知, 结构化编辑  
+**网页版**: [https://papernotes.org/AAAI2026/interpretability/toc_tree-of-claims_search_with_multi-agent_language_models/](https://papernotes.org/AAAI2026/interpretability/toc_tree-of-claims_search_with_multi-agent_language_models/)  
 
 ## 一句话总结
 
 提出 Tree-of-Claims (ToC) 框架，将专利权利要求编辑建模为结构化搜索问题，通过 MCTS 与 EditorAgent/ExaminerAgent 多智能体协作，在新颖性、范围保持和语义一致性之间联合优化，比零/少样本 LLM 基线平均提升约 8% 综合分。
-
----
 
 ## 研究背景与动机
 
@@ -40,8 +42,6 @@ tags:
 **搜索方法的潜力**：MCTS 在 Tree-of-Thoughts 等工作中已展现出在复杂推理任务中探索多路径的价值，但直接用于法律文本面临连贯性、合规性和范围保持的独特挑战。
 
 **核心洞察**：作者观察到真实专利修改工作流本质上包含两个角色——"提出合法编辑"和"评估编辑的新颖性与审查标准"，这恰好可以映射为 Editor-Examiner 双智能体协作，并用 MCTS 系统管理巨大的编辑空间。
-
----
 
 ## 方法详解
 

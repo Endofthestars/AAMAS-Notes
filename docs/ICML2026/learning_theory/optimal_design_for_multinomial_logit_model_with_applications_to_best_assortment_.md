@@ -13,13 +13,17 @@ tags:
   - "最佳组合识别"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/learning_theory/optimal_design_for_multinomial_logit_model_with_applications_to_best_assortment_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/optimal_design_for_multinomial_logit_model_with_applications_to_best_assortment_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimal Design for Multinomial Logit Model with Applications to Best Assortment Identification
 
 **会议**: ICML2026  
 **arXiv**: [2605.25592](https://arxiv.org/abs/2605.25592)  
 **代码**: 待确认  
 **领域**: others（多项式逻辑斯蒂 bandits / 实验设计 / 纯探索）  
-**关键词**: MNL bandits, G-optimal design, Frank-Wolfe, 混合整数规划, 最佳组合识别
+**关键词**: MNL bandits, G-optimal design, Frank-Wolfe, 混合整数规划, 最佳组合识别  
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/optimal_design_for_multinomial_logit_model_with_applications_to_best_assortment_/](https://papernotes.org/ICML2026/learning_theory/optimal_design_for_multinomial_logit_model_with_applications_to_best_assortment_/)  
 
 ## 一句话总结
 在多项式逻辑斯蒂（MNL）bandit 的组合动作空间里首次给出**计算可行**的 G-optimal 实验设计——把 Frank–Wolfe 线性最大化谱写成 0–1 MILP 或多项式时间 Schur 补松弛——并据此造出第一个面向"线性效用 + 非均匀收益"的最佳组合识别算法，样本复杂度 $\tilde{\mathcal{O}}(d\log N / \Delta^2)$。
@@ -136,22 +140,6 @@ $$\text{tr}(\widetilde{\mathbf{M}}_m^{-1}\widetilde{\mathbf{I}}_{\theta_0}(S))=\
 - 实验充分度: ⭐⭐⭐ 主文几乎全理论，实验细节都在附录，缺乏与 DopeWolfe 的直接 wall-clock 对比。
 - 写作质量: ⭐⭐⭐⭐⭐ 定理与算法环环相扣，两条 LMO 路径的优劣讲得很清楚。
 - 价值: ⭐⭐⭐⭐ 给推荐 / 广告 / 定价系统的纯探索阶段提供了可执行的设计与样本复杂度参考。
-
-## 评分
-- 新颖性: 待评
-<div class="related-papers" markdown="1">
-
-## 相关论文
-
-- [\[ICML 2025\] Near Optimal Best Arm Identification for Clustered Bandits](../../ICML2025/others/near_optimal_best_arm_identification_for_clustered_bandits.md)
-- [\[ICML 2026\] Optimal Regularization for Performative Learning](optimal_regularization_for_performative_learning.md)
-- [\[ICML 2026\] Conditional KRR: Injecting Unpenalized Features into Kernel Methods with Applications to Kernel Thresholding](conditional_krr_injecting_unpenalized_features_into_kernel_methods_with_applicat.md)
-- [\[ICML 2026\] Comprehensive AI Governance Requires Addressing Non-Model Gains](comprehensive_ai_governance_requires_addressing_non-model_gains.md)
-- [\[ICML 2025\] Optimal Auction Design in the Joint Advertising](../../ICML2025/others/optimal_auction_design_in_the_joint_advertising.md)
-
-</div>
-
-<!-- RELATED:END -->
 
 <!-- RELATED:START -->
 

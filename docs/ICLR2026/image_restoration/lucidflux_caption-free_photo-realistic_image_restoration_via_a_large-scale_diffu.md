@@ -12,13 +12,17 @@ tags:
   - "数据筛选"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/lucidflux_caption-free_photo-realistic_image_restoration_via_a_large-scale_diffu/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/lucidflux_caption-free_photo-realistic_image_restoration_via_a_large-scale_diffu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LucidFlux: Caption-Free Photo-Realistic Image Restoration via a Large-Scale Diffusion Transformer
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=qrCAGOE483](https://openreview.net/forum?id=qrCAGOE483)  
 **代码**: https://github.com/W2GenAI-Lab/LucidFlux  
 **领域**: 图像恢复  
-**关键词**: 图像恢复, 扩散Transformer, 无字幕语义对齐, Flux.1, 数据筛选
+**关键词**: 图像恢复, 扩散Transformer, 无字幕语义对齐, Flux.1, 数据筛选  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/lucidflux_caption-free_photo-realistic_image_restoration_via_a_large-scale_diffu/](https://papernotes.org/ICLR2026/image_restoration/lucidflux_caption-free_photo-realistic_image_restoration_via_a_large-scale_diffu/)  
 
 ## 一句话总结
 LucidFlux 用冻结的 12B Flux.1 大规模扩散 Transformer 做真实图像恢复，通过双分支条件器、时间步-层级自适应调制、SigLIP 无字幕语义对齐和大规模高质量数据筛选，在多项真实与合成退化基准上取得更强的感知质量和语义一致性。
@@ -77,8 +81,8 @@ $$
 随后对两个分支分别做 AdaptiveLN 风格的调制：
 
 $$
-	ilde{\phi}^{t,l}_{LQ}=\alpha^{t,l}_{LQ}\odot\phi_{LQ}+\beta^{t,l}_{LQ}, \quad
-	ilde{\phi}^{t,l}_{LRP}=\alpha^{t,l}_{LRP}\odot\phi_{LRP}+\beta^{t,l}_{LRP},
+\tilde{\phi}^{t,l}_{LQ}=\alpha^{t,l}_{LQ}\odot\phi_{LQ}+\beta^{t,l}_{LQ}, \quad
+\tilde{\phi}^{t,l}_{LRP}=\alpha^{t,l}_{LRP}\odot\phi_{LRP}+\beta^{t,l}_{LRP},
 $$
 
 并融合为 $Cond^{t,l}=\tilde{\phi}^{t,l}_{LQ}+\tilde{\phi}^{t,l}_{LRP}$。这个设计把“何时看什么”显式交给调制器：在更需要全局布局的阶段，可以更多依赖干净代理；在需要补高频纹理的阶段，可以让低质量输入中的原始细节重新发挥作用。它不是简单加一个门控，而是同时按采样时间和网络深度调整条件，因此更贴合大 DiT 的层级角色。

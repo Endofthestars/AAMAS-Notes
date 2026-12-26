@@ -13,13 +13,17 @@ tags:
   - "LLaMA Guard"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_reasoning/thinkguard_deliberative_slow_thinking_leads_to_cautious_guardrails/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/thinkguard_deliberative_slow_thinking_leads_to_cautious_guardrails/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ThinkGuard: Deliberative Slow Thinking Leads to Cautious Guardrails
 
 **会议**: ACL 2025  
 **arXiv**: [2502.13458](https://arxiv.org/abs/2502.13458)  
 **代码**: [https://github.com/luka-group/ThinkGuard](https://github.com/luka-group/ThinkGuard)  
 **领域**: LLM推理/安全  
-**关键词**: 安全护栏, 慢思考, 批判增强, 知识蒸馏, LLaMA Guard
+**关键词**: 安全护栏, 慢思考, 批判增强, 知识蒸馏, LLaMA Guard  
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/thinkguard_deliberative_slow_thinking_leads_to_cautious_guardrails/](https://papernotes.org/ACL2025/llm_reasoning/thinkguard_deliberative_slow_thinking_leads_to_cautious_guardrails/)  
 
 ## 一句话总结
 通过从 GPT-4o/DeepSeek-R1 蒸馏结构化批判（安全标签+详细推理理由），微调护栏模型实现"慢思考"式安全判断，在 4 个安全 benchmark 上达到最高平均 F1（75.5%）和 AUPRC（79.5%），相比 LLaMA Guard 3 准确率提升 16.1%、宏 F1 提升 27.0%。
@@ -117,34 +121,6 @@ ThinkGuard 分三步：(1) 用 GPT-4o/DeepSeek-R1 对已标注的安全数据生
 - 写作质量: ⭐⭐⭐⭐ 方法描述形式化完整
 - 价值: ⭐⭐⭐⭐⭐ 对安全护栏有直接实用价值，小模型超越大模型有产业意义
 
-## 研究背景与动机
-
-1. **领域现状**：安全护栏模型（如 LLaMA Guard）通常只输出安全/不安全标签，缺乏解释性，且对边缘案例判断不准。
-2. **核心 idea**：让护栏模型“想清楚再回答”——先生成详细批判分析再给出安全标签。
-
-## 方法详解
-
-### 关键设计
-1. **批判增强数据生成**：用强 LLM 生成两轮对话格式的数据——第一轮初始预测，第二轮详细阐述推理过程和安全策略引用
-2. **两轮对话微调**：训练模型学会“先粗判再细理”的慢思考模式
-
-## 实验关键数据
-- 相比 LLaMA Guard 3：准确率 **+16.1%**，宏 F1 **+27.0%**
-- 在多个安全 benchmark 上达到最高平均 F1 和 AUPRC
-
-## 亮点与洞察
-- **“慢思考”安全护栏**是一个强大的范式：比简单分类更准确且可解释
-- 批判训练可迁移到其他安全分类任务
-
-## 局限与展望
-- 慢思考增加了推理延迟
-- 依赖强 LLM 生成批判数据
-
-## 评分
-- 新颖性: ⭐⭐⭐⭐ 批判增强护栏是新思路
-- 实验充分度: ⭐⭐⭐⭐ 多 benchmark 验证
-- 写作质量: ⭐⭐⭐⭐ 清晰
-- 价值: ⭐⭐⭐⭐⭐ 对安全护栏有重要实用价值
 
 <!-- RELATED:START -->
 

@@ -13,6 +13,9 @@ tags:
   - "预条件子"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/rl4rla_teaching_ml_to_discover_randomized_linear_algebra_algorithms_through_curr/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/rl4rla_teaching_ml_to_discover_randomized_linear_algebra_algorithms_through_curr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RL4RLA: Teaching ML to Discover Randomized Linear Algebra Algorithms Through Curriculum Design and Graph-Based Search
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Tim-Xiong/RL4RLA  
 **领域**: 强化学习 / 算法发现 / 随机数值线性代数  
 **关键词**: 课程学习, 蒙特卡洛图搜索, 符号程序合成, 草图算法, 预条件子  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/rl4rla_teaching_ml_to_discover_randomized_linear_algebra_algorithms_through_curr/](https://papernotes.org/ICML2026/reinforcement_learning/rl4rla_teaching_ml_to_discover_randomized_linear_algebra_algorithms_through_curr/)  
 
 ## 一句话总结
 RL4RLA 用"难度递增的数值课程 + 蒙特卡洛图搜索 (MCGS)"驱动一个 RL agent 从线性代数原语里组合出可解释的随机数值线性代数 (RLA) 算法，成功重现了 Sketch-and-Precondition、Randomized Kaczmarz、Newton Sketch 等经典方法。
@@ -133,12 +137,6 @@ RLA 程序里同一个算法常常能由不同动作顺序构造出来，标准 
 - 实验充分度: ⭐⭐⭐⭐ 5 条课程 + 跨问题类（特征值）+ MCTS/UCT/UCD 三方对比 + Newton Sketch 0%↔100% 的强消融。
 - 写作质量: ⭐⭐⭐⭐⭐ 课程表（Table 1）和算法范式分类极清晰，"失效模式→新原语"叙事让方法部分一气呵成。
 - 价值: ⭐⭐⭐⭐ 离"发现真正的新 RLA 算法"还差最后一公里，但搭出来的搜索框架对其他数值算法发现任务的迁移价值很高。
-
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
 
 <!-- RELATED:START -->
 

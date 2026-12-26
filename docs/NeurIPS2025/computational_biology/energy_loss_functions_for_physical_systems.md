@@ -13,13 +13,17 @@ tags:
   - "分子生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/computational_biology/energy_loss_functions_for_physical_systems/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/energy_loss_functions_for_physical_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Energy Loss Functions for Physical Systems
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.02087](https://arxiv.org/abs/2511.02087)  
 **代码**: [有](https://github.com/kushasareen/energy_loss)  
 **领域**: 计算生物  
-**关键词**: 能量损失函数, 物理先验, 扩散模型, 对称不变性, 分子生成
+**关键词**: 能量损失函数, 物理先验, 扩散模型, 对称不变性, 分子生成  
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/energy_loss_functions_for_physical_systems/](https://papernotes.org/NeurIPS2025/computational_biology/energy_loss_functions_for_physical_systems/)  
 
 ## 一句话总结
 
@@ -195,13 +199,6 @@ $$E(\hat{y}, y) = \sum_i h_i^{LF}(y)\hat{y}_i, \quad h_i^{LF}(y) = \sum_j (J_{ij
 - **Kabsch 对齐损失 (Klein 2023)**: 另一种 SE(3) 不变损失，但需 $O(n^3)$ 对齐
 - **JODO (Huang 2023)**: 近 SOTA 联合 2D/3D 分子扩散模型，能量损失进一步提升其指标
 - **启发**：损失函数作为注入物理先验的通道被严重低估——架构等变性与损失不变性互补而非替代
-
-## 评分
-
-- 新颖性：⭐⭐⭐⭐⭐ — 从第一性原理推导损失函数，物理视角独到
-- 技术深度：⭐⭐⭐⭐⭐ — 连续/离散统一框架，扩散 score 恢复证明，刚性理论应用
-- 实验充分度：⭐⭐⭐⭐ — 分子+自旋+形状三类实验，但分子规模偏小
-- 实用价值：⭐⭐⭐⭐⭐ — 即插即用、计算高效、理论有保障
 
 选择各向同性谐波势 $E(\hat{\mathbf{y}}, \mathbf{y}) = \|\hat{\mathbf{y}} - \mathbf{y}\|^2$ 恰好回退到高斯分布和 MSE 损失。但这种"能量"描述的是外力将粒子拉回参考位置，物理上不合理。
 

@@ -13,13 +13,17 @@ tags:
   - "Classifier-Free Guidance"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/autonomous_driving/reflexdiffusion_reflection-enhanced_trajectory_planning_for_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/reflexdiffusion_reflection-enhanced_trajectory_planning_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReflexDiffusion: Reflection-Enhanced Trajectory Planning for High-lateral-acceleration Scenarios in Autonomous Driving
 
 **会议**: AAAI 2026  
 **arXiv**: [2601.09377](https://arxiv.org/abs/2601.09377)  
 **代码**: [https://github.com/Luminous2028/ReflexDiffusion.git](https://github.com/Luminous2028/ReflexDiffusion.git)  
 **领域**: 自动驾驶 / 轨迹规划 / 扩散模型  
-**关键词**: 扩散规划, 反思机制, 高侧向加速度, 曲率-速度耦合, Classifier-Free Guidance
+**关键词**: 扩散规划, 反思机制, 高侧向加速度, 曲率-速度耦合, Classifier-Free Guidance  
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/reflexdiffusion_reflection-enhanced_trajectory_planning_for_/](https://papernotes.org/AAAI2026/autonomous_driving/reflexdiffusion_reflection-enhanced_trajectory_planning_for_/)  
 
 ## 一句话总结
 
@@ -198,8 +202,6 @@ tags:
 - vs Classifier Guidance：无需手工设计可微引导函数，物理约束内嵌于梯度
 - vs 规则方法 (PDM-Closed)：在长尾场景大幅领先，常规场景也有改善
 - 推理阶段反思/纠正的范式可推广至其他安全关键生成任务（医学影像生成、化学分子设计等）
-
-## 评分
 
 ⭐⭐⭐⭐⭐ (5/5)
 方法创新性强（首次反思机制用于轨迹规划），架构无关的即插即用设计优雅实用。nuPlan实验全面，长尾安全场景改善显著。直接服务自动驾驶安全关键需求。

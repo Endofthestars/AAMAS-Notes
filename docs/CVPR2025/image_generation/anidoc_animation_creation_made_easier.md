@@ -9,7 +9,16 @@ arxiv: "2412.14173"
 code: "https://yihao-meng.github.io/AniDoc_demo"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/anidoc_animation_creation_made_easier/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/anidoc_animation_creation_made_easier/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AniDoc: Animation Creation Made Easier
+
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/anidoc_animation_creation_made_easier/](https://papernotes.org/CVPR2025/image_generation/anidoc_animation_creation_made_easier/)  
+
+## 一句话总结
+
+动画逐帧上色容易出现参考颜色错配和跨帧闪烁。AniDoc 给定彩色参考帧与灰度线稿序列，用显式对应关系引导视频扩散，并用稀疏线稿训练适应实际输入。消融中，加入对应关系引导后 FID 从 75.91 降至 54.33。
 
 ## 研究背景与动机
 
@@ -59,9 +68,9 @@ AniDoc 建立在视频扩散模型之上，核心流程为：给定一组彩色�
 
 训练时，对输入线稿进行随机二值化处理，模拟不同风格和质量的线稿：
 
-$$I_{bin} = egin{cases} 1, & I_{gray} > 	au + \epsilon \ 0, & 	ext{otherwise} \end{cases}$$
+$$I_{bin} = \begin{cases} 1, & I_{gray} > \tau + \epsilon \ 0, & \text{otherwise} \end{cases}$$
 
-其中 $	au$ 为自适应阈值，$\epsilon \sim \mathcal{U}(-\delta, \delta)$ 为随机扰动。
+其中 $\tau$ 为自适应阈值，$\epsilon \sim \mathcal{U}(-\delta, \delta)$ 为随机扰动。
 
 #### 背景增强 (Background Augmentation)
 

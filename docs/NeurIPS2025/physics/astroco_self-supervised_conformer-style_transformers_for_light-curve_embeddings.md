@@ -14,6 +14,9 @@ tags:
   - "少样本分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/physics/astroco_self-supervised_conformer-style_transformers_for_light-curve_embeddings/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/astroco_self-supervised_conformer-style_transformers_for_light-curve_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AstroCo: Self-Supervised Conformer-Style Transformers for Light-Curve Embeddings
 
 **会议**: NeurIPS 2025 (ML4PS Workshop)  
@@ -21,14 +24,13 @@ tags:
 **代码**: 待公开  
 **领域**: 物理学  
 **关键词**: 自监督学习, Conformer, 光变曲线, 天文时间序列, 掩码重建, 少样本分类  
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/astroco_self-supervised_conformer-style_transformers_for_light-curve_embeddings/](https://papernotes.org/NeurIPS2025/physics/astroco_self-supervised_conformer-style_transformers_for_light-curve_embeddings/)  
 
 ---
 
 ## 一句话总结
 
 提出 AstroCo，一种将 Conformer（注意力 + 深度可分离卷积 + 门控）引入天文不规则光变曲线的自监督编码器，在 MACHO 数据集上重建误差比 Astromer v1/v2 降低 61-70%，少样本分类 macro-F1 提升约 7%。
-
----
 
 ## 研究背景与动机
 
@@ -43,8 +45,6 @@ tags:
 **门控机制**：GLU（Dauphin et al., 2017）可让网络自适应选择哪些局部特征保留，这对噪声较大的天文观测尤为重要。
 
 **核心动机**：将 Conformer 风格迁移到不规则天文时间序列，以更少训练资源获得更好的重建精度和下游分类性能。
-
----
 
 ## 方法详解
 

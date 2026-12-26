@@ -12,18 +12,20 @@ tags:
   - "去中心化执行"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/others/think_how_your_teammates_think_active_inference_can_benefit_decentralized_execut/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/others/think_how_your_teammates_think_active_inference_can_benefit_decentralized_execut/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Think How Your Teammates Think: Active Inference Can Benefit Decentralized Execution
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.18761](https://arxiv.org/abs/2511.18761)  
 **领域**: LLM评测  
-**关键词**: 多智能体协作, 主动推理, 队友建模, 无通信框架, 去中心化执行
+**关键词**: 多智能体协作, 主动推理, 队友建模, 无通信框架, 去中心化执行  
+**网页版**: [https://papernotes.org/AAAI2026/others/think_how_your_teammates_think_active_inference_can_benefit_decentralized_execut/](https://papernotes.org/AAAI2026/others/think_how_your_teammates_think_active_inference_can_benefit_decentralized_execut/)  
 
 ## 一句话总结
 
 提出 AIM（Active Inference Modeling）框架，在去中心化多智能体强化学习中，不依赖通信机制，仅基于局部观测建模队友的主动推理过程（感知-信念-动作三重肖像），并通过准确性-相关性双重过滤机制选择性融合队友信念，在 SMAC、SMACv2、MPE 和 GRF 四大基准上取得最优或接近最优表现。
-
----
 
 ## 研究背景与动机
 
@@ -37,8 +39,6 @@ tags:
    - 已有方法仅建模部分决策组件（行为或意图），忽视了完整的决策过程，导致建模与现实之间存在差异。
 
 **核心洞察**：与其"告诉智能体队友怎么做"(Tell)，不如让智能体"思考队友是怎么想的"(Think)。受人脑决策机制和主动推理理论启发，将队友决策过程建模为感知(Perception)-信念(Belief)-动作(Action)的主动推理流程。
-
----
 
 ## 方法详解
 

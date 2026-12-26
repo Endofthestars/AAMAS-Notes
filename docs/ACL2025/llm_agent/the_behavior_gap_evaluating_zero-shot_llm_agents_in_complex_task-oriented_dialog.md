@@ -13,13 +13,17 @@ tags:
   - "tool usage evaluation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_agent/the_behavior_gap_evaluating_zero-shot_llm_agents_in_complex_task-oriented_dialog/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/the_behavior_gap_evaluating_zero-shot_llm_agents_in_complex_task-oriented_dialog/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Behavior Gap: Evaluating Zero-shot LLM Agents in Complex Task-Oriented Dialogs
 
 **会议**: ACL 2025  
 **arXiv**: [2506.12266](https://arxiv.org/abs/2506.12266)  
 **代码**: [GitHub](https://github.com/intuit-ai-research/behavior-gap)  
 **领域**: Agent / 对话系统  
-**关键词**: task-oriented dialog, behavior gap, zero-shot agent, dialog acts, tool usage evaluation
+**关键词**: task-oriented dialog, behavior gap, zero-shot agent, dialog acts, tool usage evaluation  
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/the_behavior_gap_evaluating_zero-shot_llm_agents_in_complex_task-oriented_dialog/](https://papernotes.org/ACL2025/llm_agent/the_behavior_gap_evaluating_zero-shot_llm_agents_in_complex_task-oriented_dialog/)  
 
 ## 一句话总结
 
@@ -132,12 +136,6 @@ tags:
 - **vs AutoTOD (Xu et al.)**: AutoTOD 关注架构设计去模块化，本文关注行为诊断
 - **vs Shaikh et al. (grounding 分析)**: 他们只看 grounding 一个维度，本文三维度综合
 - **vs FED (Mehri et al.)**: FED 评生成质量，本文评行为对齐，视角不同
-
-## 评分
-- 新颖性: ⭐⭐⭐⭐ 行为差距评估框架是新贡献，三维度分析有系统性
-- 实验充分度: ⭐⭐⭐⭐⭐ 三数据集+三模型+因果验证+复杂度分析
-- 写作质量: ⭐⭐⭐⭐ 框架描述清晰，实验分析层次分明
-- 价值: ⭐⭐⭐⭐⭐ 为诊断和改进 LLM agent 提供了可操作的分析工具
 
 <!-- RELATED:START -->
 

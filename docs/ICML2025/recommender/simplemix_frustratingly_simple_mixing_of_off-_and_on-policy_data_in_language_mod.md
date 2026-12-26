@@ -15,9 +15,13 @@ tags:
   - "语言模型对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/recommender/simplemix_frustratingly_simple_mixing_of_off-_and_on-policy_data_in_language_mod/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/recommender/simplemix_frustratingly_simple_mixing_of_off-_and_on-policy_data_in_language_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SIMPLEMIX: Frustratingly Simple Mixing of Off- and On-policy Data in Language Model Preference Learning
 
-**会议**: ICML 2025
+**会议**: ICML 2025  
+**网页版**: [https://papernotes.org/ICML2025/recommender/simplemix_frustratingly_simple_mixing_of_off-_and_on-policy_data_in_language_mod/](https://papernotes.org/ICML2025/recommender/simplemix_frustratingly_simple_mixing_of_off-_and_on-policy_data_in_language_mod/)  
 
 **arXiv**: [2505.02363](https://arxiv.org/abs/2505.02363)
 
@@ -32,8 +36,6 @@ tags:
 ## 一句话总结
 
 SIMPLEMIX 发现 on-policy 数据擅长推理任务而 off-policy 数据擅长开放式任务，通过简单地混合两类数据源即可在 Alpaca Eval 2.0 上平均提升 6.03%，超越 HyPO 等复杂方法 3.05%。
-
----
 
 ## 研究背景与动机
 
@@ -60,8 +62,6 @@ SIMPLEMIX 发现 on-policy 数据擅长推理任务而 off-policy 数据擅长�
 - 现有方法如 **HyPO** 和 **DPO-Mix-P** 试图结合两类数据，但设计复杂
 - 是否存在更简单的混合策略能够取得更好效果？
 - 两类数据在不同任务类型上的互补性是否可以被定量验证？
-
----
 
 ## 方法详解
 

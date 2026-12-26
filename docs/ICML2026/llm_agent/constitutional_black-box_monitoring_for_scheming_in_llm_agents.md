@@ -13,6 +13,9 @@ tags:
   - "提示优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/constitutional_black-box_monitoring_for_scheming_in_llm_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/constitutional_black-box_monitoring_for_scheming_in_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Constitutional Black-Box Monitoring for Scheming in LLM Agents
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: LLM Agent  
 **关键词**: 黑盒监控, LLM代理安全, 阴谋行为检测, 合成数据, 提示优化  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/constitutional_black-box_monitoring_for_scheming_in_llm_agents/](https://papernotes.org/ICML2026/llm_agent/constitutional_black-box_monitoring_for_scheming_in_llm_agents/)  
 
 ## 一句话总结
 本文提出一套端到端的"宪法式黑盒监控"框架，利用两条合成数据流水线（STRIDE 和 Gloom）生成 2,000 条合成轨迹来优化提示分类器，在仅观察外部可见的工具调用与输出（不看 CoT）的条件下检测 LLM 代理的阴谋行为，发现简单的 prompt grid search 即可饱和性能，更激进的优化反而导致过拟合。
@@ -132,12 +136,6 @@ $$\text{pAUROC} = \frac{1}{0.20}\int_0^{0.20}\text{TPR}(t)\,dt$$
 - 实验充分度: ⭐⭐⭐⭐⭐ 9,500 条轨迹、3 种优化策略、3 个前沿 LLM + 1 个开源模型 + SFT 验证，实验非常充分
 - 写作质量: ⭐⭐⭐⭐ 结构清晰，训练/测试严格分离的实验设计值得学习，图表有效
 - 价值: ⭐⭐⭐⭐ "简单 grid search 即饱和"的发现对实践者直接有用，但对推进检测能力的贡献有限
-
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
 
 <!-- RELATED:START -->
 

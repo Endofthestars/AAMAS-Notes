@@ -13,19 +13,21 @@ tags:
   - "对抗鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_safety/learning_from_the_undesirable_robust_adaptation_of_language_models_without_forge/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/learning_from_the_undesirable_robust_adaptation_of_language_models_without_forge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning from the Undesirable: Robust Adaptation of Language Models without Forgetting
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.13052](https://arxiv.org/abs/2511.13052)  
 **代码**: [yunpal/LfU](https://github.com/yunpal/LfU)  
 **领域**: LLM安全  
-**关键词**: 监督微调, 过拟合缓解, 一致性正则化, 知识保留, 对抗鲁棒性
+**关键词**: 监督微调, 过拟合缓解, 一致性正则化, 知识保留, 对抗鲁棒性  
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/learning_from_the_undesirable_robust_adaptation_of_language_models_without_forge/](https://papernotes.org/AAAI2026/llm_safety/learning_from_the_undesirable_robust_adaptation_of_language_models_without_forge/)  
 
 ## 一句话总结
 
 提出 Learning-from-the-Undesirable (LfU)，一种面向 SFT 的正则化方法，通过对辅助模型施加梯度上升模拟"不良行为"，再通过表示级一致性损失约束原模型与不良模型的内部表征保持一致，有效缓解有限数据微调中的过拟合、遗忘和对抗脆弱性问题。
-
----
 
 ## 研究背景与动机
 
@@ -40,8 +42,6 @@ tags:
 **已有方法的局限**：NEFTune 仅向输入嵌入注入高斯噪声，增益有限；Instruction Modelling 将损失扩展到指令部分，改进不大；GEM 通过熵最大化保持输出多样性，但域内外均提升有限；SDFT 需要一个已经指令调优的模型来重写训练数据输出，不兼容未调优的原始模型。
 
 **核心洞察**：过拟合本质上是模型对有限数据的记忆——数据增强可以缓解这一问题。作者提出在**表示层面**做数据增强：通过模拟一步"不良方向"的参数更新来生成多样化的内部表征，然后用一致性正则化迫使模型对这些扰动保持稳定。
-
----
 
 ## 方法详解
 

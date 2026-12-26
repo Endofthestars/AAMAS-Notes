@@ -15,9 +15,13 @@ tags:
   - "Bootstrap"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/recommender/position_dont_use_the_clt_in_llm_evals_with_fewer_than_a_few_hundred_datapoints/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/recommender/position_dont_use_the_clt_in_llm_evals_with_fewer_than_a_few_hundred_datapoints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Don't Use the CLT in LLM Evals with Fewer Than a Few Hundred Datapoints
 
-**会议**: ICML 2025 (Spotlight Position Paper)
+**会议**: ICML 2025 (Spotlight Position Paper)  
+**网页版**: [https://papernotes.org/ICML2025/recommender/position_dont_use_the_clt_in_llm_evals_with_fewer_than_a_few_hundred_datapoints/](https://papernotes.org/ICML2025/recommender/position_dont_use_the_clt_in_llm_evals_with_fewer_than_a_few_hundred_datapoints/)  
 
 **arXiv**: [2503.01747](https://arxiv.org/abs/2503.01747)
 
@@ -34,8 +38,6 @@ tags:
 ## 一句话总结
 
 本文作为立场论文，论证了在 LLM 评估数据量少于几百个样本时，基于中心极限定理 (CLT) 的置信区间严重低估不确定性，推荐使用贝叶斯可信区间或 Wilson 得分区间作为替代方案。
-
----
 
 ## 研究背景与动机
 
@@ -59,8 +61,6 @@ CLT 依赖 $N \to \infty$ 的渐近性质，在小样本场景下置信区间可
 1. 当 $\hat{\theta} = 0$ 或 $\hat{\theta} = 1$ 时，标准误为零，区间退化为单点
 2. 区间边界超出 $[0,1]$ 范围
 3. 实际覆盖率远低于名义覆盖率（如设定 95% 但实际远低于 95%）
-
----
 
 ## 方法详解
 

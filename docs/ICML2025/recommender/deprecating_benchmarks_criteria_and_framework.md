@@ -13,13 +13,17 @@ tags:
   - "数据污染"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/recommender/deprecating_benchmarks_criteria_and_framework/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/recommender/deprecating_benchmarks_criteria_and_framework/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deprecating Benchmarks: Criteria and Framework
 
 **会议**: ICML 2025  
 **arXiv**: [2507.06434](https://arxiv.org/abs/2507.06434)  
 **代码**: 无  
 **领域**: 推荐系统  
-**关键词**: 基准废弃、评测生命周期、AI 治理、基准饱和、数据污染
+**关键词**: 基准废弃、评测生命周期、AI 治理、基准饱和、数据污染  
+**网页版**: [https://papernotes.org/ICML2025/recommender/deprecating_benchmarks_criteria_and_framework/](https://papernotes.org/ICML2025/recommender/deprecating_benchmarks_criteria_and_framework/)  
 
 ## 一句话总结
 
@@ -177,12 +181,6 @@ tags:
 - **严谨性**: ★★★☆☆ — 框架论文，缺乏实证验证和定量阈值
 - **清晰度**: ★★★★☆ — 结构清晰，SWE-bench 案例增强了可操作性
 - **影响力**: ★★★★☆ — 在 AI 治理受关注的背景下，有潜在的政策影响力
-
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
 
 <!-- RELATED:START -->
 

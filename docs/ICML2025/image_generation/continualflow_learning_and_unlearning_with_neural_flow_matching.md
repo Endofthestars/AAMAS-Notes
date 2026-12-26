@@ -13,13 +13,17 @@ tags:
   - "生成模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/continualflow_learning_and_unlearning_with_neural_flow_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/continualflow_learning_and_unlearning_with_neural_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ContinualFlow: Learning and Unlearning with Neural Flow Matching
 
 **会议**: ICML 2025  
 **arXiv**: [2506.18747](https://arxiv.org/abs/2506.18747)  
 **代码**: 无  
 **领域**: 图像生成  
-**关键词**: Flow Matching, 机器遗忘, 能量函数, 最优传输, 生成模型
+**关键词**: Flow Matching, 机器遗忘, 能量函数, 最优传输, 生成模型  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/continualflow_learning_and_unlearning_with_neural_flow_matching/](https://papernotes.org/ICML2025/image_generation/continualflow_learning_and_unlearning_with_neural_flow_matching/)  
 
 ## 一句话总结
 
@@ -160,12 +164,6 @@ ContinualFlow 的独特性质在于能量函数的**可组合与可逆**特性�
 - 实验充分度: ⭐⭐⭐ - 2D + MNIST + CIFAR-10 验证了方法可行性，但缺乏大规模实验和更多基线对比
 - 写作质量: ⭐⭐⭐⭐ - 理论推导清晰，可视化直观，整体结构规范
 - 价值: ⭐⭐⭐⭐ - 建立了 Flow Matching 遗忘的理论基础，对后续工作有启发意义
-
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
 
 <!-- RELATED:START -->
 

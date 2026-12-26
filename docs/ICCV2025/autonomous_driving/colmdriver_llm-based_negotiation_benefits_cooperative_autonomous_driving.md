@@ -14,13 +14,17 @@ tags:
   - "CARLA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/autonomous_driving/colmdriver_llm-based_negotiation_benefits_cooperative_autonomous_driving/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/colmdriver_llm-based_negotiation_benefits_cooperative_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoLMDriver: LLM-based Negotiation Benefits Cooperative Autonomous Driving
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.08683](https://arxiv.org/abs/2503.08683)  
 **代码**: [cxliu0314/CoLMDriver](https://github.com/cxliu0314/CoLMDriver)  
 **领域**: 自动驾驶  
-**关键词**: cooperative driving, V2V, LLM negotiation, actor-critic, waypoint planning, CARLA
+**关键词**: cooperative driving, V2V, LLM negotiation, actor-critic, waypoint planning, CARLA  
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/colmdriver_llm-based_negotiation_benefits_cooperative_autonomous_driving/](https://papernotes.org/ICCV2025/autonomous_driving/colmdriver_llm-based_negotiation_benefits_cooperative_autonomous_driving/)  
 
 ## 一句话总结
 
@@ -189,12 +193,6 @@ CoLMDriver 在高交互性 V2V 场景中显著优于所有方法，证明了语�
 | 写作质量 | ⭐⭐⭐⭐ | 问题定义清晰，方法描述详细 |
 | 实用价值 | ⭐⭐⭐ | 仿真验证有说服力，但部署到真实场景仍需大量工作 |
 | **综合** | **⭐⭐⭐⭐** | **协作驾驶领域的重要工作，LLM+自动驾驶结合的有价值探索** |
-
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
 
 <!-- RELATED:START -->
 

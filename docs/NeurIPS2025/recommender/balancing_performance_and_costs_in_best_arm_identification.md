@@ -13,13 +13,17 @@ tags:
   - "风险泛函"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/recommender/balancing_performance_and_costs_in_best_arm_identification/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/recommender/balancing_performance_and_costs_in_best_arm_identification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Balancing Performance and Costs in Best Arm Identification
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.20583](https://arxiv.org/abs/2505.20583)  
 **代码**: 待确认  
 **领域**: 多臂赌博机 / 最优臂识别  
-**关键词**: 最优臂识别, 代价-性能权衡, 相变现象, 动态预算, 风险泛函
+**关键词**: 最优臂识别, 代价-性能权衡, 相变现象, 动态预算, 风险泛函  
+**网页版**: [https://papernotes.org/NeurIPS2025/recommender/balancing_performance_and_costs_in_best_arm_identification/](https://papernotes.org/NeurIPS2025/recommender/balancing_performance_and_costs_in_best_arm_identification/)  
 
 ## 一句话总结
 提出将最优臂识别（BAI）从固定预算/固定置信度框架重新定义为"误识别概率/简单遗憾 + 采样成本"的风险泛函最小化问题，推导出含相变现象的下界（差距过小时最优策略是直接猜），设计 DBCARE 算法在动态预算下达到对数因子内最优。
@@ -151,12 +155,6 @@ tags:
 - **vs 固定预算 BAI (Audibert et al.)**：不需要预设 T。DBCARE 自适应停止
 - **vs 固定置信度 BAI (Jamieson et al.)**：不需要预设 $\delta$。DBCARE 自适应置信区间
 - **vs Bayesian 序贯检验 (Arrow/Wald)**：扩展到 K 臂且非参数化
-
-## 评分
-- 新颖性: ⭐⭐⭐⭐⭐ 全新的 BAI 范式 + 相变发现
-- 实验充分度: ⭐⭐⭐⭐ 模拟+真实实验+与经典方法对比
-- 写作质量: ⭐⭐⭐⭐⭐ 理论推导严谨，动机示例清晰
-- 价值: ⭐⭐⭐⭐⭐ 对 BAI 理论和实践都有重要贡献
 
 <!-- RELATED:START -->
 

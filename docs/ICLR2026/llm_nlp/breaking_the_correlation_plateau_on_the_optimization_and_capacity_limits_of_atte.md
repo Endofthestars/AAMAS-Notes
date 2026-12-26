@@ -13,13 +13,17 @@ tags:
   - "优化动力学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/breaking_the_correlation_plateau_on_the_optimization_and_capacity_limits_of_atte/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/breaking_the_correlation_plateau_on_the_optimization_and_capacity_limits_of_atte/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking the Correlation Plateau: On the Optimization and Capacity Limits of Attention-Based Regressors
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.17898](https://arxiv.org/abs/2602.17898)  
 **代码**: 暂无  
 **领域**: LLM评测  
-**关键词**: Pearson相关系数, 注意力回归, PCC plateau, 凸聚合, 优化动力学
+**关键词**: Pearson相关系数, 注意力回归, PCC plateau, 凸聚合, 优化动力学  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/breaking_the_correlation_plateau_on_the_optimization_and_capacity_limits_of_atte/](https://papernotes.org/ICLR2026/llm_nlp/breaking_the_correlation_plateau_on_the_optimization_and_capacity_limits_of_atte/)  
 
 ## 一句话总结
 本文首次从理论上分析了注意力回归模型在联合 MSE+PCC 训练时出现的"PCC平台期"现象——发现其根源在于 MSE 优化与 PCC 梯度之间的冲突以及 softmax 凸聚合的表达力上界——并提出 ECA（Extrapolative Correlation Attention）框架，通过缩放残差聚合、色散感知温度 softmax 和色散归一化 PCC 损失三个组件突破该限制。
@@ -28,7 +32,7 @@ tags:
 
 **领域现状**: 注意力机制广泛应用于集合级别回归任务（如数字病理学、视频情感分析、空间转录组学），每个样本由多个元素组成，通过 attention 聚合元素嵌入来预测连续目标值。训练目标通常采用 MSE + PCC 联合损失，既关注预测值的绝对大小（magnitude），也关注预测排序/形状（shape）。
 
-**现有痛点**: 训练过程中频繁出现 **PCC plateau** 现象——PCC 在训练早期就停止提升并趋于平坦，即使 MSE 仍在持续下降。增大 PCC 的损失权重 $\lambda_{	ext{PCC}}$ 也无法解决。这个现象在样本内数据高度同质（homogeneous）的场景下尤为严重。
+**现有痛点**: 训练过程中频繁出现 **PCC plateau** 现象——PCC 在训练早期就停止提升并趋于平坦，即使 MSE 仍在持续下降。增大 PCC 的损失权重 $\lambda_{\text{PCC}}$ 也无法解决。这个现象在样本内数据高度同质（homogeneous）的场景下尤为严重。
 
 **核心矛盾**: 
    - **优化层面**: MSE 优化会驱动预测标准差 $\sigma_{\hat{y}}$ 向目标标准差 $\sigma_y$ 靠齐，而 PCC 梯度的全局缩放因子恰好与 $1/\sigma_{\hat{y}}$ 成正比，因此随着 $\sigma_{\hat{y}}$ 增大，PCC 梯度信号被压制。

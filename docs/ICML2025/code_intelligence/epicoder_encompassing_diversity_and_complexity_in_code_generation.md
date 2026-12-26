@@ -13,13 +13,17 @@ tags:
   - "代码LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/code_intelligence/epicoder_encompassing_diversity_and_complexity_in_code_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/code_intelligence/epicoder_encompassing_diversity_and_complexity_in_code_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EpiCoder: Encompassing Diversity and Complexity in Code Generation
 
 **会议**: ICML 2025  
 **arXiv**: [2501.04694](https://arxiv.org/abs/2501.04694)  
 **代码**: [microsoft/EpiCoder](https://github.com/microsoft/EpiCoder)  
 **领域**: 代码智能  
-**关键词**: 代码生成, 特征树, 数据合成, 指令微调, 代码LLM
+**关键词**: 代码生成, 特征树, 数据合成, 指令微调, 代码LLM  
+**网页版**: [https://papernotes.org/ICML2025/code_intelligence/epicoder_encompassing_diversity_and_complexity_in_code_generation/](https://papernotes.org/ICML2025/code_intelligence/epicoder_encompassing_diversity_and_complexity_in_code_generation/)  
 
 ## 一句话总结
 
@@ -157,12 +161,6 @@ EpiCoder-Qwen-7B 在 7B 规模实现了 SOTA 平均表现，BCB-Hard Completion 
 | 写作清晰度 | ⭐⭐⭐⭐ | 框架清晰，图表丰富，附录详尽含完整 prompt |
 | 实用价值 | ⭐⭐⭐⭐ | 代码开源，方法可直接应用于代码 LLM 的数据合成 |
 | 综合评分 | ⭐⭐⭐⭐ | 扎实的工作，在代码数据合成领域推进了一大步 |
-
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
 
 <!-- RELATED:START -->
 

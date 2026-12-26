@@ -14,6 +14,9 @@ tags:
   - "单位置回归"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/statistical_advantage_of_softmax_attention_insights_from_single-location_regress/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/statistical_advantage_of_softmax_attention_insights_from_single-location_regress/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Statistical Advantage of Softmax Attention: Insights from Single-Location Regression
 
 **会议**: ICLR2026  
@@ -21,12 +24,11 @@ tags:
 **代码**: 已提供（论文附带复现代码）  
 **领域**: LLM/NLP  
 **关键词**: softmax attention, linear attention, 信息检索, 统计物理, 高维分析, Bayes最优, 单位置回归  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/statistical_advantage_of_softmax_attention_insights_from_single-location_regress/](https://papernotes.org/ICLR2026/llm_nlp/statistical_advantage_of_softmax_attention_insights_from_single-location_regress/)  
 
 ## 一句话总结
 
 通过提出"单位置回归"(Single-Location Regression, SLR) 理论框架，结合统计物理中的 order parameter 方法，在高维极限下严格证明了 softmax attention 在种群层面达到 Bayes 风险而线性 attention 本质上无法做到，并在有限样本情形下证实 softmax 始终优于线性 attention，为 softmax 在检索任务中的优势提供了首个原理性解释。
-
----
 
 ## 研究背景与动机
 
@@ -41,8 +43,6 @@ tags:
 **检索任务的形式化需求**：Needle-in-a-Haystack、Associative Recall (AR)、Multi-Query AR (MQAR) 等经典任务缺乏统一的数学框架来支撑理论分析。
 
 **弥合表达力与统计/计算优势的鸿沟**：已有工作（Arora et al., 2024）从表达力角度解释 SSM 的不足，但本文进一步深入到**统计**层面（有限样本）和**计算**层面（SGD 收敛性），提供更完整的图景。
-
----
 
 ## 方法详解
 

@@ -13,13 +13,17 @@ tags:
   - "transparency"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/interpretability/what_makes_an_ensemble_un_interpretable/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/interpretability/what_makes_an_ensemble_un_interpretable/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Makes an Ensemble (Un)interpretable?
 
 **会议**: ICML 2025  
 **arXiv**: [2506.08216](https://arxiv.org/abs/2506.08216)  
 **代码**: 无  
 **领域**: 可解释性  
-**关键词**: ensemble learning, interpretability, model complexity, feature importance, transparency
+**关键词**: ensemble learning, interpretability, model complexity, feature importance, transparency  
+**网页版**: [https://papernotes.org/ICML2025/interpretability/what_makes_an_ensemble_un_interpretable/](https://papernotes.org/ICML2025/interpretability/what_makes_an_ensemble_un_interpretable/)  
 
 ## 一句话总结
 系统研究集成学习方法的可解释性问题——什么因素使集成模型难以解释，以及如何在保持预测性能的同时提高集成的可解释性，提出了量化集成可解释性的理论框架和实用的可解释集成构建方法。
@@ -116,8 +120,8 @@ tags:
 
 ### 特征对齐正则化的详细设计
 对训练第m个基模型时，添加正则项：
-- $R_{align}(h_m) = \lambda * ||fi_m - ar{fi}||^2$
-- 其中 $ar{fi} = (1/(m-1)) \sum_{j<m} fi_j$ 是前面已训练模型的平均特征重要性
+- $R_{align}(h_m) = \lambda * ||fi_m - \bar{fi}||^2$
+- 其中 $\bar{fi} = (1/(m-1)) \sum_{j<m} fi_j$ 是前面已训练模型的平均特征重要性
 - lambda控制对齐强度：大lambda → 更可解释但可能欠拟合
 - 实际中lambda = 0.01-0.1效果最好
 - 也可以用互信息约束替代L2正则，但计算更复杂

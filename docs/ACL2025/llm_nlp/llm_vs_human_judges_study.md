@@ -13,6 +13,9 @@ tags:
   - "Judge-Bench"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/llm_vs_human_judges_study/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/llm_vs_human_judges_study/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLMs instead of Human Judges? A Large Scale Empirical Study across 20 NLP Evaluation Tasks
 
 **会议**: ACL 2025  
@@ -20,12 +23,11 @@ tags:
 **代码**: [github.com/dmg-illc/JUDGE-BENCH](https://github.com/dmg-illc/JUDGE-BENCH)  
 **领域**: LLM/NLP  
 **关键词**: LLM-as-a-Judge, 人类评估, 评估基准, NLP评估, Judge-Bench  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/llm_vs_human_judges_study/](https://papernotes.org/ACL2025/llm_nlp/llm_vs_human_judges_study/)  
 
 ## 一句话总结
 
 构建包含20个NLP数据集（7万+实例）的 Judge-Bench 基准，系统评估11个LLM作为评判者与人类标注的一致性，发现模型在不同任务/属性/标注者专业水平上表现差异巨大，建议部署前必须针对特定任务做人类标注验证。
-
----
 
 ## 研究背景与动机
 
@@ -40,8 +42,6 @@ tags:
 **覆盖维度单一**：先前工作通常仅关注少量数据集和少数模型，缺乏对评估属性（流畅性、连贯性、毒性等）、标注者类型（专家/众包）、数据来源（人类/机器生成）的交叉分析。
 
 **核心研究问题**：在多大范围内、何种条件下，LLM能可靠地替代人类评判者？需要一个统一的大规模基准来回答。
-
----
 
 ## 方法详解
 

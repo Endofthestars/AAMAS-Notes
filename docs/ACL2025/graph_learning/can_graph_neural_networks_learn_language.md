@@ -13,6 +13,9 @@ tags:
   - "零样本分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/graph_learning/can_graph_neural_networks_learn_language/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/graph_learning/can_graph_neural_networks_learn_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Graph Neural Networks Learn Language with Extremely Weak Text Supervision?
 
 **会议**: ACL 2025  
@@ -20,12 +23,11 @@ tags:
 **代码**: [Violet24K/Morpher](https://github.com/Violet24K/Morpher)  
 **领域**: 图学习  
 **关键词**: 图神经网络, 多模态提示学习, 图文对齐, 少样本学习, 零样本分类  
+**网页版**: [https://papernotes.org/ACL2025/graph_learning/can_graph_neural_networks_learn_language/](https://papernotes.org/ACL2025/graph_learning/can_graph_neural_networks_learn_language/)  
 
 ## 一句话总结
 
 本文提出Morpher，一种多模态提示学习范式，在极弱文本监督（仅几个token的标签名）下，通过同时学习图提示和文本提示将预训练GNN嵌入到LLM的语义空间中，实现跨任务、跨领域的图分类迁移以及首个CLIP风格的GNN零样本分类原型。
-
----
 
 ## 研究背景与动机
 
@@ -34,8 +36,6 @@ tags:
 **现有方法的局限性：** (1) 图文联合预训练仅在分子领域和文本属性图上可行，通用图数据上因数据不足而不可行；(2) 现有图提示方法（如GPF）在实际应用中存在交叉连接淹没原始图结构的问题，导致训练不稳定；(3) 仅对单一模态做提示会限制另一模态的调整灵活性。
 
 **核心动机：** 利用LLM编码器已有的高质量语义空间，通过双模态提示学习在冻结GNN和LLM参数的条件下，将图嵌入对齐到语义空间。
-
----
 
 ## 方法详解
 

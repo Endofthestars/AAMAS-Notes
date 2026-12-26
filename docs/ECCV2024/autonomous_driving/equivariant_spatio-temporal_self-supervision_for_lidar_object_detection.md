@@ -13,13 +13,17 @@ tags:
   - "预训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/autonomous_driving/equivariant_spatio-temporal_self-supervision_for_lidar_object_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/equivariant_spatio-temporal_self-supervision_for_lidar_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Equivariant Spatio-Temporal Self-Supervision for LiDAR Object Detection
 
 **会议**: ECCV 2024  
 **arXiv**: [2404.11737](https://arxiv.org/abs/2404.11737)  
 **代码**: 无  
 **领域**: 自动驾驶  
-**关键词**: LiDAR 3D目标检测, 自监督学习, 等变性, 场景流, 预训练
+**关键词**: LiDAR 3D目标检测, 自监督学习, 等变性, 场景流, 预训练  
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/equivariant_spatio-temporal_self-supervision_for_lidar_object_detection/](https://papernotes.org/ECCV2024/autonomous_driving/equivariant_spatio-temporal_self-supervision_for_lidar_object_detection/)  
 
 ## 一句话总结
 
@@ -164,16 +168,6 @@ $$\mathcal{L} = \lambda_{pnce}\mathcal{L}_{pnce} + \lambda_{ce}\mathcal{L}_{ce} 
 - **ALSO**：占据预测预训练，生成式方法的代表
 - **FlowE**：图像领域的流等变方法，E-SSL3D 将其推广到 3D LiDAR
 - **启发**：SSL 目标应与下游任务的几何属性对齐
-
-## 评分
-
-| 维度 | 分数 |
-|------|------|
-| 新颖性 | ⭐⭐⭐⭐ |
-| 技术深度 | ⭐⭐⭐⭐ |
-| 实验充分度 | ⭐⭐⭐⭐ |
-| 工程实用性 | ⭐⭐⭐ |
-| 写作质量 | ⭐⭐⭐⭐ |
 
 **分类目标**：对旋转变换，将连续旋转离散化为 10 个类别，通过额外分类头预测施加的旋转角度，用交叉熵损失 $\mathcal{L}_{ce}$ 训练。关键发现：旋转用分类更有效，平移/缩放用对比更有效，原因是旋转范围大（$-\pi/2$ 到 $\pi/2$）、不同角度差异明显，而平移和缩放范围小、难以精细分类。
 

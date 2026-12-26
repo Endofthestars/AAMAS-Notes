@@ -13,6 +13,9 @@ tags:
   - "符号音乐表示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/songcomposer_llm_lyric_melody_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/songcomposer_llm_lyric_melody_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SongComposer: A Large Language Model for Lyric and Melody Generation in Song Composition
 
 **会议**: ACL 2025  
@@ -20,12 +23,11 @@ tags:
 **代码**: [项目主页](https://pjlab-songcomposer.github.io/)  
 **领域**: LLM/NLP  
 **关键词**: 歌曲创作, 大语言模型, 旋律生成, 歌词生成, 符号音乐表示  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/songcomposer_llm_lyric_melody_generation/](https://papernotes.org/ACL2025/llm_nlp/songcomposer_llm_lyric_melody_generation/)  
 
 ## 一句话总结
 
 SongComposer是首个能够同时生成歌词和旋律的音乐专用大语言模型，通过词级对齐的元组格式、基于音乐知识的标量音高初始化、以及渐进式结构感知训练（motif→独立全曲→短语级配对），在歌词配旋律、旋律配歌词、歌曲续写和文本生成歌曲等任务上全面超越GPT-4。
-
----
 
 ## 研究背景与动机
 
@@ -34,8 +36,6 @@ SongComposer是首个能够同时生成歌词和旋律的音乐专用大语言�
 **现有方法的局限性：** (1) SongMASS、TeleMelody等传统模型只能处理单一子任务，无法一个模型覆盖所有创作需求；(2) 直接使用LLM进行歌曲创作面临三大挑战——歌词与旋律的对齐方式未被探索、歌曲的层次化结构（motif和phrase）难以建模、高质量配对数据集稀缺。
 
 **核心动机：** 歌曲的符号表示与自然语言在结构上有相似性，LLM的指令跟随能力使其可以将多个子任务整合到一个模型中。但需要解决符号表示设计、音高理解和结构建模三大技术难题。
-
----
 
 ## 方法详解
 

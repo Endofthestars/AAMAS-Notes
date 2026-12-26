@@ -13,13 +13,17 @@ tags:
   - "U-Net"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_imaging/lomix_learnable_weighted_multi-scale_logits_mixing_for_medical_image_segmentatio/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/lomix_learnable_weighted_multi-scale_logits_mixing_for_medical_image_segmentatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoMix: Learnable Weighted Multi-Scale Logits Mixing for Medical Image Segmentation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.22995](https://arxiv.org/abs/2510.22995)  
 **代码**: [https://github.com/SLDGroup/LoMix](https://github.com/SLDGroup/LoMix)  
 **领域**: 医学图像分割  
-**关键词**: 多尺度融合, Logits混合, 深度监督, NAS, U-Net
+**关键词**: 多尺度融合, Logits混合, 深度监督, NAS, U-Net  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/lomix_learnable_weighted_multi-scale_logits_mixing_for_medical_image_segmentatio/](https://papernotes.org/NeurIPS2025/medical_imaging/lomix_learnable_weighted_multi-scale_logits_mixing_for_medical_image_segmentatio/)  
 
 ## 一句话总结
 LoMix 提出通过组合突变模块（CMM）生成多尺度 logits 的"突变体"——4 种融合算子（加法/乘法/拼接/注意力加权）× 所有子集组合——配合 NAS 风格的 Softplus 可学习权重自动平衡各 logits 的贡献，在 Synapse 8 器官分割上 DICE 从 80.9% 提升到 85.1%（+4.2%），5% 训练数据下提升 +9.23%。
@@ -116,7 +120,7 @@ U 型网络 $L$ 层解码器 → 每层产生 logits $P_i$ → **CMM**: 对所�
 - 价值: ⭐⭐⭐⭐ 即插即用的多尺度融合模块，尤其适合低数据场景
 
 ### 方法补充说明
-- **CMM 的计算开销分析**：$L=4$ 时总共 $4 + 4 	imes 11 = 48$ 个 logits——只需在每个 logit 上计算一次交叉熵+DICE 损失，开销可控
+- **CMM 的计算开销分析**：$L=4$ 时总共 $4 + 4 \times 11 = 48$ 个 logits——只需在每个 logit 上计算一次交叉熵+DICE 损失，开销可控
 - **Softplus 权重的收敛行为**：实验观察到训练后期大部分"突变"logits 的权重趋近于零，少数关键组合权重增大——自动发现最有价值的尺度组合
 - **与 NAS 的联系和区别**：LoMix 搜索的是损失权重而非架构，因此搜索空间小得多（$\sim$50 个连续参数 vs NAS 的 $10^{18}$ 离散空间），不需要额外搜索预算
 - **HD95 改善的临床意义**：从 22.9 降到 14.9 意味着最差 5% 的边界误差大幅减少——对手术规划等需要精确边界的应用至关重要

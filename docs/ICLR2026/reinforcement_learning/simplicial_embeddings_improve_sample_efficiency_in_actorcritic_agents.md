@@ -13,13 +13,17 @@ tags:
   - "FastTD3"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/simplicial_embeddings_improve_sample_efficiency_in_actorcritic_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/simplicial_embeddings_improve_sample_efficiency_in_actorcritic_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Simplicial Embeddings Improve Sample Efficiency in Actor-Critic Agents
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=mCpq1GCKxA](https://openreview.net/forum?id=mCpq1GCKxA)  
 **代码**: 待确认  
 **领域**: 强化学习 / actor-critic / 样本效率  
-**关键词**: 单纯形嵌入, actor-critic, 样本效率, 表征坍塌, FastTD3
+**关键词**: 单纯形嵌入, actor-critic, 样本效率, 表征坍塌, FastTD3  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/simplicial_embeddings_improve_sample_efficiency_in_actorcritic_agents/](https://papernotes.org/ICLR2026/reinforcement_learning/simplicial_embeddings_improve_sample_efficiency_in_actorcritic_agents/)  
 
 ## 一句话总结
 这篇论文把 Simplicial Embeddings (SEM) 作为一个轻量的表征几何约束插入 actor-critic 网络，让 actor 和 critic 的隐藏特征落在多个 simplex 的乘积空间中，从而缓解非平稳 bootstrapping 带来的表征坍塌，并在 FastTD3、FastSAC、PPO 以及多类机器人和 Atari 环境上提升样本效率。
@@ -60,7 +64,7 @@ flowchart TD
 普通 MLP 隐藏层在非平稳 RL 中容易出现两个问题：某些方向的激活不断放大，另一些神经元长期接近零，最后协方差矩阵变得病态，TD 更新和 policy gradient 都会被噪声放大。SEM 的做法很直接：假设编码器输出可看作 $z\in\mathbb{R}^{L\times V}$，把它按组切开，并在每组内计算
 
 $$
-	ilde z_{\ell,v}=\frac{\exp(z_{\ell,v}/\tau)}{\sum_{v'=1}^{V}\exp(z_{\ell,v'}/\tau)}.
+\tilde z_{\ell,v}=\frac{\exp(z_{\ell,v}/\tau)}{\sum_{v'=1}^{V}\exp(z_{\ell,v'}/\tau)}.
 $$
 
 每个组输出都是一个 $V$ 维概率分布，因此整体表示位于 $\Delta^{V-1}\times\cdots\times\Delta^{V-1}$。这带来三个直接效果：每组质量和为 1，特征范数不会无限漂移；组内 softmax 形成竞争，低温度时更接近稀疏 one-hot；多个组并行提供容量，避免单个离散瓶颈过窄。它像 activation function 一样工作，不需要 reconstruction loss、contrastive loss 或额外训练阶段。

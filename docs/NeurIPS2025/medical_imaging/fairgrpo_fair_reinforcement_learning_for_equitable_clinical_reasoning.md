@@ -14,13 +14,17 @@ tags:
   - "人口统计偏差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_imaging/fairgrpo_fair_reinforcement_learning_for_equitable_clinical_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/fairgrpo_fair_reinforcement_learning_for_equitable_clinical_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FairGRPO: Fair Reinforcement Learning for Equitable Clinical Reasoning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.19893](https://arxiv.org/abs/2510.19893)  
 **代码**: 有（匿名链接，含模型权重 FairMedGemma-4B）  
 **领域**: 医学公平性 / 临床推理  
-**关键词**: 公平性, 强化学习, GRPO, 临床推理, 视觉语言模型, 人口统计偏差
+**关键词**: 公平性, 强化学习, GRPO, 临床推理, 视觉语言模型, 人口统计偏差  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/fairgrpo_fair_reinforcement_learning_for_equitable_clinical_reasoning/](https://papernotes.org/NeurIPS2025/medical_imaging/fairgrpo_fair_reinforcement_learning_for_equitable_clinical_reasoning/)  
 
 ## 一句话总结
 
@@ -266,13 +270,6 @@ FairGRPO 在 MedGemma 上将PP降低27.2%（vs. 最佳公平性基线 DRO），E
 - **vs. Resampling**：重采样是静态方法，FairGRPO 是动态自适应的
 - **启发**：奖励向量聚类的思路可推广到其他需要发现latent subgroup的RL场景
 - **关键insight**：在RL训练中，标准方法（GRPO/RLOO）的公平性会随训练**恶化**，而FairGRPO使其**持续改善**
-
-## 评分
-
-- 新颖性: ⭐⭐⭐⭐ (首个面向VLLM的公平RL方法，隐式群体发现设计巧妙)
-- 实验充分度: ⭐⭐⭐⭐⭐ (7个数据集5种模态，2个VLLM架构，多维公平性指标)
-- 写作质量: ⭐⭐⭐⭐ (结构清晰，动机到方法到实验逻辑通顺)
-- 价值: 待评
 
 <!-- RELATED:START -->
 

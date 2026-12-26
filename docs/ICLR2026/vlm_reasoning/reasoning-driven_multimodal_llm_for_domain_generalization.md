@@ -8,18 +8,22 @@ tags:
   - "VLM Reasoning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/reasoning-driven_multimodal_llm_for_domain_generalization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/reasoning-driven_multimodal_llm_for_domain_generalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning-Driven Multimodal LLM for Domain Generalization
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.23777](https://arxiv.org/abs/2602.23777)  
 **单位**: 西安电子科技大学 / 微软亚洲研究院
-**领域**: 域泛化 / 多模态推理
+**领域**: 域泛化 / 多模态推理  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/reasoning-driven_multimodal_llm_for_domain_generalization/](https://papernotes.org/ICLR2026/vlm_reasoning/reasoning-driven_multimodal_llm_for_domain_generalization/)  
 
 ## 一句话总结
 
 提出 RD-MLDG——首个将 MLLM 推理链引入域泛化的框架。构建 DomainBed-Reasoning 数据集，系统分析推理监督的两大挑战（优化困难 + 推理模式不匹配），通过 MTCT（多任务交叉训练）与 SARR（自对齐推理正则化）协同解决，在 4 个标准 DG 基准上以 86.89% 的平均准确率大幅超越 GPT-4o（83.46%）和所有 CLIP/ViT 方法。
 
-## 研究动机
+## 研究背景与动机
 
 现有域泛化方法（IRM、CORAL、MixStyle、SWAD 等）聚焦于**特征级不变性**——通过对齐不同域的潜在表示来提升泛化。CLIP 系方法引入了多模态表示但仍局限于特征级对齐。问题在于：特征级不变性无法捕捉更高层的跨域共性。
 

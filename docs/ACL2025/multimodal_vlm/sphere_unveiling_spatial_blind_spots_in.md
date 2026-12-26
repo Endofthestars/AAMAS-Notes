@@ -13,13 +13,17 @@ tags:
   - "physical reasoning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multimodal_vlm/sphere_unveiling_spatial_blind_spots_in/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/sphere_unveiling_spatial_blind_spots_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPHERE: Unveiling Spatial Blind Spots in Vision-Language Models Through Hierarchical Evaluation
 
 **会议**: ACL 2025  
 **arXiv**: [2412.12693](https://arxiv.org/abs/2412.12693)  
 **代码**: 有  
 **领域**: 多模态VLM  
-**关键词**: spatial reasoning, VLM benchmark, hierarchical evaluation, egocentric/allocentric, physical reasoning
+**关键词**: spatial reasoning, VLM benchmark, hierarchical evaluation, egocentric/allocentric, physical reasoning  
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/sphere_unveiling_spatial_blind_spots_in/](https://papernotes.org/ACL2025/multimodal_vlm/sphere_unveiling_spatial_blind_spots_in/)  
 
 ## 一句话总结
 提出 SPHERE 三层级空间推理评估框架（单技能→多技能→推理），基于 MS COCO 人工标注 2285 个 QA 对，发现 GPT-4o（67.9%）与人类（93.0%）差距 25%，尤其在距离判断、视角切换和物理推理上表现严重不足。
@@ -123,12 +127,6 @@ tags:
 
 ## 局限与展望
 - 数据集规模相对较小。仅测试静态图像。物理推理答案可能有主观性。
-
-## 评分
-- 新颖性: ⭐⭐⭐⭐ 层次化空间评估 + 物理推理任务新颖
-- 实验充分度: ⭐⭐⭐⭐⭐ 多 SOTA VLM + 人类基线 + 技能分解
-- 写作质量: ⭐⭐⭐⭐ 框架图清晰，结果分析细致
-- 价值: ⭐⭐⭐⭐ 为具身 AI 空间推理提供靶向基准
 
 <!-- RELATED:START -->
 

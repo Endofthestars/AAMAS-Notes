@@ -13,13 +13,17 @@ tags:
   - "自训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/optimization/learning_to_plan_reason_for_evaluation_with_thinking-llm-as-a-judge/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/learning_to_plan_reason_for_evaluation_with_thinking-llm-as-a-judge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Plan & Reason for Evaluation with Thinking-LLM-as-a-Judge
 
 **会议**: ICML 2025  
 **arXiv**: [2501.18099](https://arxiv.org/abs/2501.18099)  
 **代码**: 无  
 **领域**: 优化  
-**关键词**: LLM-as-a-Judge, 偏好优化, 链式思维, 评估规划, 自训练
+**关键词**: LLM-as-a-Judge, 偏好优化, 链式思维, 评估规划, 自训练  
+**网页版**: [https://papernotes.org/ICML2025/optimization/learning_to_plan_reason_for_evaluation_with_thinking-llm-as-a-judge/](https://papernotes.org/ICML2025/optimization/learning_to_plan_reason_for_evaluation_with_thinking-llm-as-a-judge/)  
 
 ## 一句话总结
 
@@ -204,12 +208,6 @@ EvalPlanner 采用三阶段自训练循环：
 | 实用性 | 4 | 完全合成数据驱动，可直接复现 |
 | 写作质量 | 4 | 结构清晰，动机阐述有说服力 |
 | **总分** | **4.2** | 扎实的系统性工作，对 LLM-as-a-Judge 领域有明确推进 |
-
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
 
 <!-- RELATED:START -->
 

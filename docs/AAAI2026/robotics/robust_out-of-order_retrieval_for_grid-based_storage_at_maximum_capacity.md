@@ -14,19 +14,23 @@ tags:
   - "重定位最小化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/robotics/robust_out-of-order_retrieval_for_grid-based_storage_at_maximum_capacity/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/robotics/robust_out-of-order_retrieval_for_grid-based_storage_at_maximum_capacity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Out-of-Order Retrieval for Grid-Based Storage at Maximum Capacity
 
 **会议**: AAAI 2026  
 **arXiv**: [2601.19144](https://arxiv.org/abs/2601.19144)  
 **代码**: 无  
 **领域**: 机器人  
-**关键词**: 网格存储, 乱序检索, 最大容量, k-bounded perturbation, 鲁棒存储, 重定位最小化
+**关键词**: 网格存储, 乱序检索, 最大容量, k-bounded perturbation, 鲁棒存储, 重定位最小化  
+**网页版**: [https://papernotes.org/AAAI2026/robotics/robust_out-of-order_retrieval_for_grid-based_storage_at_maximum_capacity/](https://papernotes.org/AAAI2026/robotics/robust_out-of-order_retrieval_for_grid-based_storage_at_maximum_capacity/)  
 
 ## 一句话总结
 
 针对满载 2D 网格存储系统中检索顺序不确定的问题，提出 k-bounded perturbation 不确定性模型，证明 Θ(k) 列宽是零重定位的充要条件，并给出高效鲁棒存储求解器与贪心检索策略，当 k ≤ 0.5c 时几乎消除重定位，k 到达 c 时仍减少 50%+ 重定位。
 
-## 动机
+## 研究背景与动机
 
 1. **满载存储效率矛盾**：高密度网格存储（如拼图式存储 PBS）中，存储密度越高，任意货物的可达性越差；满载时问题尤为严峻。
 2. **检索顺序不可预知**：先前工作假设存储/检索顺序完全已知，但实际物流场景（末端配送中心、集装箱码头）中检索顺序在存储阶段之后才确定，甚至动态变化。

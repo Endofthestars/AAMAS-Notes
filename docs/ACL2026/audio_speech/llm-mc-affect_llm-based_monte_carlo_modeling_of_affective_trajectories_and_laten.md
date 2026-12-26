@@ -13,6 +13,9 @@ tags:
   - "人际动态"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/audio_speech/llm-mc-affect_llm-based_monte_carlo_modeling_of_affective_trajectories_and_laten/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/llm-mc-affect_llm-based_monte_carlo_modeling_of_affective_trajectories_and_laten/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM-MC-Affect: LLM-Based Monte Carlo Modeling of Affective Trajectories and Latent Ambiguity for Interpersonal Dynamic Insight
 
 **会议**: ACL2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开链接（缓存未给出代码地址）  
 **领域**: 情感计算 / 对话分析 / 教育对话  
 **关键词**: 概率情感建模、蒙特卡洛采样、情感轨迹、潜在歧义、人际动态  
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/llm-mc-affect_llm-based_monte_carlo_modeling_of_affective_trajectories_and_laten/](https://papernotes.org/ACL2026/audio_speech/llm-mc-affect_llm-based_monte_carlo_modeling_of_affective_trajectories_and_laten/)  
 
 ## 一句话总结
 这篇论文提出 LLM-MC-Affect，把对话中的情感从单点标签改写成由随机 LLM 解码近似的潜在分布，再用均值、方差、互相关和斜率指标分析师生对话里的情感同步与主导关系。
@@ -104,7 +108,7 @@ LLM 直接打正负情感分时容易把符号搞反。方法先要求模型在 
 | 温度敏感性 | Utterance 6，GPT-4.1 | $\tau=0.1$ 时均值约 $-0.12$、方差 $0.010$；$\tau=1.0$ 时方差增至 $0.024$ | 温度升高让歧义更可见，但不等价于情感均值失控 |
 | 均值稳定性 | Personification 全温度范围 | Utterance 6 的均值在约 $-0.11$ 到 $-0.26$ 间波动 | 方差明显变化时，中心情感倾向仍较稳定 |
 | 轨迹收敛性 | 教师情感轨迹 | 不同 $\tau$ 下都呈现 Turn 2 附近下探、随后到 Turn 7 转强正向的趋势 | 方法能过滤一部分随机采样噪声，保留主要情感信号 |
-| 统计解释 | NCCF + 斜率 | $L^*=+1$ 且 $R_{TS}=0.999$，$eta_T,eta_S$ 均为正 | 支持“教师前一轮情绪可预测学生后一轮情绪”的解释 |
+| 统计解释 | NCCF + 斜率 | $L^*=+1$ 且 $R_{TS}=0.999$，$\beta_T,\beta_S$ 均为正 | 支持“教师前一轮情绪可预测学生后一轮情绪”的解释 |
 
 ### 关键发现
 - Monte Carlo 方差不是简单噪声，而是论文用来显式表示情感歧义的核心变量。

@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_nlp/interchangeable_token_embeddings_for_extendable_vocabulary_and_alpha-equivalence/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_nlp/interchangeable_token_embeddings_for_extendable_vocabulary_and_alpha-equivalence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interchangeable Token Embeddings for Extendable Vocabulary and Alpha-Equivalence
 
 **会议**: ICML 2025  
 **arXiv**: [2410.17161](https://arxiv.org/abs/2410.17161)  
 **代码**: [necrashter.github.io/interchangeable-token-embeddings](https://necrashter.github.io/interchangeable-token-embeddings)  
 **领域**: LLM/NLP  
-**关键词**: 可互换 token 嵌入, 词表扩展, Alpha-equivalence, 形式推理, Transformer
+**关键词**: 可互换 token 嵌入, 词表扩展, Alpha-equivalence, 形式推理, Transformer  
+**网页版**: [https://papernotes.org/ICML2025/llm_nlp/interchangeable_token_embeddings_for_extendable_vocabulary_and_alpha-equivalence/](https://papernotes.org/ICML2025/llm_nlp/interchangeable_token_embeddings_for_extendable_vocabulary_and_alpha-equivalence/)  
 
 ## 一句话总结
 
@@ -141,12 +145,6 @@ tags:
 - 实验充分度: ⭐⭐⭐⭐⭐ — 三个任务覆盖不同难度，消融完整，与 LLM 对比，计算效率分析齐全
 - 写作质量: ⭐⭐⭐⭐⭐ — 问题形式化清晰，图表设计优秀（热力图直观展示泛化能力），叙述逻辑通顺
 - 价值: ⭐⭐⭐⭐ — 在形式推理领域有明确价值，但适用范围限于存在可互换 token 的场景
-
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
 
 <!-- RELATED:START -->
 

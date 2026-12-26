@@ -13,17 +13,21 @@ tags:
   - "即插即用防御"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/others/strap-vit_segregated_tokens_with_randomized_--_transformations_for_defense_again/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/others/strap-vit_segregated_tokens_with_randomized_--_transformations_for_defense_again/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STRAP-ViT: Segregated Tokens with Randomized Transformations for Defense against Adversarial Patches in ViTs
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.12688](https://arxiv.org/abs/2603.12688)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: 对抗补丁防御, Vision Transformer, Jensen-Shannon散度, token分离, 随机变换, 即插即用防御
+**关键词**: 对抗补丁防御, Vision Transformer, Jensen-Shannon散度, token分离, 随机变换, 即插即用防御  
+**网页版**: [https://papernotes.org/CVPR2025/others/strap-vit_segregated_tokens_with_randomized_--_transformations_for_defense_again/](https://papernotes.org/CVPR2025/others/strap-vit_segregated_tokens_with_randomized_--_transformations_for_defense_again/)  
 
 ## 一句话总结
-STRAP-ViT 提出一种无需训练的即插即用 ViT 防御模块，利用 Jensen-Shannon 散度将受对抗补丁影响的 token 从正常 token 中分离出来，再通过随机复合变换消除其对抗效应，在多种 ViT 架构和攻击方法下实现了接近干净基线 2-3% 的鲁棒精度。
-该方法的核心优势在于完全不需要重训练或微调现有模型。
+
+STRAP-ViT 提出一种无需训练的即插即用 ViT 防御模块，利用 Jensen-Shannon 散度将受对抗补丁影响的 token 从正常 token 中分离出来，再通过随机复合变换消除其对抗效应，在多种 ViT 架构和攻击方法下实现了接近干净基线 2-3% 的鲁棒精度。该方法的核心优势在于完全不需要重训练或微调现有模型。
 
 ## 研究背景与动机
 **领域现状**：Vision Transformer 已成为视觉 AI 核心架构，广泛部署于自动驾驶、监控、医疗影像等高价值场景，各公司每季度投入数百亿美元用于 AI 基础设施。

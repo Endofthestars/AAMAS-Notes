@@ -13,6 +13,9 @@ tags:
   - "知识蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/graph_learning/graphnarrator/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/graph_learning/graphnarrator/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GraphNarrator: Generating Textual Explanations for Graph Neural Networks
 
 **会议**: ACL 2025  
@@ -20,12 +23,11 @@ tags:
 **代码**: 无  
 **领域**: 图学习  
 **关键词**: GNN可解释性, 自然语言解释, 文本属性图, 专家迭代, 知识蒸馏  
+**网页版**: [https://papernotes.org/ACL2025/graph_learning/graphnarrator/](https://papernotes.org/ACL2025/graph_learning/graphnarrator/)  
 
 ## 一句话总结
 
 GraphNarrator是首个为图神经网络生成自然语言解释的方法，通过显著性图语言化生成伪标签、信息论指标驱动的专家迭代自改进、以及知识蒸馏训练端到端解释器，实现了忠实、简洁且人类友好的GNN决策解释。
-
----
 
 ## 研究背景与动机
 
@@ -34,8 +36,6 @@ GraphNarrator是首个为图神经网络生成自然语言解释的方法，通�
 **现有方法的局限性：** (1) 显著性图/特征重要性方法（如GNNExplainer）仅给出重要性分数，无法解释语义信息；(2) 在多节点子图中，逐token的重要性标注过于碎片化和冗余；(3) 外部语言模型对模型内部决策过程缺乏认知，零样本生成的解释不可靠。
 
 **核心动机：** 自然语言解释具有总结性、简洁性和可读性，是更适合人类理解的解释模态。但缺乏真实标注的解释数据，需要解决"无标签训练高质量解释生成器"的核心挑战。
-
----
 
 ## 方法详解
 

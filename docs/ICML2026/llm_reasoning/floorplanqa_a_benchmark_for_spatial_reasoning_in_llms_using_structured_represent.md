@@ -13,6 +13,9 @@ tags:
   - "LLM 诊断基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/floorplanqa_a_benchmark_for_spatial_reasoning_in_llms_using_structured_represent/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/floorplanqa_a_benchmark_for_spatial_reasoning_in_llms_using_structured_represent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FloorplanQA: A Benchmark for Spatial Reasoning in LLMs Using Structured Representations
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://OldDelorean.github.io/FloorplanQA/ (项目页)  
 **领域**: LLM 评测 / 空间推理 / 室内布局  
 **关键词**: 空间推理、结构化表示、JSON 布局、几何推断、LLM 诊断基准  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/floorplanqa_a_benchmark_for_spatial_reasoning_in_llms_using_structured_represent/](https://papernotes.org/ICML2026/llm_reasoning/floorplanqa_a_benchmark_for_spatial_reasoning_in_llms_using_structured_represent/)  
 
 ## 一句话总结
 FloorplanQA 用 2,000 个 JSON/XML 格式的 2D 室内布局 + 16,000 道几何题（距离/可见性/路径/放置等）系统性诊断了 15 个前沿 LLM 的"纯符号空间推理"能力，发现它们能算简单距离却普遍栽在并集、规划和约束满足上，且 Python 工具增强能修复算术错误但救不了算法层面的失败。
@@ -116,12 +120,6 @@ FloorplanQA 想干一件事：给定一段纯符号的 2D 室内布局（JSON/XM
 - 实验充分度: ⭐⭐⭐⭐⭐ 15 个模型 × 8 题型 × 4 类布局 + 4 组消融（输入格式 / 语义扰动 / 工具增强 / VLM 渲染），全面到几乎可以一手覆盖未来一年的对比需求。
 - 写作质量: ⭐⭐⭐⭐ 三层任务分类讲得很清晰，工具增强反向退化和重叠率与精度的相关分析尤其有洞察力。
 - 价值: ⭐⭐⭐⭐⭐ 给"LLM + 空间推理"方向提供了第一个能精确分项判分的诊断基准，对 agent / 建筑设计 / 具身 AI 都有直接参考价值。
-
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
 
 <!-- RELATED:START -->
 

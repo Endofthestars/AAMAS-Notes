@@ -12,6 +12,9 @@ tags:
   - "异步时间步调度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/uniform_discrete_diffusion_with_metric_path_for_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/uniform_discrete_diffusion_with_metric_path_for_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uniform Discrete Diffusion with Metric Path for Video Generation
 
 **会议**: ICLR 2026  
@@ -19,7 +22,8 @@ tags:
 **论文**: OpenReview  
 **代码**: https://github.com/baaivision/URSA  
 **领域**: 视频生成 / 扩散模型  
-**关键词**: 离散扩散, 视频生成, metric path, 长视频, 异步时间步调度
+**关键词**: 离散扩散, 视频生成, metric path, 长视频, 异步时间步调度  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/uniform_discrete_diffusion_with_metric_path_for_video_generation/](https://papernotes.org/ICLR2026/video_generation/uniform_discrete_diffusion_with_metric_path_for_video_generation/)  
 
 ## 一句话总结
 URSA 把图像和视频生成重新表述为离散视觉 token 上的全局迭代细化过程，用基于 token 嵌入距离的线性化 metric path、分辨率相关时间步平移和逐帧异步噪声调度，让离散扩散在文本到视频、图生视频和高分辨率图像生成上接近甚至追平一批连续扩散模型。
@@ -63,7 +67,7 @@ $$
 p_t(x \mid x_1)=\mathrm{softmax}(-\beta_t d(x,x_1)).
 $$
 
-当 $t=0$ 时，$eta_0=0$，所有 token 概率相同，相当于均匀类别噪声；当 $t \rightarrow 1$ 时，$eta_t \rightarrow \infty$，概率集中到距离目标最近、也就是目标 token 自身。中间时间步的 token 则按照 embedding 距离逐渐偏向真实 token。作者进一步把调度器写成 $eta_t=c(\frac{t}{1-t})^\alpha$，通过 $c$ 和 $\alpha$ 控制 $t$ 与平均扰动距离 $d(x_t,x_1)$ 之间的关系。
+当 $t=0$ 时，$\beta_0=0$，所有 token 概率相同，相当于均匀类别噪声；当 $t \rightarrow 1$ 时，$\beta_t \rightarrow \infty$，概率集中到距离目标最近、也就是目标 token 自身。中间时间步的 token 则按照 embedding 距离逐渐偏向真实 token。作者进一步把调度器写成 $\beta_t=c(\frac{t}{1-t})^\alpha$，通过 $c$ 和 $\alpha$ 控制 $t$ 与平均扰动距离 $d(x_t,x_1)$ 之间的关系。
 
 这个设计的关键不是“换一个 softmax 公式”，而是让离散扩散获得类似连续扩散里噪声强度的连续刻度。论文发现，当 $t$ 和 noisy token 到 clean token 的 embedding 距离近似线性相关时，模型更容易学习从粗语义到细节的层级恢复；如果路径太弯或太集中，训练时间的大量区间会对应过强或过弱的扰动，模型看到的难度分布就会失衡。
 

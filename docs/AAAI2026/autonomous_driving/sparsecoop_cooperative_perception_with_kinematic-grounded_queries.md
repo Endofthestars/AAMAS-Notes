@@ -13,13 +13,17 @@ tags:
   - "车路协同"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/autonomous_driving/sparsecoop_cooperative_perception_with_kinematic-grounded_queries/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/sparsecoop_cooperative_perception_with_kinematic-grounded_queries/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SparseCoop: Cooperative Perception with Kinematic-Grounded Queries
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.06838](https://arxiv.org/abs/2512.06838)  
 **代码**: [github.com/wang-jh18-SVM/SparseCoop](https://github.com/wang-jh18-SVM/SparseCoop)  
 **领域**: 自动驾驶  
-**关键词**: 协同感知, 稀疏查询, 3D目标检测与跟踪, V2X通信, 车路协同
+**关键词**: 协同感知, 稀疏查询, 3D目标检测与跟踪, V2X通信, 车路协同  
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/sparsecoop_cooperative_perception_with_kinematic-grounded_queries/](https://papernotes.org/AAAI2026/autonomous_driving/sparsecoop_cooperative_perception_with_kinematic-grounded_queries/)  
 
 ## 一句话总结
 
@@ -33,18 +37,18 @@ tags:
 
 ### 现有方法的三大困境
 
-#### 1. 密集 BEV 特征的根本缺陷
+### 1. 密集 BEV 特征的根本缺陷
 主流方法共享密集 BEV 特征图提供统一空间网格，但存在：
 - **通信和计算成本随感知范围二次增长**
 - **抽象的场景级特征难以在不同智能体间精确对齐**（尤其在时间异步和视角差异下）
 
-#### 2. 稀疏查询方法的新问题
+### 2. 稀疏查询方法的新问题
 新兴的稀疏查询方法虽然更高效，但面临：
 - **几何表示不足**：通常仅用单个参考点锚定查询，无法处理大视角旋转和时间偏移
 - **融合策略欠优**：简单线性网络（表达力有限）或全局注意力（忽略自车传感器数据的细粒度上下文）
 - **训练不稳定**：不同智能体视角和遮挡导致共同观测对象稀少，正样本不足
 
-#### 3. 伪稀疏的局限
+### 3. 伪稀疏的局限
 很多"稀疏"方法仍依赖密集 BEV 组件，继承了计算规模问题。
 
 ## 方法详解

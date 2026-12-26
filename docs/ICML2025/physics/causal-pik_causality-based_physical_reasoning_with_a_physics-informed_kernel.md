@@ -13,13 +13,17 @@ tags:
   - "主动探索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/physics/causal-pik_causality-based_physical_reasoning_with_a_physics-informed_kernel/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/physics/causal-pik_causality-based_physical_reasoning_with_a_physics-informed_kernel/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causal-PIK: Causality-based Physical Reasoning with a Physics-Informed Kernel
 
 **会议**: ICML 2025  
 **arXiv**: [2505.22861](https://arxiv.org/abs/2505.22861)  
 **代码**: 无  
 **领域**: 科学计算  
-**关键词**: 物理推理, 因果推理, 贝叶斯优化, 物理信息核函数, 主动探索
+**关键词**: 物理推理, 因果推理, 贝叶斯优化, 物理信息核函数, 主动探索  
+**网页版**: [https://papernotes.org/ICML2025/physics/causal-pik_causality-based_physical_reasoning_with_a_physics-informed_kernel/](https://papernotes.org/ICML2025/physics/causal-pik_causality-based_physical_reasoning_with_a_physics-informed_kernel/)  
 
 ## 一句话总结
 
@@ -196,12 +200,6 @@ $$f(\bm{x}) = \begin{cases} (1 - \frac{d_c}{\text{dist}(\bm{s}_0, \bm{s}_g)}) \c
 | 实用价值 | 3 | 限于 2D 物理拼图场景，向真实机器人的迁移尚待验证 |
 | 写作质量 | 4 | 方法阐述清晰，图表直观，与认知科学的联系有说服力 |
 | **总评** | **4.0** | 优秀的方法论贡献，将因果推理与 BO 巧妙结合 |
-
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
 
 <!-- RELATED:START -->
 

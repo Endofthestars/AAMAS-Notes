@@ -8,12 +8,16 @@ tags:
   - "代码智能"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/code_intelligence/share_text_to_sql_correction/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/code_intelligence/share_text_to_sql_correction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SHARE: An SLM-based Hierarchical Action CorREction Assistant for Text-to-SQL
 
 **会议**: ACL 2025  
 **arXiv**: [2506.00391](https://arxiv.org/abs/2506.00391)  
 **代码**: [GitHub](https://github.com/quge2023/SHARE)  
-**领域**: 其他
+**领域**: 其他  
+**网页版**: [https://papernotes.org/ACL2025/code_intelligence/share_text_to_sql_correction/](https://papernotes.org/ACL2025/code_intelligence/share_text_to_sql_correction/)  
 
 ## 一句话总结
 
@@ -129,13 +133,6 @@ SHARE-8B 在 BIRD 上实现 14.80% 的相对提升，且推理成本仅为最经
 - Self-correction: 无需执行反馈的自主纠正（Liu & Tan, 2024; Askari et al., 2024）
 - Action model: 将任务分解为过程式动作轨迹（Zhang et al., 2024）
 - MAGIC: 当前 SOTA 的 text-to-SQL 自纠正方法
-
-## 评分
-
-- **新颖性**: ★★★★☆ — 动作轨迹转换加模块化纠正的设计很有创意
-- **技术深度**: ★★★★☆ — 三阶段管道设计和自演化训练策略设计精细
-- **实验充分性**: ★★★★★ — 4个benchmark + 多个生成器 + 低资源分析 + 跨方言测试
-- **实用价值**: ★★★★☆ — 低成本辅助纠正在隐私受限的实际场景中非常有价值
 
 <!-- RELATED:START -->
 

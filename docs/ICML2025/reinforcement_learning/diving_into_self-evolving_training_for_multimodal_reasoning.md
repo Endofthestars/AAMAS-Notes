@@ -13,13 +13,17 @@ tags:
   - "温度自适应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/reinforcement_learning/diving_into_self-evolving_training_for_multimodal_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/diving_into_self-evolving_training_for_multimodal_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diving into Self-Evolving Training for Multimodal Reasoning
 
 **会议**: ICML 2025  
 **arXiv**: [2412.17451](https://arxiv.org/abs/2412.17451)  
 **代码**: [https://mstar-lmm.github.io](https://mstar-lmm.github.io)  
 **领域**: 强化学习  
-**关键词**: 自演化训练, 多模态推理, 过程奖励模型, 探索-利用平衡, 温度自适应
+**关键词**: 自演化训练, 多模态推理, 过程奖励模型, 探索-利用平衡, 温度自适应  
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/diving_into_self-evolving_training_for_multimodal_reasoning/](https://papernotes.org/ICML2025/reinforcement_learning/diving_into_self-evolving_training_for_multimodal_reasoning/)  
 
 ## 一句话总结
 
@@ -187,12 +191,6 @@ Top-2 是最佳选择，平衡了响应质量和多样性。
 - 实验充分度: ⭐⭐⭐⭐⭐ — 三因素逐一控制实验、三个模型尺寸、五个基准、详尽的动态分析
 - 写作质量: ⭐⭐⭐⭐⭐ — 结构清晰、逻辑紧密、从分析到方案的推导自然流畅
 - 价值: ⭐⭐⭐⭐ — 为多模态自演化训练提供了系统性指南，但部分结论可能随 PRM 进步而改变
-
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
 
 <!-- RELATED:START -->
 

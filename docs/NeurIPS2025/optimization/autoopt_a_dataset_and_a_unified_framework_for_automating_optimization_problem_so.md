@@ -13,13 +13,17 @@ tags:
   - "手写识别"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/autoopt_a_dataset_and_a_unified_framework_for_automating_optimization_problem_so/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/autoopt_a_dataset_and_a_unified_framework_for_automating_optimization_problem_so/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoOpt: A Dataset and a Unified Framework for Automating Optimization Problem Solving
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21436](https://arxiv.org/abs/2510.21436)  
 **代码**: [https://github.com/Shobhit1201/AutoOpt](https://github.com/Shobhit1201/AutoOpt)  
 **领域**: 优化自动化  
-**关键词**: 图像OCR, LaTeX转PYOMO, 双层优化求解, 数学规划, 手写识别
+**关键词**: 图像OCR, LaTeX转PYOMO, 双层优化求解, 数学规划, 手写识别  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/autoopt_a_dataset_and_a_unified_framework_for_automating_optimization_problem_so/](https://papernotes.org/NeurIPS2025/optimization/autoopt_a_dataset_and_a_unified_framework_for_automating_optimization_problem_so/)  
 
 ## 一句话总结
 AutoOpt 构建了首个优化问题图像到代码的端到端框架——11554 张优化公式图像（手写+印刷）的 AutoOpt-11k 数据集 + M1 混合编码器（ResNet+Swin→mBART）图像转 LaTeX（BLEU 96.70）+ M2 DeepSeek-Coder LaTeX 转 PYOMO + M3 双层分解求解器，框架级成功率 94.20%。
@@ -118,7 +122,7 @@ AutoOpt 构建了首个优化问题图像到代码的端到端框架——11554 
 - **数据集构成细节**：11554 张图像中 5070 手写 + 6484 印刷；10838 单目标 + 159 多目标 + 399 多层 + 158 随机优化；2130 线性 + 9122 非线性；2580 凸 + 3574 非凸——覆盖广泛
 - **M1 图像预处理**：768×1024 中心填充 + 对比度增强 + 锐化滤波——针对手写公式中常见的低对比度和模糊问题
 - **NOUGAT 迁移学习的效果**：从通用文档 OCR 预训练权重出发微调到数学公式域，CER 从 0.044 降到 0.029——迁移学习关键
-- **框架可靠性估计方法**：$(1-	ext{CER}_{M1}) 	imes (1-	ext{CER}_{M2}) = (1-0.0286) 	imes (1-0.0825) = 89.12\%$ 作为下界
+- **框架可靠性估计方法**：$(1-\text{CER}_{M1}) \times (1-\text{CER}_{M2}) = (1-0.0286) \times (1-0.0825) = 89.12\%$ 作为下界
 - **与 Wolfram Alpha/Mathematica 的区别**：这些工具需要文本输入，AutoOpt 直接从图像端到端求解
 
 - **评分详细说明**：AutoOpt开创了优化问题OCR到求解的完整工作流，数据和代码均已公开，但仅处理单页公式和中等规模问题

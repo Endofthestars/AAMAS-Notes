@@ -15,13 +15,17 @@ tags:
   - "Brier Score"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_reasoning/reasoning_models_better_express_their_confidence/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/reasoning_models_better_express_their_confidence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning Models Better Express Their Confidence
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.14489](https://arxiv.org/abs/2505.14489)  
 **代码**: [GitHub](https://github.com/MattYoon/reasoning-models-confidence)  
 **领域**: LLM推理  
-**关键词**: confidence calibration, reasoning models, chain-of-thought, slow thinking, verbalized confidence, ECE, Brier Score
+**关键词**: confidence calibration, reasoning models, chain-of-thought, slow thinking, verbalized confidence, ECE, Brier Score  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/reasoning_models_better_express_their_confidence/](https://papernotes.org/NeurIPS2025/llm_reasoning/reasoning_models_better_express_their_confidence/)  
 
 ## 一句话总结
 系统性证明推理模型（extended CoT）比非推理模型具有显著更优的置信度校准能力，并揭示"慢思考"行为（探索替代方案、回溯、验证）是校准提升的根本来源。
@@ -124,12 +128,6 @@ tags:
 - **vs Probing-based置信度估计（Kadavath等）**: 需要模型内部隐状态，适用范围受限；本文方法基于语言化输出，完全黑盒兼容
 - **vs 一致性采样（Self-CheckGPT等）**: 多次采样成本高（N倍推理开销），本文单次推理即可获得更好校准
 - **vs 同期工作（Zhang等 reasoning probes）**: 他们从隐状态训练probe优化CoT生成，本文聚焦分析慢思考为何天然改善校准，两者互补
-
-## 评分
-- 新颖性: ⭐⭐⭐⭐ 首次系统揭示推理模型在置信度校准上的优势，并归因于慢思考机制
-- 实验充分度: ⭐⭐⭐⭐⭐ 6个模型×6个数据集×多维度消融+ICL验证，非常全面
-- 写作质量: ⭐⭐⭐⭐⭐ 逻辑链清晰（现象→归因→消融→验证），图表精美
-- 价值: ⭐⭐⭐⭐ 对推理模型的可靠性评估和部署有直接指导意义
 
 <!-- RELATED:START -->
 

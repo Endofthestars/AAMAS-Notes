@@ -13,13 +13,17 @@ tags:
   - "表格数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/computational_biology/autoencoding_random_forests/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/autoencoding_random_forests/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Autoencoding Random Forests
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.21441](https://arxiv.org/abs/2505.21441)  
 **代码**: [https://github.com/bips-hb/RFAE](https://github.com/bips-hb/RFAE)  
 **领域**: 计算生物  
-**关键词**: 随机森林, 自编码器, 扩散映射, 谱分解, 表格数据
+**关键词**: 随机森林, 自编码器, 扩散映射, 谱分解, 表格数据  
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/autoencoding_random_forests/](https://papernotes.org/NeurIPS2025/computational_biology/autoencoding_random_forests/)  
 
 ## 一句话总结
 RFAE 首次为随机森林构建了原则性的编码-解码框架——利用 RF 核的正定性和普适性进行扩散映射谱分解得到低维编码，通过 k-NN 回归在叶节点空间中解码回原始特征，在 20 个表格数据集上重建质量排名 1.80（大幅优于 TVAE 3.38、AE 3.27），并成功应用于 MNIST 重建和 scRNA-seq 批次效应去除。
@@ -117,7 +121,7 @@ RFAE 首次为随机森林构建了原则性的编码-解码框架——利用 R
 
 ### 方法补充说明
 - **编码过程的复杂度分析**：谱分解需要 $O(n^2 d)$ 时间构建核矩阵和 $O(n^3)$ 做特征分解，对大数据集可通过 Nyström 近似降低到 $O(nm^2)$（$m$ 个锚点）
-- **k-NN 解码的一致性保证**（Theorem 4.4）：当训练样本 $n 	o \infty$ 且 $k/n 	o 0, k 	o \infty$ 时，解码重建误差收敛到贝叶斯最优——这是对随机森林解码能力的首个普适一致性结果
+- **k-NN 解码的一致性保证**（Theorem 4.4）：当训练样本 $n \to \infty$ 且 $k/n \to 0, k \to \infty$ 时，解码重建误差收敛到贝叶斯最优——这是对随机森林解码能力的首个普适一致性结果
 - **与深度自编码器的本质区别**：RFAE 的编码器是非参数的（由 RF 核决定），解码器也是非参数的（k-NN），不存在过拟合风险但灵活性受核函数限制
 - **scRNA-seq 应用的意义**：批次效应是单细胞组学的核心挑战，RFAE 的非线性嵌入能在保留细胞类型结构的同时消除技术批次差异
 

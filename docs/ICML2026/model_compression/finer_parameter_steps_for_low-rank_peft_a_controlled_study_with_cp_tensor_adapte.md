@@ -13,6 +13,9 @@ tags:
   - "消融研究"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/finer_parameter_steps_for_low-rank_peft_a_controlled_study_with_cp_tensor_adapte/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/finer_parameter_steps_for_low-rank_peft_a_controlled_study_with_cp_tensor_adapte/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Finer Parameter Steps for Low-Rank PEFT: A Controlled Study with CP Tensor Adapters
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 暂未公开  
 **领域**: 模型压缩  
 **关键词**: 参数高效微调、CP 张量分解、LoRA、预算粒度、消融研究  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/finer_parameter_steps_for_low-rank_peft_a_controlled_study_with_cp_tensor_adapte/](https://papernotes.org/ICML2026/model_compression/finer_parameter_steps_for_low-rank_peft_a_controlled_study_with_cp_tensor_adapte/)  
 
 ## 一句话总结
 作者把 LoRA 的"按 rank 增长"换成"按 CP 张量分量增长"，让单步参数增量从 4096 降到 193 (小 21×)，并在 OPT-1.3B / SST-2/RTE/BoolQ 上做严格 controlled study 证明：更细的参数粒度可以作为"诊断 PEFT 预算敏感度"的工具，但本身并不能换来更好的准确率-预算曲线——这是一个清醒的负-中性结论而非"我家方法更强"的宣传。
@@ -141,12 +145,6 @@ PEFT 比较里最容易翻车的地方，是看似 0.2% 的提升其实淹在 se
 - 实验充分度: ⭐⭐⭐⭐ controlled protocol 严格、100-seed 确认到位，但只 OPT-1.3B 三任务略窄
 - 写作质量: ⭐⭐⭐⭐⭐ 诚实程度罕见，主动声明 CP 抽样优势、不宣称 SOTA，方法论叙述清晰
 - 价值: ⭐⭐⭐⭐ 不是新算法，但 framing 改变后续 PEFT 比较协议；对调参党、评测党、Reviewer 都是必读
-
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
 
 <!-- RELATED:START -->
 

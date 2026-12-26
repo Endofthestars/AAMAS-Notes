@@ -13,17 +13,21 @@ tags:
   - "test-time intervention"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/constructive_distortion_improving_mllms_with_attention-guided_image_warping/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/constructive_distortion_improving_mllms_with_attention-guided_image_warping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Constructive Distortion: Improving MLLMs with Attention-Guided Image Warping
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.09741](https://arxiv.org/abs/2510.09741)  
 **代码**: [项目页](https://dwipddalal.github.io/Attwarp/)  
 **领域**: 多模态VLM  
-**关键词**: MLLM, image warping, attention-guided, fine-grained perception, test-time intervention
+**关键词**: MLLM, image warping, attention-guided, fine-grained perception, test-time intervention  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/constructive_distortion_improving_mllms_with_attention-guided_image_warping/](https://papernotes.org/ICLR2026/multimodal_vlm/constructive_distortion_improving_mllms_with_attention-guided_image_warping/)  
 
 ## 一句话总结
-提出 AttWarp，一种即插即用的测试时图像变形方法，利用 MLLM 自身的跨模态注意力图进行矩形网格重采样，
-扩展高注意力区域、压缩低注意力区域，在5个基准和4个 MLLM 上一致提升准确率、改善组合推理和减少幻觉。
+
+提出 AttWarp，一种即插即用的测试时图像变形方法，利用 MLLM 自身的跨模态注意力图进行矩形网格重采样，扩展高注意力区域、压缩低注意力区域，在5个基准和4个 MLLM 上一致提升准确率、改善组合推理和减少幻觉。
 
 ## 研究背景与动机
 **领域现状**: 多模态大语言模型（MLLM）如 LLaVA、Qwen-VL 在图像对话和推理方面取得进展，但在细粒度感知方面仍有明显缺陷——遗漏小目标、混淆相似物体、误解空间关系。

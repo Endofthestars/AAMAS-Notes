@@ -13,19 +13,21 @@ tags:
   - "cross-lingual alignment"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multilingual_mt/just_go_parallel_improving_the_multilingual_capabilities_of_large_language_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/just_go_parallel_improving_the_multilingual_capabilities_of_large_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Just Go Parallel: Improving the Multilingual Capabilities of Large Language Models
 
 **会议**: ACL 2025  
 **arXiv**: [2506.13044](https://arxiv.org/abs/2506.13044)  
 **代码**: [nusnlp/just-go-parallel](https://github.com/nusnlp/just-go-parallel)  
 **领域**: Multilingual / MT  
-**关键词**: parallel data, multilingual LLM, continual pre-training, translation, cross-lingual alignment
+**关键词**: parallel data, multilingual LLM, continual pre-training, translation, cross-lingual alignment  
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/just_go_parallel_improving_the_multilingual_capabilities_of_large_language_model/](https://papernotes.org/ACL2025/multilingual_mt/just_go_parallel_improving_the_multilingual_capabilities_of_large_language_model/)  
 
 ## 一句话总结
 
 系统研究在 decoder-only LLM 训练中加入平行数据对多语言能力的影响：平行数据放在训练末期效果最好且显著优于等量单语数据；LLM 无法自动泛化到训练方向的反向翻译（reversal curse）。
-
----
 
 ## 研究背景与动机
 
@@ -34,8 +36,6 @@ tags:
 - **核心矛盾**：decoder LLM 通常忽视平行数据——这是否是一个代价高昂的错误决策？
 - **本文切入点**：在总训练量固定的前提下，设计 7 种控制实验（无平行 / 单语替代 / 非相邻 / 前置 / 分散 / 末置全向 / 末置单向），系统回答"平行数据有没有用、怎么用最好"。
 - **核心 idea**：平行数据以"第二阶段训练"形式放在末期对翻译和多语言常识推理的提升最大；首置会导致灾难性遗忘，而 LLM 无法自动泛化到反向翻译方向。
-
----
 
 ## 方法详解
 
@@ -145,12 +145,6 @@ tags:
 ## 相关工作与启发
 - **vs CLO (Lee et al.)**：CLO 用 DPO 做跨语言迁移，本文用平行数据继续预训练——两者可互补
 - **vs XLM/mBART**：encoder/encoder-decoder 模型的平行数据策略已成熟，本文将其扩展到 decoder-only
-
-## 评分
-- 新颖性: ⭐⭐⭐⭐ 系统性对比研究+多个重要发现
-- 实验充分度: ⭐⭐⭐⭐⭐ 7种设置×多语言×多任务，极其充分
-- 写作质量: ⭐⭐⭐⭐⭐ 实验设计严谨，结论清晰
-- 价值: ⭐⭐⭐⭐⭐ 对多语言LLM训练有直接指导价值
 
 <!-- RELATED:START -->
 

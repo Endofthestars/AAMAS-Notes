@@ -13,6 +13,9 @@ tags:
   - "持续预训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_efficiency/ladm_long_context_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_efficiency/ladm_long_context_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LADM: Long-context Training Data Selection with Attention-based Dependency Measurement for LLMs
 
 **会议**: ACL 2025  
@@ -20,12 +23,11 @@ tags:
 **代码**: [ZNLP/LADM](https://github.com/ZNLP/LADM)  
 **领域**: LLM效率  
 **关键词**: 长上下文建模, 数据选择, 注意力机制, 上下文依赖, 持续预训练  
+**网页版**: [https://papernotes.org/ACL2025/llm_efficiency/ladm_long_context_data/](https://papernotes.org/ACL2025/llm_efficiency/ladm_long_context_data/)  
 
 ## 一句话总结
 
 LADM提出了一种基于注意力机制的长上下文训练数据选择框架，通过训练一个小型Long Attention Calculator来计算span间的注意力依赖分数（PFS → AFS → CDS），从大规模语料中高效筛选具有强长程依赖的高质量样本用于持续预训练，仅用1B tokens即可显著提升LLM的长上下文能力。
-
----
 
 ## 研究背景与动机
 
@@ -34,8 +36,6 @@ LADM提出了一种基于注意力机制的长上下文训练数据选择框架�
 **现有方法的局限性：** (1) 简单拼接短文本会导致样本内缺乏跨段依赖，模型倾向于忽略远距离信息；(2) ProLong (Chen et al., 2024a) 将样本分段计算delta perplexity，但忽略了完整上下文中的内在结构和关系；(3) 基于相似度的文档聚合方法（Staniszewski et al., 2023）无法精确度量已有样本内的依赖强度。
 
 **核心动机：** 注意力机制本身具有内在的检索能力——对当前token更相关的历史token分配更高权重。利用这一特性可以精确度量长上下文中的跨段依赖关系。
-
----
 
 ## 方法详解
 

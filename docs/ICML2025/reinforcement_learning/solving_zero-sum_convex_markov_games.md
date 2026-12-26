@@ -13,13 +13,17 @@ tags:
   - "nonconvex-pPL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/reinforcement_learning/solving_zero-sum_convex_markov_games/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/solving_zero-sum_convex_markov_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Solving Zero-Sum Convex Markov Games
 
 **会议**: ICML 2025  
 **arXiv**: [2506.16120](https://arxiv.org/abs/2506.16120)  
 **代码**: 无  
 **领域**: 强化学习 / 博弈论  
-**关键词**: convex Markov games, Nash equilibrium, policy gradient, hidden convexity, nonconvex-pPL
+**关键词**: convex Markov games, Nash equilibrium, policy gradient, hidden convexity, nonconvex-pPL  
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/solving_zero-sum_convex_markov_games/](https://papernotes.org/ICML2025/reinforcement_learning/solving_zero-sum_convex_markov_games/)  
 
 ## 一句话总结
 本文首次为两人零和凸马尔可夫博弈（cMG）中的独立策略梯度方法提供了全局收敛到Nash均衡的理论保证，通过非凸正则化将问题化归为非凸-pPL min-max优化，并设计了嵌套/交替策略梯度算法。
@@ -112,12 +116,6 @@ tags:
 - 写作质量: ⭐⭐⭐⭐ 技术概览清晰，Section 1.1的技术路线图尤其有帮助
 - 价值: ⭐⭐⭐⭐ 对MARL和min-max优化理论都有重要推进，开辟了cMG算法研究的新方向
 - 总体: ⭐⭐⭐⭐ 扎实的理论贡献，为后续cMG实证研究奠定了基础
-
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
 
 <!-- RELATED:START -->
 

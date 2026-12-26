@@ -14,17 +14,21 @@ tags:
   - "环视相机"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/autonomous_driving/m2-occ_resilient_3d_semantic_occupancy_prediction_for_autonomous_driving_with_in/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/m2-occ_resilient_3d_semantic_occupancy_prediction_for_autonomous_driving_with_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # M²-Occ: Resilient 3D Semantic Occupancy Prediction for Autonomous Driving with Incomplete Camera Inputs
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.09737](https://arxiv.org/abs/2603.09737)  
 **代码**: [GitHub](https://github.com/qixi7up/M2-Occ)  
 **领域**: 自动驾驶 / 3D占用预测  
-**关键词**: 语义占用预测, 缺失视角鲁棒性, 掩码重建, 语义原型记忆, 传感器故障, 环视相机
+**关键词**: 语义占用预测, 缺失视角鲁棒性, 掩码重建, 语义原型记忆, 传感器故障, 环视相机  
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/m2-occ_resilient_3d_semantic_occupancy_prediction_for_autonomous_driving_with_in/](https://papernotes.org/CVPR2025/autonomous_driving/m2-occ_resilient_3d_semantic_occupancy_prediction_for_autonomous_driving_with_in/)  
 
 ## 一句话总结
-M²-Occ 针对多相机输入不完整时的语义占用预测问题，提出多视角掩码重建（MMR）模块利用相邻相机重叠区域恢复缺失视角特征，以及特征记忆模块（FMM）通过类级语义原型精炼不确定体素特征，在缺失后视角设置下 IoU 提升 4.93%。
-该工作的重要意义不仅在于方法本身，还在于首次系统研究了占用预测在传感器故障下的行为。
+
+M²-Occ 针对多相机输入不完整时的语义占用预测问题，提出多视角掩码重建（MMR）模块利用相邻相机重叠区域恢复缺失视角特征，以及特征记忆模块（FMM）通过类级语义原型精炼不确定体素特征，在缺失后视角设置下 IoU 提升 4.93%。该工作的重要意义不仅在于方法本身，还在于首次系统研究了占用预测在传感器故障下的行为。
 
 ## 研究背景与动机
 **领域现状**：3D 语义占用预测（如 SurroundOcc, TPVFormer）为自动驾驶提供密集体素级的几何+语义理解，多相机方案因成本优势受到关注。

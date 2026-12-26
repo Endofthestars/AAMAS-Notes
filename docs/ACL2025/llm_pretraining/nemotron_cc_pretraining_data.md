@@ -13,6 +13,9 @@ tags:
   - "长周期训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_pretraining/nemotron_cc_pretraining_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_pretraining/nemotron_cc_pretraining_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nemotron-CC: Transforming Common Crawl into a Refined Long-Horizon Pretraining Dataset
 
 **会议**: ACL 2025  
@@ -20,7 +23,8 @@ tags:
 **代码**: [NeMo-Curator](https://github.com/NVIDIA/NeMo-Curator)  
 **机构**: NVIDIA
 **领域**: LLM Pretraining / 预训练数据  
-**关键词**: Common Crawl, 数据质量, 分类器集成, 合成数据, 长周期训练
+**关键词**: Common Crawl, 数据质量, 分类器集成, 合成数据, 长周期训练  
+**网页版**: [https://papernotes.org/ACL2025/llm_pretraining/nemotron_cc_pretraining_data/](https://papernotes.org/ACL2025/llm_pretraining/nemotron_cc_pretraining_data/)  
 
 ## 一句话总结
 
@@ -139,12 +143,6 @@ Nemotron-CC-HQ 在 1T 短训练中就超 DCLM **+5.6 MMLU**、**+3.1 均分**；
 - **vs DCLM**: DCLM 用单一 fastText 分类器，仅保留约 10% 数据；Nemotron-CC 用三分类器集成保留更多高质量数据
 - **vs FineWeb-Edu**: FineWeb-Edu 激进过滤到 0.2T 唯一 token，Nemotron-CC 保留 4.4T
 - **vs DSIR/QuRating**: 专注数据选择但不做合成扩展，Nemotron-CC 同时做选择和合成
-
-## 评分
-- 新颖性: ⭐⭐⭐⭐ 分类器集成+合成数据+减少过滤的组合策略在预训练数据领域有新意
-- 实验充分度: ⭐⭐⭐⭐⭐ 1T和15T训练+详细消融+超越Llama 3.1
-- 写作质量: ⭐⭐⭐⭐ 清晰有条理，表格丰富
-- 价值: ⭐⭐⭐⭐⭐ 6.3T开源数据集+超越Llama 3.1的实验结果，极高实用价值
 
 <!-- RELATED:START -->
 

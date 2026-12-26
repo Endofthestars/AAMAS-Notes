@@ -13,13 +13,17 @@ tags:
   - "自动反馈"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_agent/agacci_affiliated_grading_agents_for_criteria-centric_interface_in_educational_c/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_agent/agacci_affiliated_grading_agents_for_criteria-centric_interface_in_educational_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AGACCI: Affiliated Grading Agents for Criteria-Centric Interface in Educational Coding Contexts
 
 **会议**: ICML 2025 (Workshop on Multi-Agent Systems)  
 **arXiv**: [2507.05321](https://arxiv.org/abs/2507.05321)  
 **代码**: 无  
 **领域**: LLM Agent  
-**关键词**: 多Agent系统, 教育评估, 代码评估, rubric对齐, 自动反馈
+**关键词**: 多Agent系统, 教育评估, 代码评估, rubric对齐, 自动反馈  
+**网页版**: [https://papernotes.org/ICML2025/llm_agent/agacci_affiliated_grading_agents_for_criteria-centric_interface_in_educational_c/](https://papernotes.org/ICML2025/llm_agent/agacci_affiliated_grading_agents_for_criteria-centric_interface_in_educational_c/)  
 
 ## 一句话总结
 
@@ -230,12 +234,6 @@ AGACCI 在整体 rubric 准确率上比 baseline **高出约 12 个百分点**�
 - 实验充分度: ⭐⭐⭐ 数据规模有限（360份），缺少消融实验和成本分析，仅与单模型 baseline 对比，Workshop 论文的实验深度
 - 写作质量: ⭐⭐⭐⭐⭐ 结构清晰，每个 Agent 的角色定义明确，附录提供完整 prompt 和运行示例，方便复现
 - 价值: ⭐⭐⭐⭐ 对教育 AI 领域有直接应用价值，角色分解模式可迁移到其他多维度评估场景，但受限于 Workshop 论文的深度
-
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
 
 <!-- RELATED:START -->
 

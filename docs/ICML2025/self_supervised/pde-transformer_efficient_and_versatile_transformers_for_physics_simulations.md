@@ -13,13 +13,17 @@ tags:
   - "多尺度注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/self_supervised/pde-transformer_efficient_and_versatile_transformers_for_physics_simulations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/self_supervised/pde-transformer_efficient_and_versatile_transformers_for_physics_simulations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PDE-Transformer: Efficient and Versatile Transformers for Physics Simulations
 
 **会议**: ICML 2025  
 **arXiv**: [2505.24717](https://arxiv.org/abs/2505.24717)  
 **代码**: [tum-pbs/pde-transformer](https://github.com/tum-pbs/pde-transformer)  
 **领域**: 自监督学习  
-**关键词**: PDE求解, Transformer架构, 物理模拟代理模型, 基础模型预训练, 多尺度注意力
+**关键词**: PDE求解, Transformer架构, 物理模拟代理模型, 基础模型预训练, 多尺度注意力  
+**网页版**: [https://papernotes.org/ICML2025/self_supervised/pde-transformer_efficient_and_versatile_transformers_for_physics_simulations/](https://papernotes.org/ICML2025/self_supervised/pde-transformer_efficient_and_versatile_transformers_for_physics_simulations/)  
 
 ## 一句话总结
 
@@ -198,12 +202,6 @@ $$\mathcal{L}_S = \mathbb{E} \left[ \| \mathcal{M}_\Theta(\mathbf{u}_{\text{in}}
 | 实验充分性 | 9 | 详尽的消融实验、16 种 PDE、多个下游任务 |
 | 写作质量 | 8 | 架构设计动机清晰，图示直观 |
 | **综合** | **8** | 物理模拟 Transformer 架构设计的扎实工作 |
-
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
 
 <!-- RELATED:START -->
 

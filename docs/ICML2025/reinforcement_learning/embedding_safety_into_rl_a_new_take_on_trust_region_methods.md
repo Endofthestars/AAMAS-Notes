@@ -13,13 +13,17 @@ tags:
   - "障碍函数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/reinforcement_learning/embedding_safety_into_rl_a_new_take_on_trust_region_methods/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/embedding_safety_into_rl_a_new_take_on_trust_region_methods/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Embedding Safety into RL: A New Take on Trust Region Methods
 
 **会议**: ICML 2025  
 **arXiv**: [2411.02957](https://arxiv.org/abs/2411.02957)  
 **代码**: [github.com/milosen/ctrpo](https://github.com/milosen/ctrpo)  
 **领域**: 强化学习  
-**关键词**: 安全强化学习, 信赖域方法, 约束MDP, 自然策略梯度, 障碍函数
+**关键词**: 安全强化学习, 信赖域方法, 约束MDP, 自然策略梯度, 障碍函数  
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/embedding_safety_into_rl_a_new_take_on_trust_region_methods/](https://papernotes.org/ICML2025/reinforcement_learning/embedding_safety_into_rl_a_new_take_on_trust_region_methods/)  
 
 ## 一句话总结
 
@@ -178,12 +182,6 @@ $$\bar{H}_C(\theta_k) = G_K(\theta_k) + \beta \phi''(b - V_c(\theta)) \nabla_\th
 - 实验充分度: ⭐⭐⭐⭐ - 8 个任务、9 个基线、5 种子、丰富消融，代价遗憾指标有新意，但缺少高维复杂任务
 - 写作质量: ⭐⭐⭐⭐⭐ - 对 TRPO/CPO/C-TRPO 的几何直觉阐述清晰，理论与实验配合得当
 - 价值: ⭐⭐⭐⭐ - 为安全 RL 提供了简洁实用的改进方向，实现开销极低，值得在更多场景中验证
-
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
 
 <!-- RELATED:START -->
 

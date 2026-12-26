@@ -1,16 +1,20 @@
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/uetrack_a_unified_and_efficient_framework_for_single_object_tracking/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/uetrack_a_unified_and_efficient_framework_for_single_object_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UETrack: A Unified and Efficient Framework for Single Object Tracking
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.01412](https://arxiv.org/abs/2603.01412)  
 **代码**: [https://github.com/kangben258/UETrack](https://github.com/kangben258/UETrack)  
 **领域**: 视频理解  
-**关键词**: single object tracking, multi-modal tracking, mixture of experts, knowledge distillation, efficient inference
+**关键词**: single object tracking, multi-modal tracking, mixture of experts, knowledge distillation, efficient inference  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/uetrack_a_unified_and_efficient_framework_for_single_object_tracking/](https://papernotes.org/CVPR2026/video_understanding/uetrack_a_unified_and_efficient_framework_for_single_object_tracking/)  
 
-## 总结
+## 一句话总结
 
 本文提出 UETrack，一个统一高效的单目标跟踪框架，能同时处理 RGB、深度（Depth）、热红外（Thermal）、事件相机（Event）和语言（Language）五种模态。UETrack 填补了高效多模态跟踪的空白：现有高效跟踪器仅限 RGB，而多模态跟踪器因复杂设计导致速度过慢。核心创新包括：(1) Token-Pooling-based Mixture-of-Experts (TP-MoE)——通过基于相似度的软分配替代传统门控机制，实现高效的专家协作与特化；(2) Target-aware Adaptive Distillation (TAD)——自适应判断每个样本是否适合蒸馏，过滤不可靠的教师信号。在 12 个基准、3 个硬件平台上，UETrack 实现了速度-精度的最优平衡，如 UETrack-B 在 LaSOT 上 69.2% AUC，GPU/CPU/AGX 分别 163/56/60 FPS。
 
-## 动机
+## 研究背景与动机
 
 1. **高效跟踪器仅限 RGB 模态**：现有高效跟踪方法（HiT、MixFormerV2-S 等）几乎全部针对 RGB 场景设计，在复杂环境中（遮挡、光照变化等）单模态信息不足
 2. **多模态跟踪器计算开销大**：SDSTrack、OneTracker、ViPT 等多模态方法依赖复杂的模态融合模块和大模型，推理速度无法满足实时部署需求

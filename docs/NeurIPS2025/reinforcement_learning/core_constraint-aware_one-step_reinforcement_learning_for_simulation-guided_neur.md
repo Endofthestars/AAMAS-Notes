@@ -13,6 +13,9 @@ tags:
   - "scaling graph"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/core_constraint-aware_one-step_reinforcement_learning_for_simulation-guided_neur/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/core_constraint-aware_one-step_reinforcement_learning_for_simulation-guided_neur/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CORE: Constraint-Aware One-Step Reinforcement Learning for Simulation-Guided Neural Network Accelerator Design
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未开源  
 **领域**: 强化学习  
 **关键词**: one-step RL, design space exploration, DNN accelerator, constraint-aware, scaling graph  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/core_constraint-aware_one-step_reinforcement_learning_for_simulation-guided_neur/](https://papernotes.org/NeurIPS2025/reinforcement_learning/core_constraint-aware_one-step_reinforcement_learning_for_simulation-guided_neur/)  
 
 ## 一句话总结
 提出 CORE（Constraint-aware One-step REinforcement learning），一种无 critic 的单步 RL 框架，通过结构化分布采样、scaling-graph 解码器和约束感知的 reward shaping 来高效探索 DNN 加速器的硬件-映射联合设计空间，在 7 个 DNN 模型上取得至少 15× 的 latency 改善。
@@ -124,12 +128,6 @@ CORE 在所有 7 个 DNN 模型上均大幅领先，Cloud 平台 latency 平均�
 - **vs ArchGym**：ArchGym 用多步 RL 建模 DSE，需要长 rollout 和中间状态维护，约束用启发式 masking 处理。CORE 用单步直出+scaling graph 编码约束，更简洁高效，但牺牲了对序列决策问题的适用性
 - **vs HASCO**：HASCO 是两步法——先贝叶斯优化硬件再启发/Q-learning 优化映射，忽略硬件-映射耦合。CORE 联合优化两者，且在大模型上优势显著（VGG-16 latency 降低 2.4 个数量级）
 - **vs DeepSeek-R1 (GRPO)**：两者独立提出了批次内相对优势替代 critic 的思想，CORE 用于硬件设计、GRPO 用于 LLM 训练。这种 critic-free 范式可能对所有"评估贵、动作空间大"的优化问题都有启发
-
-## 评分
-- 新颖性: ⭐⭐⭐⭐ 单步 RL + scaling graph 的组合有新意，但各组件本身不算全新
-- 实验充分度: ⭐⭐⭐⭐ 7 个 DNN 模型 × 2 平台 × 2 指标，消融完整，但缺少实物验证
-- 写作质量: ⭐⭐⭐⭐ 框架描述清晰，公式与图配合好，但 background 偏长
-- 价值: ⭐⭐⭐⭐ 对硬件 DSE 领域有实际价值，scaling graph 思想可迁移到其他结构化优化问题
 
 ## 局限与展望
 - 仅在 MAESTRO cost model 上验证，未在真实芯片后端（FPGA/ASIC flow）做端到端验证

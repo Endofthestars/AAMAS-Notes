@@ -7,7 +7,12 @@ tags:
   - "多模态VLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/multi-layer_visual_feature_fusion_in_multimodal_llms_methods_analysis_and_best_p/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/multi-layer_visual_feature_fusion_in_multimodal_llms_methods_analysis_and_best_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Layer Visual Feature Fusion in Multimodal LLMs: Methods, Analysis, and Best Practices
+
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/multi-layer_visual_feature_fusion_in_multimodal_llms_methods_analysis_and_best_p/](https://papernotes.org/CVPR2025/multimodal_vlm/multi-layer_visual_feature_fusion_in_multimodal_llms_methods_analysis_and_best_p/)  
 
 | 信息 | 内容 |
 |------|------|
@@ -20,8 +25,6 @@ tags:
 ## 一句话总结
 
 本文系统研究了多模态 LLM 中多层视觉特征融合的两个核心问题：**(1) 如何选择最有效的视觉层**和 **(2) 如何最好地融合到语言模型中**，发现从不同表示相似性阶段各选一层 + 外部直接融合是最优实践。
-
----
 
 ## 研究背景与动机
 
@@ -42,8 +45,6 @@ tags:
 ### 本文切入角度
 
 控制其他变量（模型大小、训练数据），仅改变层选择和融合策略，在统一框架下进行全面对比实验。
-
----
 
 ## 方法详解
 

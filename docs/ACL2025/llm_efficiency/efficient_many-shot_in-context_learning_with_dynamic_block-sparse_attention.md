@@ -13,6 +13,9 @@ tags:
   - "Inference Efficiency"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_efficiency/efficient_many-shot_in-context_learning_with_dynamic_block-sparse_attention/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_efficiency/efficient_many-shot_in-context_learning_with_dynamic_block-sparse_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Many-Shot In-Context Learning with Dynamic Block-Sparse Attention
 
 **会议**: ACL 2025  
@@ -20,12 +23,11 @@ tags:
 **代码**: [millix19/dbsa](https://github.com/millix19/dbsa)  
 **领域**: LLM Efficiency / In-Context Learning  
 **关键词**: Many-Shot ICL, Block-Sparse Attention, KV Cache, Retrieval ICL, Inference Efficiency  
+**网页版**: [https://papernotes.org/ACL2025/llm_efficiency/efficient_many-shot_in-context_learning_with_dynamic_block-sparse_attention/](https://papernotes.org/ACL2025/llm_efficiency/efficient_many-shot_in-context_learning_with_dynamic_block-sparse_attention/)  
 
 ## 一句话总结
 
 提出 Dynamic Block-Sparse Attention (DBSA)，一种无需训练的推理框架，通过结构化块稀疏注意力编码和动态检索 KV 缓存，在多示例上下文学习中实现接近微调的推理延迟，同时保持 >95% 的最佳方法准确率。
-
----
 
 ## 研究背景与动机
 
@@ -41,8 +43,6 @@ Many-Shot ICL 将计算负担从训练时转移到推理时，处理数千个示
 
 ### 研究目标
 设计一种框架，同时获得检索 ICL 的高准确率和固定缓存 ICL 的低延迟，使 Many-Shot ICL 在实际部署中可行。
-
----
 
 ## 方法详解
 

@@ -13,13 +13,17 @@ tags:
   - "高效训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/segmentation/assessing_and_learning_alignment_of_unimodal_vision_and_language_model/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/assessing_and_learning_alignment_of_unimodal_vision_and_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Assessing and Learning Alignment of Unimodal Vision and Language Models (SAIL)
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.04616](https://arxiv.org/abs/2412.04616)  
 **代码**: [https://lezhang7.github.io/sail.github.io/](https://lezhang7.github.io/sail.github.io/)  
 **领域**: 图像分割  
-**关键词**: 视觉语言对齐, DINOv2, CLIP, 迁移学习, 高效训练
+**关键词**: 视觉语言对齐, DINOv2, CLIP, 迁移学习, 高效训练  
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/assessing_and_learning_alignment_of_unimodal_vision_and_language_model/](https://papernotes.org/CVPR2025/segmentation/assessing_and_learning_alignment_of_unimodal_vision_and_language_model/)  
 
 ## 一句话总结
 
@@ -62,7 +66,7 @@ SAIL 分两部分。第一部分（Part I）是**对齐评估**：通过 alignme
 
 3. **Sigmoid 损失（替代 InfoNCE）**:
     - 做什么：用二分类 Sigmoid 损失替代 CLIP 的 InfoNCE 对比损失
-    - 核心公式：$\mathcal{L} = -rac{1}{|\mathcal{B}|} \sum_i \sum_j \log rac{1}{1 + e^{z_{ij}(-t\hat{\mathbf{x}}_i \cdot \hat{\mathbf{y}}_j + b)}}$，其中 {ij}=1$ 当 =j$，否则 569XZgilms1$
+    - 核心公式：$\mathcal{L} = -\frac{1}{|\mathcal{B}|} \sum_i \sum_j \log \frac{1}{1 + e^{z_{ij}(-t\hat{\mathbf{x}}_i \cdot \hat{\mathbf{y}}_j + b)}}$，其中 {ij}=1$ 当 =j$，否则 569XZgilms1$
     - 效果：相比 InfoNCE，ImageNet +5.3%，T2I +9.3%，I2T +13.5%
     - 进一步优化：用 $|\mathcal{B}|^2$（所有对）替代 $|\mathcal{B}|$（仅正对）做归一化，让正负样本贡献更均衡，再提升约 1%
     - 设计动机：Sigmoid 损失去掉了 softmax 归一化的计算开销，对困难负样本更敏感

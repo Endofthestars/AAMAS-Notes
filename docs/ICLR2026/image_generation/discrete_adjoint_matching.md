@@ -13,13 +13,17 @@ tags:
   - "熵正则化奖励优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/discrete_adjoint_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/discrete_adjoint_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discrete Adjoint Matching
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.07132](https://arxiv.org/abs/2602.07132)  
 **代码**: 无  
 **领域**: 图像生成 / 离散生成模型微调  
-**关键词**: Adjoint Matching, 离散伴随变量, CTMC, 扩散式LLM微调, 熵正则化奖励优化
+**关键词**: Adjoint Matching, 离散伴随变量, CTMC, 扩散式LLM微调, 熵正则化奖励优化  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/discrete_adjoint_matching/](https://papernotes.org/ICLR2026/image_generation/discrete_adjoint_matching/)  
 
 ## 一句话总结
 
@@ -152,13 +156,6 @@ DAM 使用广义 KL 散度（gKL）作为匹配函数：$D_{\text{gKL}}(u,w) = \
 - 价值: ⭐⭐⭐⭐ 为离散扩散模型微调提供了有原则的理论框架，但实际影响取决于扩散式 LLM 的发展前景
 - **Flow Matching / Score Matching**: DAM 延续了"匹配"这一优雅的训练范式，将其推广到离散域
 - **启发**: 在微调离散生成模型时，匹配方法可能比策略梯度方法更合适，因为前者利用了生成模型的结构化先验知识
-
-## 评分
-
-- 新颖性: ⭐⭐⭐⭐⭐
-- 实验充分度: ⭐⭐⭐
-- 写作质量: ⭐⭐⭐⭐
-- 价值: ⭐⭐⭐⭐
 
 <!-- RELATED:START -->
 

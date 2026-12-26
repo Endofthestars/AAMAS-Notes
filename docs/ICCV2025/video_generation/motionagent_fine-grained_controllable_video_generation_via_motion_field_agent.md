@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_generation/motionagent_fine-grained_controllable_video_generation_via_motion_field_agent/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/motionagent_fine-grained_controllable_video_generation_via_motion_field_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MotionAgent: Fine-grained Controllable Video Generation via Motion Field Agent
 
 **会议**: ICCV 2025  
 **arXiv**: [2502.03207](https://arxiv.org/abs/2502.03207)  
 **代码**: [GitHub](https://github.com/leoisufa/MotionAgent)  
 **领域**: 视频生成  
-**关键词**: 图像到视频生成, 运动场代理, 光流, 细粒度运动控制, 扩散模型
+**关键词**: 图像到视频生成, 运动场代理, 光流, 细粒度运动控制, 扩散模型  
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/motionagent_fine-grained_controllable_video_generation_via_motion_field_agent/](https://papernotes.org/ICCV2025/video_generation/motionagent_fine-grained_controllable_video_generation_via_motion_field_agent/)  
 
 ## 一句话总结
 
@@ -166,12 +170,6 @@ Agent 分析已生成的视频，回顾此前每一步的决策，形成反馈�
 | 实用价值 | ⭐⭐⭐⭐ | 降低了可控视频生成的使用门槛，但系统复杂度是落地障碍 |
 | 写作质量 | ⭐⭐⭐⭐ | 结构清晰，流水线图示详尽 |
 | 总评 | ⭐⭐⭐⭐ | 解决了重要问题，方法新颖且实验扎实，是 I2V 可控生成方向的一篇优质工作 |
-
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
 
 <!-- RELATED:START -->
 

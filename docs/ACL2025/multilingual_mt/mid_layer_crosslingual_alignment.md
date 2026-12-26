@@ -13,19 +13,21 @@ tags:
   - "low-resource languages"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multilingual_mt/mid_layer_crosslingual_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/mid_layer_crosslingual_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Middle-Layer Representation Alignment for Cross-Lingual Transfer in Fine-Tuned LLMs
 
 **会议**: ACL 2025  
 **arXiv**: [2502.14830](https://arxiv.org/abs/2502.14830)  
 **代码**: [https://github.com/dannigt/mid-align](https://github.com/dannigt/mid-align)  
 **领域**: LLM对齐 / 多语言  
-**关键词**: 跨语言迁移, middle-layer alignment, 对比学习, 表示对齐, low-resource languages
+**关键词**: 跨语言迁移, middle-layer alignment, 对比学习, 表示对齐, low-resource languages  
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/mid_layer_crosslingual_alignment/](https://papernotes.org/ACL2025/multilingual_mt/mid_layer_crosslingual_alignment/)  
 
 ## 一句话总结
 
 通过大规模分析 1000+ 语言对（35 种语言、1190 个方向）发现 LLM **中间层**具有最强跨语言语义对齐潜力，提出在任务微调中交替优化中间层对比对齐损失，在槽填充（F1 +1.5）、机器翻译（COMET +1.1）和 JSON 生成三大任务上显著提升跨语言迁移，且对未见语言和不同域数据均有效；分别训练的对齐与任务 LoRA 模块可通过权重平均合并使用。
-
----
 
 ## 研究背景与动机
 
@@ -34,8 +36,6 @@ tags:
 - **现有方案不足**：(1) 任务微调（包括多语言微调）保持但**不增强**跨语言语义对齐（Figure 3 实验验证），说明纯 SFT 不够；(2) 已有工作仅关注分类任务的迁移，生成任务（可变长度输出）更具挑战；(3) 很多方法需要每种目标语言的单语数据做 LM 适配，成本高。
 - **本文切入角度**：对 Llama 3-8B 和 Qwen 2.5-7B 在 FLoRes-200 数据集上做大规模跨语言检索分析（35 语言、1190 方向），**数据驱动地**发现中间层（~16 层）的翻译检索准确率最高，且与下游跨语言迁移性能呈强正相关（p<0.01），由此提出在中间层施加显式对比对齐损失。
 - **核心 idea**：在 LLM 中间层加入对比式跨语言对齐目标，与任务损失交替优化，增强跨语言迁移。
-
----
 
 ## 方法详解
 

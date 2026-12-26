@@ -13,13 +13,17 @@ tags:
   - "实时地理查询"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/remote_sensing/lighthouse_fast_and_precise_distance_to_shoreline_calculations_from_anywhere_on_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/remote_sensing/lighthouse_fast_and_precise_distance_to_shoreline_calculations_from_anywhere_on_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LIGHTHOUSE: Fast and Precise Distance to Shoreline Calculations from Anywhere on Earth
 
 **会议**: ICML 2025  
 **arXiv**: [2506.18842](https://arxiv.org/abs/2506.18842)  
 **代码**: [github.com/allenai/lighthouse](https://github.com/allenai/lighthouse) (Apache 2.0)  
 **领域**: 遥感  
-**关键词**: 海岸线距离计算, 球面Voronoi剖分, BallTree, 高分辨率地表覆盖, 实时地理查询
+**关键词**: 海岸线距离计算, 球面Voronoi剖分, BallTree, 高分辨率地表覆盖, 实时地理查询  
+**网页版**: [https://papernotes.org/ICML2025/remote_sensing/lighthouse_fast_and_precise_distance_to_shoreline_calculations_from_anywhere_on_/](https://papernotes.org/ICML2025/remote_sensing/lighthouse_fast_and_precise_distance_to_shoreline_calculations_from_anywhere_on_/)  
 
 ## 一句话总结
 
@@ -162,12 +166,6 @@ ESA WorldCover V2 是目前永久水体标注精度最高的全球10米地表覆
 | 写作质量 | 8 | 清晰简洁，幽默（库名缩写），非常务实 |
 | 可复现性 | 10 | 代码和数据完全开源 |
 | **综合** | **7.5** | 一篇典型的"做对的事比做难的事更重要"的工作 |
-
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
 
 <!-- RELATED:START -->
 

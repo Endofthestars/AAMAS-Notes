@@ -14,13 +14,17 @@ tags:
   - "反向传播"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/shortft_diffusion_model_alignment_via_shortcut-based_fine-tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/shortft_diffusion_model_alignment_via_shortcut-based_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ShortFT: Diffusion Model Alignment via Shortcut-based Fine-Tuning
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.22604](https://arxiv.org/abs/2507.22604)  
 **代码**: [https://xiefan-guo.github.io/shortft](https://xiefan-guo.github.io/shortft)  
 **领域**: 图像生成  
-**关键词**: 扩散模型对齐, 奖励微调, 去噪捷径, 轨迹保持蒸馏, 时间步感知 LoRA, 反向传播
+**关键词**: 扩散模型对齐, 奖励微调, 去噪捷径, 轨迹保持蒸馏, 时间步感知 LoRA, 反向传播  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/shortft_diffusion_model_alignment_via_shortcut-based_fine-tuning/](https://papernotes.org/ICCV2025/image_generation/shortft_diffusion_model_alignment_via_shortcut-based_fine-tuning/)  
 
 ## 一句话总结
 
@@ -194,12 +198,6 @@ ShortFT 的做法：
 | 写作清晰度 | ⭐⭐⭐⭐⭐ | 图示精良，动机和方法阐述非常清晰 |
 | 实用价值 | ⭐⭐⭐⭐ | 无需 gradient checkpointing，效率优势明显 |
 | **总分** | **⭐⭐⭐⭐** | 扎实的工作，解决了扩散模型对齐中的核心效率瓶颈 |
-
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
 
 <!-- RELATED:START -->
 

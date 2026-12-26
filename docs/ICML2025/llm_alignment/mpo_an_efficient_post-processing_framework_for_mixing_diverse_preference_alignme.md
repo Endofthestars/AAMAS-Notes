@@ -13,13 +13,17 @@ tags:
   - "Mirror Descent"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_alignment/mpo_an_efficient_post-processing_framework_for_mixing_diverse_preference_alignme/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_alignment/mpo_an_efficient_post-processing_framework_for_mixing_diverse_preference_alignme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MPO: An Efficient Post-Processing Framework for Mixing Diverse Preference Alignment
 
 **会议**: ICML 2025  
 **arXiv**: [2502.18699](https://arxiv.org/abs/2502.18699)  
 **代码**: 无  
 **领域**: LLM对齐/RLHF  
-**关键词**: 多目标对齐, 偏好优化, 策略聚合, 后处理框架, Mirror Descent
+**关键词**: 多目标对齐, 偏好优化, 策略聚合, 后处理框架, Mirror Descent  
+**网页版**: [https://papernotes.org/ICML2025/llm_alignment/mpo_an_efficient_post-processing_framework_for_mixing_diverse_preference_alignme/](https://papernotes.org/ICML2025/llm_alignment/mpo_an_efficient_post-processing_framework_for_mixing_diverse_preference_alignme/)  
 
 ## 一句话总结
 
@@ -155,12 +159,6 @@ MPO 在两个 β 设定下均取得最高 Min Win Rate，验证了 max-min 目�
 - 实验充分度: ⭐⭐⭐⭐ (涵盖二目标和三目标设定，有消融和效率分析，但缺乏更大规模实验)
 - 写作质量: ⭐⭐⭐⭐⭐ (理论推导清晰，结构完整，图表丰富)
 - 价值: ⭐⭐⭐⭐ (为多偏好对齐提供了实用的轻量方案，但内存限制可能影响大模型场景)
-
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
 
 <!-- RELATED:START -->
 

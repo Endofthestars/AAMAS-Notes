@@ -15,13 +15,17 @@ tags:
   - "bottom-up construction"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/foodtaxo_generating_food_taxonomies_with_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/foodtaxo_generating_food_taxonomies_with_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FoodTaxo: Generating Food Taxonomies with Large Language Models
 
 **会议**: ACL 2025  
 **arXiv**: [2505.19838](https://arxiv.org/abs/2505.19838)  
 **代码**: [github.com/wullli/foodtaxo](https://github.com/wullli/foodtaxo)  
 **领域**: NLP应用 / 知识图谱 / 分类体系构建  
-**关键词**: taxonomy generation, taxonomy completion, food domain, LLM prompting, chain-of-thought, NLI verification, bottom-up construction
+**关键词**: taxonomy generation, taxonomy completion, food domain, LLM prompting, chain-of-thought, NLI verification, bottom-up construction  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/foodtaxo_generating_food_taxonomies_with_large_language_models/](https://papernotes.org/ACL2025/llm_nlp/foodtaxo_generating_food_taxonomies_with_large_language_models/)  
 
 ## 一句话总结
 
@@ -131,17 +135,6 @@ tags:
 - **TacoPrompt (ACL 2023)**：taxonomy completion SOTA，但需要概念集封闭 + 微调。FoodTaxo 的核心改进是开放世界 + 零训练
 - **DSPy (NeurIPS 2023)**：FoodTaxo 基于 DSPy 的断言和回溯机制，是将 DSPy 应用于结构化知识构建的好案例
 - **启发**：NLI-as-verifier 思路可推广——任何 LLM 输出需要语义验证的场景（如关系抽取、本体对齐）都可引入 NLI 作为轻量级"裁判"
-
-## 评分
-
-- 新颖性: ⭐⭐⭐⭐ 递归补全形式化+NLI验证组合新颖
-- 实验充分度: ⭐⭐⭐⭐ 5个数据集+消融+人工评估
-- 写作质量: ⭐⭐⭐⭐ 方法描述清晰
-- 价值: ⭐⭐⭐⭐ 零训练taxonomy构建有实用价值
-
-| MeSH | 9,710 | 10,496 | 11 | 0.57 | 3.88 | 医学 |
-| Wikidata | 941 | 973 | 7 | 0.80 | 5.20 | 食品(Wikidata) |
-| CookBook | 1,985 | 1,984 | 4 | 0.90 | 10.44 | 食品(工业) |
 
 ### 主实验：Taxonomy Completion（Table 3 精选）
 
