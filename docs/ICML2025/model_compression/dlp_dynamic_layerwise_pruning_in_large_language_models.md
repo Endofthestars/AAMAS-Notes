@@ -13,13 +13,17 @@ tags:
   - "高稀疏率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/model_compression/dlp_dynamic_layerwise_pruning_in_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/dlp_dynamic_layerwise_pruning_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DLP: Dynamic Layerwise Pruning in Large Language Models
 
 **会议**: ICML 2025  
 **arXiv**: [2505.23807](https://arxiv.org/abs/2505.23807)  
 **代码**: [https://github.com/ironartisan/DLP](https://github.com/ironartisan/DLP)  
 **领域**: 模型压缩  
-**关键词**: LLM剪枝, 非均匀层级稀疏, 中位数, 动态重要性分配, 高稀疏率
+**关键词**: LLM剪枝, 非均匀层级稀疏, 中位数, 动态重要性分配, 高稀疏率  
+**网页版**: [https://papernotes.org/ICML2025/model_compression/dlp_dynamic_layerwise_pruning_in_large_language_models/](https://papernotes.org/ICML2025/model_compression/dlp_dynamic_layerwise_pruning_in_large_language_models/)  
 
 ## 一句话总结
 
@@ -189,12 +193,6 @@ LOD（离群值保留率）对比（LLaMA1-13B，70% 稀疏率）：
 - 实验充分度: ⭐⭐⭐⭐⭐ — 10+ 模型、3 个剪枝方法、多种稀疏率、6 类扩展实验，非常全面
 - 写作质量: ⭐⭐⭐⭐ — 结构清晰，实证研究层层递进，但符号偏多，部分公式展开较冗长
 - 价值: ⭐⭐⭐⭐ — 即插即用、零额外开销、广泛兼容各种压缩方法，实用性强
-
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
 
 <!-- RELATED:START -->
 

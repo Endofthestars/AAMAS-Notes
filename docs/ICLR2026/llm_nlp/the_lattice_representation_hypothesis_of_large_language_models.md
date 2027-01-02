@@ -14,6 +14,9 @@ tags:
   - "符号推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/the_lattice_representation_hypothesis_of_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/the_lattice_representation_hypothesis_of_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Lattice Representation Hypothesis of Large Language Models
 
 **会议**: ICLR2026  
@@ -21,12 +24,11 @@ tags:
 **作者**: Bo Xiong (Stanford University)  
 **领域**: LLM/NLP (表示学习 / 可解释性)  
 **关键词**: 线性表示假说, 形式概念分析, 概念格, 半空间模型, 嵌入几何, 符号推理  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/the_lattice_representation_hypothesis_of_large_language_models/](https://papernotes.org/ICLR2026/llm_nlp/the_lattice_representation_hypothesis_of_large_language_models/)  
 
 ## 一句话总结
 
 提出 LLM 的**格表示假说 (Lattice Representation Hypothesis)**：通过将线性表示假说与形式概念分析 (FCA) 统一，证明 LLM 嵌入空间中的属性方向通过半空间交集隐式编码了一个**概念格 (concept lattice)**，从而实现了连续几何与符号抽象之间的桥接。
-
----
 
 ## 研究背景与动机
 
@@ -41,8 +43,6 @@ tags:
 **AI 安全与可控性需求**：理解 LLM 的隐藏几何结构对于可靠地控制和引导模型推理行为至关重要，是推进 AI 安全的基础步骤。
 
 **理论统一的空白**：线性表示假说与符号 AI 中的形式概念分析之间缺乏系统性的理论桥梁，本文填补了这一空白。
-
----
 
 ## 方法详解
 

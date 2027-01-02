@@ -12,6 +12,9 @@ tags:
   - "知识蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_nlp/profuser_progressive_fusion_of_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/profuser_progressive_fusion_of_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProFuser: Progressive Fusion of Large Language Models
 
 **会议**: AAAI 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 无  
 **领域**: LLM NLP  
 **关键词**: 模型融合, 渐进式融合, 多模型集成, 知识蒸馏  
+**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/profuser_progressive_fusion_of_large_language_models/](https://papernotes.org/AAAI2026/llm_nlp/profuser_progressive_fusion_of_large_language_models/)  
 
 ## 一句话总结
 提出ProFuser，通过双模式优势评估（训练模式Min-CE + 推理模式Reward Model投票）全面识别各源模型在不同维度的优势，再用渐进式融合策略（先推理模式→后训练模式的easy-to-hard课程）将异构LLM的互补能力整合到单个目标模型中，在知识/推理/安全6个基准上平均提升1.65%。
@@ -85,44 +89,6 @@ tags:
 - 写作质量: ⭐⭐⭐⭐ 动机分析清晰
 - 价值: ⭐⭐⭐⭐ 为异构LLM融合提供更全面方法论
 
-## 一句话总结
-
-提出渐进式模型融合策略 ProFuser，通过多阶段逐步融合多个 LLM 的参数与知识，在保留各模型优势的同时生成统一的强力模型。
-
-## 研究背景与动机
-
-不同 LLM 往往在不同任务上各有优势（如 A 模型擅长代码、B 模型擅长推理），如何将多个模型整合为一个统一模型是实际部署的重要需求。简单的权重平均或一次性蒸馏容易导致知识冲突和能力退化。ProFuser 借鉴课程学习思想，设计了从浅层到深层、从简单到复杂的渐进式融合策略，逐步将多个源模型的知识融入目标模型，避免突然的分布偏移。
-
-## 方法详解
-
-### 关键设计
-
-- **渐进式层级融合**：分阶段融合源模型，先融合浅层（embedding + 前几层 Transformer），稳定后再融合中深层，减少一次性融合的冲突
-- **任务感知路由**：在融合过程中引入轻量路由机制，根据输入 token 动态决定各层更多参考哪个源模型的参数
-- **一致性蒸馏损失**：融合后的模型同时对齐多个源模型的输出分布，使用 KL 散度加权组合作为训练目标
-
-## 实验关键数据
-
-| 方法 | MMLU | HumanEval | GSM8K | 平均 |
-|------|------|-----------|-------|------|
-| 最佳单模型 | 71.2 | 68.3 | 74.5 | 71.3 |
-| 权重平均 | 65.8 | 61.2 | 68.1 | 65.0 |
-| 一次性蒸馏 | 69.4 | 65.7 | 72.3 | 69.1 |
-| ProFuser | **73.1** | **70.8** | **76.2** | **73.4** |
-
-## 亮点与洞察
-
-- 渐进式融合不仅超越了单一最佳模型，还避免了权重平均的灾难性退化，验证了"慢融合优于快融合"的直觉
-- 任务感知路由的分析表明，浅层各模型贡献相近，而深层差异明显，提示不同模型的能力差异主要编码在深层
-
-## 评分
-
-| 维度 | 评分 | 理由 |
-|------|------|------|
-| 新颖性 | ⭐⭐⭐⭐ | 渐进式融合 + 任务路由的组合设计新颖 |
-| 技术深度 | ⭐⭐⭐⭐ | 多阶段训练策略设计精细，消融分析扎实 |
-| 实验完整度 | ⭐⭐⭐⭐ | 涵盖知识、代码、数学多维度评测 |
-| 实用价值 | ⭐⭐⭐⭐ | 模型合并是工业部署的真实需求 |
 
 <!-- RELATED:START -->
 

@@ -13,13 +13,17 @@ tags:
   - "两层网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_pretraining/alternating_gradient_flows_a_theory_of_feature_learning_in_two-layer_neural_netw/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/alternating_gradient_flows_a_theory_of_feature_learning_in_two-layer_neural_netw/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Alternating Gradient Flows: A Theory of Feature Learning in Two-layer Neural Networks
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.06489](https://arxiv.org/abs/2506.06489)  
 **代码**: [https://github.com/danielkunin/alternating-gradient-flows](https://github.com/danielkunin/alternating-gradient-flows)  
 **领域**: 深度学习理论  
-**关键词**: 特征学习, 鞍点动力学, 交替梯度流, 休眠神经元, 两层网络
+**关键词**: 特征学习, 鞍点动力学, 交替梯度流, 休眠神经元, 两层网络  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/alternating_gradient_flows_a_theory_of_feature_learning_in_two-layer_neural_netw/](https://papernotes.org/NeurIPS2025/llm_pretraining/alternating_gradient_flows_a_theory_of_feature_learning_in_two-layer_neural_netw/)  
 
 ## 一句话总结
 提出交替梯度流（AGF）理论框架解释神经网络的逐步"鞍到鞍"特征学习动力学——将训练建模为休眠神经元的效用最大化和活跃神经元的代价最小化的交替过程，统一了对角线性网络、注意力模型和模块加法的特征选择分析，预测与实际梯度流高度一致。
@@ -106,11 +110,11 @@ tags:
 - 价值: ⭐⭐⭐⭐⭐ 统一了多个架构的特征学习理论，深度学习理论的重要进展
 
 ### 方法补充说明
-- **效用函数的直觉解释**：$\mathcal{U}_i(	heta; r) = E_x[\langle f_i(x;	heta), r(x) 
-angle]$ 衡量的是"如果激活神经元 $i$（在方向 $	heta$），能减少多少当前残差"——类似贪心特征选择
-- **跳跃时间 $	au_i$ 的物理意义**：休眠神经元需要累积足够的"证据"（效用积分超过阈值 $c_i/\eta$）才能激活——类似神经科学中的动作电位阈值
-- **定向 vs 径向动力学的分离**：定向动力学在超球面上搜索最佳方向（$P^\perp_	heta 
-abla \mathcal{U}$——在 $	heta$ 的正交补空间中投影），径向动力学决定权重大小（效用正→增长，效用负→衰减）
+- **效用函数的直觉解释**：$\mathcal{U}_i(\theta; r) = E_x[\langle f_i(x;\theta), r(x) 
+angle]$ 衡量的是"如果激活神经元 $i$（在方向 $\theta$），能减少多少当前残差"——类似贪心特征选择
+- **跳跃时间 $\tau_i$ 的物理意义**：休眠神经元需要累积足够的"证据"（效用积分超过阈值 $c_i/\eta$）才能激活——类似神经科学中的动作电位阈值
+- **定向 vs 径向动力学的分离**：定向动力学在超球面上搜索最佳方向（$P^\perp_\theta 
+abla \mathcal{U}$——在 $\theta$ 的正交补空间中投影），径向动力学决定权重大小（效用正→增长，效用负→衰减）
 - **与 Lottery Ticket Hypothesis 的联系**：LTH 说存在好的子网络，AGF 解释了"好"的含义——高效用神经元会被自动选中
 - **对 Transformer 训练的启示**：AGF 预测注意力层也逐步学习特征（频率降序），这与 Llama 3.1 在 GSM8K 上的损失阶梯一致——理论照进现实
 - **局限性细化**：在自然数据（CIFAR-10）上，宽度增大后阶梯结构变平滑——因为特征空间更连续，离散跳跃被平滑化。这暗示 AGF 是窄网络的精确描述，宽网络的近似

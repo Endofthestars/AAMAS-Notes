@@ -13,17 +13,21 @@ tags:
   - "adaptive bitrate"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/hivid_llm-guided_video_saliency_for_content-aware_vod_and_live_streaming/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/hivid_llm-guided_video_saliency_for_content-aware_vod_and_live_streaming/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiVid: LLM-Guided Video Saliency For Content-Aware VOD And Live Streaming
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.14214](https://arxiv.org/abs/2602.14214)  
 **代码**: 待确认  
 **领域**: 时间序列  
-**关键词**: video saliency, LLM-as-judge, content-aware streaming, time series forecasting, adaptive bitrate
+**关键词**: video saliency, LLM-as-judge, content-aware streaming, time series forecasting, adaptive bitrate  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/hivid_llm-guided_video_saliency_for_content-aware_vod_and_live_streaming/](https://papernotes.org/ICLR2026/time_series/hivid_llm-guided_video_saliency_for_content-aware_vod_and_live_streaming/)  
 
 ## 一句话总结
-提出 HiVid 框架，首次利用 LLM 作为人类代理为视频块生成内容重要性权重，通过感知模块（滑动窗口评分）、排序模块（LLM 引导归并排序去除评分偏差）和预测模块（多模态时间序列预测自适应延迟）实现内容感知流媒体传输，
-VOD PLCC 提升 11.5%，直播预测提升 26%，真人 MOS 相关性提升 14.7%。
+
+提出 HiVid 框架，首次利用 LLM 作为人类代理为视频块生成内容重要性权重，通过感知模块（滑动窗口评分）、排序模块（LLM 引导归并排序去除评分偏差）和预测模块（多模态时间序列预测自适应延迟）实现内容感知流媒体传输，VOD PLCC 提升 11.5%，直播预测提升 26%，真人 MOS 相关性提升 14.7%。
 
 ## 研究背景与动机
 **领域现状**: 内容感知视频流媒体通过 $QoE = \sum_i w_i \cdot q_i$ 为更重要的块分配更高码率。当前方法有 CV 高亮检测模型（DETR、VASNet 等）和人工众包标注（SENSEI）。

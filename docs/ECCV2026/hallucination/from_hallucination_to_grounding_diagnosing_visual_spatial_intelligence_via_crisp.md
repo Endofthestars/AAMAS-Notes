@@ -13,6 +13,9 @@ tags:
   - "一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/hallucination/from_hallucination_to_grounding_diagnosing_visual_spatial_intelligence_via_crisp/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/hallucination/from_hallucination_to_grounding_diagnosing_visual_spatial_intelligence_via_crisp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Hallucination to Grounding: Diagnosing Visual Spatial Intelligence via CRISP
 
 **会议**: ECCV2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/iiyamayuki/CRISP-Bench](https://github.com/iiyamayuki/CRISP-Bench)  
 **领域**: 多模态VLM / 评测基准  
 **关键词**: 空间推理, 3D场景图, 感知-推理解耦, 语义捷径, 一致性  
+**网页版**: [https://papernotes.org/ECCV2026/hallucination/from_hallucination_to_grounding_diagnosing_visual_spatial_intelligence_via_crisp/](https://papernotes.org/ECCV2026/hallucination/from_hallucination_to_grounding_diagnosing_visual_spatial_intelligence_via_crisp/)  
 
 ## 一句话总结
 
@@ -57,7 +61,7 @@ flowchart TD
     I --> J
 ```
 
-评估分三个层面：QA Score（MCQ 用准确率、数值答案用 MRA），SGC Score（度量估计 \(S_{est}\) 和关系准确率 \(S_{rel}\) 的均值），以及最具诊断意义的 Self-Consistency Score——用模型自身生成的 SGC 经确定性逻辑引擎推导出 QA 答案，然后与模型直接给出的 QA 回答计算对齐分数。
+评估分三个层面：QA Score（MCQ 用准确率、数值答案用 MRA），SGC Score（度量估计 $S_{est}$ 和关系准确率 $S_{rel}$ 的均值），以及最具诊断意义的 Self-Consistency Score——用模型自身生成的 SGC 经确定性逻辑引擎推导出 QA 答案，然后与模型直接给出的 QA 回答计算对齐分数。
 
 ### 关键设计
 
@@ -67,7 +71,7 @@ flowchart TD
 
 **2. Self-Consistency 跨任务一致性：最严格的"是否真懂"检验**
 
-这是 CRISP 最核心的诊断工具，本质上是"用自己的另一份答卷来验证自己"。具体分两步：首先用一个确定性逻辑引擎解析模型输出的 3D Scene Graph，从中符号推导出对应 QA 问题的答案（Derived QA），比如从 SGC 中的"物体 5 在物体 3 左边 1.2 米"推导出"物体 5 在物体 3 左边"。然后比较 Derived QA 与模型直接给出的 QA 回答（\(A_{QA}\)）之间的一致性。注意这里不比较任何一项与 ground truth 的对错——一个模型可以一致地"错"（所谓"一致幻觉"），这同样不叫理解。真正重要的是：如果模型的空间推理是真实锚定在几何感知上的，那么 \(A_{QA}\) 必须与 SGC 推导结果一致。实验确实发现约 10-12% 的一致幻觉样本：模型用 SGC 推导和直接 QA 回答自洽但都偏离了 ground truth，这说明语言先验的牵引力足以覆盖感知信号。
+这是 CRISP 最核心的诊断工具，本质上是"用自己的另一份答卷来验证自己"。具体分两步：首先用一个确定性逻辑引擎解析模型输出的 3D Scene Graph，从中符号推导出对应 QA 问题的答案（Derived QA），比如从 SGC 中的"物体 5 在物体 3 左边 1.2 米"推导出"物体 5 在物体 3 左边"。然后比较 Derived QA 与模型直接给出的 QA 回答（$A_{QA}$）之间的一致性。注意这里不比较任何一项与 ground truth 的对错——一个模型可以一致地"错"（所谓"一致幻觉"），这同样不叫理解。真正重要的是：如果模型的空间推理是真实锚定在几何感知上的，那么 $A_{QA}$ 必须与 SGC 推导结果一致。实验确实发现约 10-12% 的一致幻觉样本：模型用 SGC 推导和直接 QA 回答自洽但都偏离了 ground truth，这说明语言先验的牵引力足以覆盖感知信号。
 
 **3. Oracle 干预实验：把感知和推理切开看**
 

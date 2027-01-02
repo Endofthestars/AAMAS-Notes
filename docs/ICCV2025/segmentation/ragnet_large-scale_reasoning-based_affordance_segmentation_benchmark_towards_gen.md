@@ -13,13 +13,17 @@ tags:
   - "视觉语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/segmentation/ragnet_large-scale_reasoning-based_affordance_segmentation_benchmark_towards_gen/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/ragnet_large-scale_reasoning-based_affordance_segmentation_benchmark_towards_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAGNet: Large-scale Reasoning-based Affordance Segmentation Benchmark towards General Grasping
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.23734](https://arxiv.org/abs/2507.23734)  
 **代码**: [GitHub](https://github.com/DongmingWu/RAGNet)  
 **领域**: 图像分割  
-**关键词**: affordance 分割, 机器人抓取, 推理指令, 大规模基准, 视觉语言模型
+**关键词**: affordance 分割, 机器人抓取, 推理指令, 大规模基准, 视觉语言模型  
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/ragnet_large-scale_reasoning-based_affordance_segmentation_benchmark_towards_gen/](https://papernotes.org/ICCV2025/segmentation/ragnet_large-scale_reasoning-based_affordance_segmentation_benchmark_towards_gen/)  
 
 ## 一句话总结
 
@@ -157,12 +161,6 @@ RAGNet 是首个同时覆盖所有四大领域并支持推理指令的大规模 
 ## 局限与展望
 
 ## 相关工作与启发
-
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
 
 <!-- RELATED:START -->
 

@@ -13,18 +13,20 @@ tags:
   - "代码即工具"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_nlp/collaborative_llm_numerical_reasoning_with_local_data_protection/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/collaborative_llm_numerical_reasoning_with_local_data_protection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Collaborative LLM Numerical Reasoning with Local Data Protection
 
 **会议**: AAAI 2026  
 **arXiv**: [2504.00299](https://arxiv.org/abs/2504.00299)  
 **领域**: LLM/NLP  
-**关键词**: 隐私保护推理, 数值推理, 模型协作, 主题迁移, 代码即工具
+**关键词**: 隐私保护推理, 数值推理, 模型协作, 主题迁移, 代码即工具  
+**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/collaborative_llm_numerical_reasoning_with_local_data_protection/](https://papernotes.org/AAAI2026/llm_nlp/collaborative_llm_numerical_reasoning_with_local_data_protection/)  
 
 ## 一句话总结
 
 提出一种大小模型协作框架，通过对本地查询进行"主题迁移+数值替换"的两阶段匿名化来保护敏感数据，同时让远端 GPT-4 以可执行 Python 代码（即插即用工具）形式返回推理方案，本地仅需做数值回代即可获得答案，在 FinQA 和 MultiHiertt 上准确率提升 16-44% 且数据泄露降低 2-45%。
-
----
 
 ## 研究背景与动机
 
@@ -37,8 +39,6 @@ tags:
    - **本地答案重构受限于推理能力**：即使远端给出提示，小模型也难以正确整合本地数据和远端指导来重构答案。
 
 **核心洞察**：敏感查询可以在保持数学结构不变的前提下变换到完全不同的语义领域。例如，"从燃油消耗的个数和百分比推导总量"和"从广告收入的个数和百分比推导总量"是不同主题但相同推理模式的等价问题。
-
----
 
 ## 方法详解
 

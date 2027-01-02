@@ -7,7 +7,12 @@ tags:
   - "模型压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/model_compression/come_together_but_not_right_now_a_progressive_strategy_to_boost_low-rank_adaptat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/come_together_but_not_right_now_a_progressive_strategy_to_boost_low-rank_adaptat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Come Together, But Not Right Now: A Progressive Strategy to Boost Low-Rank Adaptation
+
+**网页版**: [https://papernotes.org/ICML2025/model_compression/come_together_but_not_right_now_a_progressive_strategy_to_boost_low-rank_adaptat/](https://papernotes.org/ICML2025/model_compression/come_together_but_not_right_now_a_progressive_strategy_to_boost_low-rank_adaptat/)  
 
 | 信息 | 内容 |
 |------|------|
@@ -20,8 +25,6 @@ tags:
 ## 一句话总结
 
 > 提出 CoTo（Come Together），一种渐进式训练策略：在微调早期随机关闭 LoRA adapter，激活概率从 0 线性增长至 1，促使梯度在各层间均匀分布；理论上保证了 dropout 稳定性与线性模式连通性，实验表明可同时提升单任务泛化、多任务合并、剪枝鲁棒性并降低训练开销。
-
----
 
 ## 研究背景与动机
 
@@ -42,8 +45,6 @@ LoRA 作为当前最主流的参数高效微调（PEFT）方法，通过将权�
 ### 核心动机
 
 能否设计一种**无需改变架构**的训练策略，从优化过程本身入手，让所有层的 adapter 得到均衡利用，并同时提升泛化、可合并性和可剪枝性？
-
----
 
 ## 方法详解
 

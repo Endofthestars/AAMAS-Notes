@@ -13,6 +13,9 @@ tags:
   - "loss landscape"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_pretraining/flatness_is_necessary_neural_collapse_is_not_rethinking_generalization_via_grokk/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/flatness_is_necessary_neural_collapse_is_not_rethinking_generalization_via_grokk/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flatness is Necessary, Neural Collapse is Not: Rethinking Generalization via Grokking
 
 **会议**: NeurIPS 2025  
@@ -21,13 +24,12 @@ tags:
 **作者**: Ting Han, Linara Adilova, Henning Petzka, Jens Kleesiek, Michael Kamp
 **单位**: TU Dortmund / Lamarr Institute / Ruhr University Bochum / UK Essen
 **领域**: LLM预训练  
-**关键词**: neural collapse, relative flatness, generalization, grokking, loss landscape
+**关键词**: neural collapse, relative flatness, generalization, grokking, loss landscape  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/flatness_is_necessary_neural_collapse_is_not_rethinking_generalization_via_grokk/](https://papernotes.org/NeurIPS2025/llm_pretraining/flatness_is_necessary_neural_collapse_is_not_rethinking_generalization_via_grokk/)  
 
 ## 一句话总结
 
 利用 grokking（延迟泛化）作为因果探针，证明 **relative flatness 是泛化的（潜在）必要条件**，而 neural collapse 虽常伴随泛化出现，但并非必要——它只是通往 flatness 的一条路径。
-
----
 
 ## 研究背景与动机
 
@@ -50,8 +52,6 @@ tags:
 ### 关键洞察：用 Grokking 做因果探针
 
 **Grokking** 指网络在完全记忆训练集后很久才突然泛化（Power et al., 2022）。这种现象在**时间上分离了记忆与泛化**，可以通过追踪 NC 和 flatness 各自出现的时间节点来判断因果关系——这是本文最核心的方法论创新。
-
----
 
 ## 方法详解
 

@@ -12,6 +12,9 @@ tags:
   - "有效样本量"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/industrializing_prediction-powered_inference_the_glide_library_for_reliable_gena/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/industrializing_prediction-powered_inference_the_glide_library_for_reliable_gena/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Industrializing Prediction-Powered Inference: The GLIDE Library for Reliable GenAI and Agentic Systems Evaluation
 
 **会议**: ICML2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: https://github.com/EmertonData/glide  
 **领域**: LLM 评测 / 统计推断 / Agentic 系统  
 **关键词**: Prediction-Powered Inference、LLM-as-Judge、Stratified Sampling、Active Sampling、有效样本量  
+**网页版**: [https://papernotes.org/ICML2026/others/industrializing_prediction-powered_inference_the_glide_library_for_reliable_gena/](https://papernotes.org/ICML2026/others/industrializing_prediction-powered_inference_the_glide_library_for_reliable_gena/)  
 
 ## 一句话总结
 GLIDE 把 PPI（prediction-powered inference）家族的最新估计器（PPI++、Stratified PPI、PTD、ASI）与采样器（uniform、stratified、active、cost-optimal）统一封装成 scipy 风格的均值估计库，专门解决"贵的人类标注 + 便宜但有偏的 LLM-as-judge"的混合评测问题，并配套蒙特卡洛验证与一颗决策树，让 GenAI / Agentic 系统的可信评估真的能上工业化。
@@ -144,12 +148,6 @@ PTD 在所有 $\rho$ 都贴合 90% 名义覆盖；proxy 越好，区间越窄、
 - **vs Cowen-Breen et al. 2026 / Shan et al. 2025（multi-proxy aggregation）**：多 judge 聚合是 GLIDE 路线图第一优先级。
 
 ## 评分
-- 新颖性: ⭐⭐⭐ 单看技术是把若干已有方法整合成一个库，新方法不多，但**首次工业化 + 决策树设计 + 案例研究**这件事本身就有显著工程价值。
-- 实验充分度: ⭐⭐⭐⭐ 蒙特卡洛覆盖每个估计器的覆盖率/宽度/$n_{\text{eff}}$ 三件套 + R-Judge 真实 agentic case，完整且可复现。
-- 写作质量: ⭐⭐⭐⭐⭐ 把"采样 / 标注 / 估计"框架和决策树讲得极清楚，从 PPI 公式到 case study 一气呵成，是统计软件论文的范文。
-- 价值: ⭐⭐⭐⭐⭐ Agentic / GenAI 评测是工业级痛点，GLIDE 是目前最贴近"开箱即用"的方案，社区影响力大概率会快速积累。
-
-## 评分
 - 新颖性: 待评
 - 实验充分度: 待评
 - 写作质量: 待评
@@ -161,9 +159,7 @@ PTD 在所有 $\rho$ 都贴合 90% 名义覆盖；proxy 越好，区间越窄、
 - [\[ICML 2026\] Inference of Online Newton Methods with Nesterov's Accelerated Sketching](inference_of_online_newton_methods_with_nesterovs_accelerated_sketching.md)
 - [\[ACL 2025\] SEOE: A Scalable and Reliable Semantic Evaluation Framework for Open Domain Event Detection](../../ACL2025/others/seoe_semantic_eval.md)
 
-</div>
 
-<!-- RELATED:END -->
 
 <!-- RELATED:START -->
 

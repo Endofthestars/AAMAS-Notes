@@ -13,13 +13,21 @@ tags:
   - "生物信号"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/can_llms_understand_unvoiced_speech_exploring_emg-to-text_conversion_with_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/can_llms_understand_unvoiced_speech_exploring_emg-to-text_conversion_with_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can LLMs Understand Unvoiced Speech? Exploring EMG-to-Text Conversion with LLMs
 
 **会议**: ACL 2025  
 **arXiv**: [2506.00304](https://arxiv.org/abs/2506.00304)  
 **代码**: [payalmohapatra/SilentSpeechLLM](https://github.com/payalmohapatra/SilentSpeechLLM)  
 **领域**: LLM/NLP  
-**关键词**: EMG-to-Text, 静默语音接口, 生物信号理解, 冻结 LLM, 个性化建模
+**关键词**: EMG-to-Text, 静默语音接口, 生物信号理解, 冻结 LLM, 个性化建模  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/can_llms_understand_unvoiced_speech_exploring_emg-to-text_conversion_with_llms/](https://papernotes.org/ACL2025/llm_nlp/can_llms_understand_unvoiced_speech_exploring_emg-to-text_conversion_with_llms/)  
+
+## 一句话总结
+
+无声发音没有可供常规语音识别使用的音频，本文因此用小型可训练适配器把肌电（EMG）信号转换成连续嵌入，由冻结的 LLaMA 生成转写。在单说话人、67 词的封闭词汇实验中，直接输入原始肌电时，最佳语言模型方案的词错误率为 52%，低于专用模型的 75%；该结果尚不能说明方法适用于开放词汇。
 
 ## 研究背景与动机
 

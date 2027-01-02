@@ -13,13 +13,17 @@ tags:
   - "跨模态检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/music-aligned_holistic_3d_dance_generation_via_hierarchical_motion_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/music-aligned_holistic_3d_dance_generation_via_hierarchical_motion_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Music-Aligned Holistic 3D Dance Generation via Hierarchical Motion Modeling
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.14915](https://arxiv.org/abs/2507.14915)  
 **代码**: [项目主页](https://xjli360.github.io/SoulDance)  
 **领域**: image_generation (3D舞蹈生成)  
-**关键词**: 舞蹈生成, 音乐对齐, 全身动作, 层次化残差向量量化, 跨模态检索
+**关键词**: 舞蹈生成, 音乐对齐, 全身动作, 层次化残差向量量化, 跨模态检索  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/music-aligned_holistic_3d_dance_generation_via_hierarchical_motion_modeling/](https://papernotes.org/ICCV2025/image_generation/music-aligned_holistic_3d_dance_generation_via_hierarchical_motion_modeling/)  
 
 ## 一句话总结
 
@@ -194,12 +198,6 @@ $\mathcal{L}_{\text{Align-body}}$ 主要改善局部特征对齐（FID、BAS）�
 | 写作质量 | 8 | 论文结构清楚，图表信息量大 |
 | 实用价值 | 7 | 数据集和框架对全身动画领域有直接应用价值 |
 | **总分** | **8.0** | 数据集贡献 + 方法设计 + 实验充分，ICCV 级别扎实工作 |
-
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
 
 <!-- RELATED:START -->
 

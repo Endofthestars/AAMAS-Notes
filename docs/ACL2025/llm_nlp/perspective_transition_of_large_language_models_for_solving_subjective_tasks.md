@@ -13,19 +13,21 @@ tags:
   - "隐喻/讽刺/立场检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/perspective_transition_of_large_language_models_for_solving_subjective_tasks/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/perspective_transition_of_large_language_models_for_solving_subjective_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Perspective Transition of Large Language Models for Solving Subjective Tasks
 
 **会议**: ACL 2025  
 **arXiv**: [2501.09265](https://arxiv.org/abs/2501.09265)  
 **代码**: 无  
 **领域**: LLM/NLP  
-**关键词**: 视角转换, 主观任务, 置信度排序, ICL, 隐喻/讽刺/立场检测
+**关键词**: 视角转换, 主观任务, 置信度排序, ICL, 隐喻/讽刺/立场检测  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/perspective_transition_of_large_language_models_for_solving_subjective_tasks/](https://papernotes.org/ACL2025/llm_nlp/perspective_transition_of_large_language_models_for_solving_subjective_tasks/)  
 
 ## 一句话总结
 
 提出 RPT（Reasoning through Perspective Transition），通过在同一 prompt 中让 LLM 依次探索直接/角色扮演/第三人称三种视角、按置信度排序、选最优视角推理，在 12 个主观任务、4 个模型（GPT-4/GPT-3.5/Llama-3/Qwen-2）上均超越固定视角与集成基线，GPT-3.5 上平均提升 +4.56 点。
-
----
 
 ## 研究背景与动机
 
@@ -41,8 +43,6 @@ tags:
 **本文切入角度**：受心理学"心智理论"（Theory of Mind）启发——人类能从自身和他人视角理解行为，类似地让 LLM 在多种视角间**动态选择**。
 
 **核心 idea**：让模型在一个统一 prompt 中：(1) 探索多种视角；(2) 按置信度排序；(3) 选最高置信度视角给出最终答案。无需训练，纯 ICL 实现，且只需单次推理。
-
----
 
 ## 方法详解
 

@@ -13,13 +13,17 @@ tags:
   - "具身AI"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/robotics/site_towards_spatial_intelligence_thorough_evaluation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/robotics/site_towards_spatial_intelligence_thorough_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SITE: towards Spatial Intelligence Thorough Evaluation
 
 **会议**: ICCV2025  
 **arXiv**: [2505.05456](https://arxiv.org/abs/2505.05456)  
 **代码**: [https://github.com/SITE-project-page](https://github.com/SITE-project-page) (待确认)  
 **领域**: 机器人 / 空间智能 / VLM评测  
-**关键词**: 空间智能, VLM基准测试, 多视角推理, 认知科学, 具身AI
+**关键词**: 空间智能, VLM基准测试, 多视角推理, 认知科学, 具身AI  
+**网页版**: [https://papernotes.org/ICCV2025/robotics/site_towards_spatial_intelligence_thorough_evaluation/](https://papernotes.org/ICCV2025/robotics/site_towards_spatial_intelligence_thorough_evaluation/)  
 
 ## 一句话总结
 本文提出 SITE，一个基于认知科学三重分类体系的空间智能综合基准，涵盖 8,068 个多选 VQA 任务（覆盖 31 个数据集、图像+视频），评估结果显示当前最强 VLM（GPT-4o）在整体空间推理上仍落后人类专家约 32%，且 VLM 的空间智能与机器人操控任务的成功率呈高度正相关（Pearson $r=0.902$）。
@@ -135,12 +139,6 @@ Pearson 相关系数 $r = 0.902$，表明空间智能得分与机器人操控能
 - 实验充分度: ⭐⭐⭐⭐ 评估了 9 个 VLM，包含人类上界和具身 AI 相关性分析
 - 写作质量: ⭐⭐⭐⭐⭐ 结构清晰、叙述逻辑流畅，认知科学背景介绍详尽
 - 价值: ⭐⭐⭐⭐ 揭示了 VLM 空间智能的短板，但作为基准需要后续迭代维护才能持续发挥价值
-
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
 
 <!-- RELATED:START -->
 

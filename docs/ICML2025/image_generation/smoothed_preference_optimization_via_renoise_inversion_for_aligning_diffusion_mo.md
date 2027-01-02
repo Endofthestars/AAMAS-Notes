@@ -13,13 +13,17 @@ tags:
   - "DPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/smoothed_preference_optimization_via_renoise_inversion_for_aligning_diffusion_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/smoothed_preference_optimization_via_renoise_inversion_for_aligning_diffusion_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Smoothed Preference Optimization via ReNoise Inversion for Aligning Diffusion Models with Varied Human Preferences
 
 **会议**: ICML 2025  
 **arXiv**: [2506.02698](https://arxiv.org/abs/2506.02698)  
 **代码**: [项目页面](https://jaydenlyh.github.io/SmPO-project-page/)  
 **领域**: LLM对齐/RLHF  
-**关键词**: 偏好优化, 扩散模型对齐, 平滑偏好分布, ReNoise Inversion, DPO
+**关键词**: 偏好优化, 扩散模型对齐, 平滑偏好分布, ReNoise Inversion, DPO  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/smoothed_preference_optimization_via_renoise_inversion_for_aligning_diffusion_mo/](https://papernotes.org/ICML2025/image_generation/smoothed_preference_optimization_via_renoise_inversion_for_aligning_diffusion_mo/)  
 
 ## 一句话总结
 
@@ -158,12 +162,6 @@ HPDv2 测试集 median score。SmPO-SDXL 对 DPO-SDXL 在 HPSv2.1 上 win-rate �
 - **实验充分度**: ⭐⭐⭐⭐⭐ — 双模型（SD1.5/SDXL）、五个评估指标、全面消融、条件生成测试
 - **写作质量**: ⭐⭐⭐⭐ — 动机清晰，推导完整，数学符号规范
 - **价值**: ⭐⭐⭐⭐⭐ — 训练效率提升 5-26 倍+性能 SOTA，对实际应用价值极大
-
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
 
 <!-- RELATED:START -->
 

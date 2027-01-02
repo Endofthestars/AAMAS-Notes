@@ -13,13 +13,17 @@ tags:
   - "偏好对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/graph_learning/pathmind_a_retrieve-prioritize-reason_framework_for_knowledge_graph_reasoning_wi/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/graph_learning/pathmind_a_retrieve-prioritize-reason_framework_for_knowledge_graph_reasoning_wi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PathMind: A Retrieve-Prioritize-Reason Framework for Knowledge Graph Reasoning with Large Language Models
 
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.14256](https://arxiv.org/abs/2511.14256)  
 **代码**: [github.com/liuyudiy/PathMind](https://github.com/liuyudiy/PathMind)  
 **领域**: 图学习  
-**关键词**: 知识图谱推理, LLM, 路径优先级, 检索增强, 偏好对齐
+**关键词**: 知识图谱推理, LLM, 路径优先级, 检索增强, 偏好对齐  
+**网页版**: [https://papernotes.org/AAAI2026/graph_learning/pathmind_a_retrieve-prioritize-reason_framework_for_knowledge_graph_reasoning_wi/](https://papernotes.org/AAAI2026/graph_learning/pathmind_a_retrieve-prioritize-reason_framework_for_knowledge_graph_reasoning_wi/)  
 
 ## 一句话总结
 
@@ -33,12 +37,12 @@ tags:
 
 ### 现有方法的两大范式及局限
 
-#### 1. 检索增强范式（Retrieval-Augmented）
+### 1. 检索增强范式（Retrieval-Augmented）
 - 从KG中检索与查询相关的三元组或多跳路径，文本化后输入LLM
 - **关键问题**：不加区分地提取推理路径，未评估各路径对答案生成的重要性，可能引入不相关的噪声误导LLM
 - 例如：查询"Amazon的竞争对手是谁？"时，路径 $Amazon \xrightarrow{invest\_in} Retail \xrightarrow{invest\_by} Walmart$ 明确揭示竞争关系，但路径 $Amazon \xrightarrow{partner} Google \xleftarrow{partner} Walmart$ 可能误导性地暗示合作关系
 
-#### 2. 协同增强范式（Synergy-Augmented）
+### 2. 协同增强范式（Synergy-Augmented）
 - 将LLM作为agent迭代与KG交互，动态探索推理路径
 - **关键问题**：面临大搜索空间中的大量检索需求和多次LLM调用的高计算开销，严重限制可扩展性和实用性
 - 例如：ToG需要11.6次LLM调用/查询，PoG需要9.0次

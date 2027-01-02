@@ -13,13 +13,17 @@ tags:
   - "帕金森/阿尔茨海默"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_imaging/dw-dgat_dynamically_weighted_dual_graph_attention_network_for_neurodegenerative_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/dw-dgat_dynamically_weighted_dual_graph_attention_network_for_neurodegenerative_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DW-DGAT: Dynamically Weighted Dual Graph Attention Network for Neurodegenerative Disease Diagnosis
 
 **会议**: AAAI 2026  
 **arXiv**: [2601.10001](https://arxiv.org/abs/2601.10001)  
 **代码**: [github.com/AlexanderLeung9/DW-DGAT](https://github.com/AlexanderLeung9/DW-DGAT)  
 **领域**: 神经退行性疾病诊断 / 医学影像  
-**关键词**: 图注意力网络, 神经退行性疾病, 多模态融合, 类别不平衡, 帕金森/阿尔茨海默
+**关键词**: 图注意力网络, 神经退行性疾病, 多模态融合, 类别不平衡, 帕金森/阿尔茨海默  
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/dw-dgat_dynamically_weighted_dual_graph_attention_network_for_neurodegenerative_/](https://papernotes.org/AAAI2026/medical_imaging/dw-dgat_dynamically_weighted_dual_graph_attention_network_for_neurodegenerative_/)  
 
 ## 一句话总结
 
@@ -33,7 +37,7 @@ tags:
 
 ### 三大挑战
 
-#### 挑战一：多指标数据的高维异构性
+### 挑战一：多指标数据的高维异构性
 
 DTI提供的指标包括FA、MD、LDH-S/K、AXD、RDD、特征向量V1-V3等，这些指标以**三种结构形式**存在：
 - **3D指标**：原始体素级扩散度量
@@ -42,11 +46,11 @@ DTI提供的指标包括FA、MD、LDH-S/K、AXD、RDD、特征向量V1-V3等，�
 
 直接使用所有指标会导致严重的内存消耗和计算开销。现有研究通常只使用有限子集，浪费了多指标的互补信息。
 
-#### 挑战二：神经影像与表型数据的异质性
+### 挑战二：神经影像与表型数据的异质性
 
 表型数据（性别、年龄、教育年限、MoCA评分等）是**低维但高信息量**的数据，与高维神经影像数据直接融合会损害其诊断价值。需要在微观（脑区级别）和宏观（样本关系级别）两个层面提取特征。
 
-#### 挑战三：类别不平衡
+### 挑战三：类别不平衡
 
 医学数据集天然存在类别不平衡（如ADNI3中AD仅37样本 vs CN 234样本）。传统的过采样（数据生成复杂）和欠采样（容易过拟合）策略在多指标医学数据上均不理想。
 

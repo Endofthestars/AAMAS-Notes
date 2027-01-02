@@ -13,13 +13,17 @@ tags:
   - "Shape from Polarization"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/polaranything_diffusion-based_polarimetric_image_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/polaranything_diffusion-based_polarimetric_image_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PolarAnything: Diffusion-based Polarimetric Image Synthesis
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.17268](https://arxiv.org/abs/2507.17268)  
 **代码**: [项目主页](https://flzt11.github.io/PA_project/)  
 **领域**: 3D视觉 / 偏振成像  
-**关键词**: 偏振图像合成, diffusion model, AoLP, DoLP, Shape from Polarization, Stable Diffusion
+**关键词**: 偏振图像合成, diffusion model, AoLP, DoLP, Shape from Polarization, Stable Diffusion  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/polaranything_diffusion-based_polarimetric_image_synthesis/](https://papernotes.org/ICCV2025/image_generation/polaranything_diffusion-based_polarimetric_image_synthesis/)  
 
 ## 一句话总结
 
@@ -148,12 +152,6 @@ $$\min_\theta \mathbb{E}_{x \sim \mathcal{E}_{\text{vae}}, t, \epsilon \sim \mat
 | 实用价值 | 4.5 | 直接降低偏振数据获取门槛，PolarStanford-ORB 数据集对社区有实际贡献 |
 | 写作质量 | 4 | 结构清晰，motivation 讲述流畅，图表精心设计 |
 | **总分** | **4.0** | 扎实的应用驱动工作，编码策略是核心贡献，开辟了偏振数据合成新范式 |
-
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
 
 <!-- RELATED:START -->
 

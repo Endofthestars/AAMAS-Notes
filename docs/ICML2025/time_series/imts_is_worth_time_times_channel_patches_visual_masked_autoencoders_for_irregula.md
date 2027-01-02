@@ -13,13 +13,17 @@ tags:
   - "粗到细预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/time_series/imts_is_worth_time_times_channel_patches_visual_masked_autoencoders_for_irregula/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/time_series/imts_is_worth_time_times_channel_patches_visual_masked_autoencoders_for_irregula/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IMTS is Worth Time × Channel Patches: Visual Masked Autoencoders for Irregular Multivariate Time Series Prediction
 
 **会议**: ICML 2025  
 **arXiv**: [2505.22815](https://arxiv.org/abs/2505.22815)  
 **代码**: [https://github.com/WHU-HZY/VIMTS](https://github.com/WHU-HZY/VIMTS)  
 **领域**: 时序分析  
-**关键词**: 不规则多变量时间序列, 视觉掩码自编码器, 自监督学习, 图卷积网络, 粗到细预测
+**关键词**: 不规则多变量时间序列, 视觉掩码自编码器, 自监督学习, 图卷积网络, 粗到细预测  
+**网页版**: [https://papernotes.org/ICML2025/time_series/imts_is_worth_time_times_channel_patches_visual_masked_autoencoders_for_irregula/](https://papernotes.org/ICML2025/time_series/imts_is_worth_time_times_channel_patches_visual_masked_autoencoders_for_irregula/)  
 
 ## 一句话总结
 
@@ -192,12 +196,6 @@ Few-shot 能力：仅用 20% 训练数据的 VIMTS 已接近或超过 T-PatchGNN
 | 写作质量 | 7 | 结构清晰，但公式较密集，方法描述略冗长 |
 | 实用价值 | 7 | 开源代码，但部署复杂度较高（需视觉 MAE 预训练权重 + GCN） |
 | **总分** | **7.8** | 将视觉预训练迁移到 IMTS 的首创性工作，方法设计完整有效 |
-
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
 
 <!-- RELATED:START -->
 

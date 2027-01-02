@@ -12,6 +12,9 @@ tags:
   - "实时监控"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_nlp/real-time_trust_verification_for_safe_agentic_actions_using_trustbench/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_nlp/real-time_trust_verification_for_safe_agentic_actions_using_trustbench/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Real-Time Trust Verification for Safe Agentic Actions Using TrustBench
 
 **会议**: AAAI 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 无  
 **领域**: LLM智能体  
 **关键词**: 信任验证, Agent安全, TrustBench, 实时监控  
+**网页版**: [https://papernotes.org/AAAI2026/medical_nlp/real-time_trust_verification_for_safe_agentic_actions_using_trustbench/](https://papernotes.org/AAAI2026/medical_nlp/real-time_trust_verification_for_safe_agentic_actions_using_trustbench/)  
 
 
 ## 一句话总结
@@ -115,43 +119,6 @@ tags:
 - 写作质量: ⭐⭐⭐⭐ 架构设计清晰，动机充分
 - 价值: ⭐⭐⭐⭐⭐ 随着Agent部署到高风险场景，实时信任验证将成为刚需
 
-## 一句话总结
-
-提出实时信任验证框架及 TrustBench 基准，用于评估和保障 AI Agent 在执行操作时的安全性与可信度。
-
-## 研究背景与动机
-
-随着 LLM Agent 被赋予越来越多的实际操作权限（如执行代码、发送邮件、操作数据库），如何在运行时验证其操作是否值得信任成为关键问题。现有安全评估多为离线测试，缺乏运行时的动态信任评估机制和标准化基准。本文同时贡献了两个方面：一是设计了轻量级的实时信任验证框架，能在 Agent 动作执行前快速判定其可信程度；二是构建了 TrustBench 基准，涵盖多种风险场景用于标准化评测。
-
-## 方法详解
-
-### 关键设计
-
-- **动作意图分析器**：在 Agent 发出动作指令后、实际执行前，分析该动作的意图、作用范围和潜在影响，输出风险特征向量
-- **多维信任评估**：从权限合规性、操作范围、数据敏感度、上下文一致性四个维度计算信任分数，任一维度低于阈值即触发拦截
-- **TrustBench 基准**：包含 1200+ 场景，涵盖权限升级、数据泄露、资源滥用、社会工程等 8 类风险，每个场景标注安全/不安全标签
-
-## 实验关键数据
-
-| 验证方法 | 精确率 | 召回率 | F1 | 延迟(ms) |
-|---------|--------|-------|-----|---------|
-| 关键词匹配 | 78.3% | 45.2% | 57.3 | 2 |
-| LLM 判断 | 85.1% | 79.6% | 82.3 | 320 |
-| 本文方法 | **91.7%** | **87.3%** | **89.4** | **18** |
-
-## 亮点与洞察
-
-- 18ms 的验证延迟使其可用于实时 Agent 系统，比 LLM 判断快 17 倍且更准确
-- TrustBench 作为开放基准填补了 Agent 安全评测的空白，有望成为领域标准
-
-## 评分
-
-| 维度 | 评分 | 理由 |
-|------|------|------|
-| 新颖性 | ⭐⭐⭐⭐ | 实时信任验证 + 标准化基准的双重贡献 |
-| 技术深度 | ⭐⭐⭐⭐ | 多维评估框架设计合理，延迟优化出色 |
-| 实验完整度 | ⭐⭐⭐⭐⭐ | TrustBench 规模大、场景全面 |
-| 实用价值 | ⭐⭐⭐⭐⭐ | 直接解决 Agent 部署的安全刚需 |
 
 <!-- RELATED:START -->
 

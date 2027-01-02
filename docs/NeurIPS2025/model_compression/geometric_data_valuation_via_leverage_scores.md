@@ -13,13 +13,17 @@ tags:
   - "实验设计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/geometric_data_valuation_via_leverage_scores/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/geometric_data_valuation_via_leverage_scores/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometric Data Valuation via Leverage Scores
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.02100](https://arxiv.org/abs/2511.02100)  
 **代码**: [GitHub](https://github.com/rodrgo/geosh)  
 **领域**: 模型压缩 / LLM效率  
-**关键词**: 数据估值, Shapley值, 杠杆分数, 主动学习, 实验设计
+**关键词**: 数据估值, Shapley值, 杠杆分数, 主动学习, 实验设计  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/geometric_data_valuation_via_leverage_scores/](https://papernotes.org/NeurIPS2025/model_compression/geometric_data_valuation_via_leverage_scores/)  
 
 ## 一句话总结
 
@@ -150,24 +154,6 @@ Ridge leverage 在预训练阶段结束后即展现明显优势，且跨试验�
 - **实验充分度**: ⭐⭐ — Workshop 论文实验较少，仅 MNIST
 - **实用性**: ⭐⭐⭐ — 计算高效但适用场景待拓展
 - **总体**: ⭐⭐⭐⭐
-
-## 背景与动机
-
-## 核心问题
-
-## 方法详解
-
-## 实验关键数据
-
-## 亮点
-
-## 局限与展望
-
-## 与相关工作的对比
-
-## 启发与关联
-
-## 评分
 
 <!-- RELATED:START -->
 

@@ -14,19 +14,21 @@ tags:
   - "GPT-4V"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/multimodal_vlm/freemotion_mocap-free_human_motion_synthesis_with_multimodal_large_language_mode/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/freemotion_mocap-free_human_motion_synthesis_with_multimodal_large_language_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FreeMotion: MoCap-Free Human Motion Synthesis with Multimodal Large Language Models
 
 **会议**: ECCV2024  
 **arXiv**: [2406.10740](https://arxiv.org/abs/2406.10740)  
 **代码**: 未开源  
 **领域**: 多模态VLM  
-**关键词**: 人体运动合成, 多模态大语言模型, 无动捕数据, 关键帧生成, 物理仿真, GPT-4V
+**关键词**: 人体运动合成, 多模态大语言模型, 无动捕数据, 关键帧生成, 物理仿真, GPT-4V  
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/freemotion_mocap-free_human_motion_synthesis_with_multimodal_large_language_mode/](https://papernotes.org/ECCV2024/multimodal_vlm/freemotion_mocap-free_human_motion_synthesis_with_multimodal_large_language_mode/)  
 
 ## 一句话总结
 
 首次在**完全不使用动捕数据**的情况下，利用 MLLM（GPT-4V）作为关键帧设计师和动画师，结合基于物理的运动跟踪，实现开放集人体运动合成。
-
----
 
 ## 研究背景与动机
 
@@ -49,8 +51,6 @@ tags:
 - **基于奖励函数的方法**（如 Eureka、Language2Reward）：只能处理少量可用奖励函数表示的动作
 - **基于 CLIP 的方法**（MotionCLIP、AvatarCLIP）：零样本能力有限，无法理解复杂动作组合和序列，物理约束差
 - **本文**：首次利用 MLLM 实现无动捕数据的开放集运动合成
-
----
 
 ## 方法详解
 

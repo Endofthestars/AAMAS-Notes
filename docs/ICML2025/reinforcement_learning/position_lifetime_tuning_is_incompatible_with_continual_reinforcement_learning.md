@@ -13,7 +13,12 @@ tags:
   - "loss of plasticity"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/reinforcement_learning/position_lifetime_tuning_is_incompatible_with_continual_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/position_lifetime_tuning_is_incompatible_with_continual_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Lifetime Tuning is Incompatible with Continual Reinforcement Learning
+
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/position_lifetime_tuning_is_incompatible_with_continual_reinforcement_learning/](https://papernotes.org/ICML2025/reinforcement_learning/position_lifetime_tuning_is_incompatible_with_continual_reinforcement_learning/)  
 
 ---
 
@@ -26,8 +31,6 @@ tags:
 ## 一句话总结
 
 这篇 position paper 指出持续强化学习研究中的关键方法论缺陷——lifetime tuning（在整个生命周期上调参）会掩盖算法的真实持续学习能力，并提出 k%-percent tuning 作为更合理的评估替代方案。
-
----
 
 ## 研究背景与动机
 

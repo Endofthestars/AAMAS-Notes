@@ -13,13 +13,17 @@ tags:
   - "安全对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/jailbreaking_multimodal_large_language_models_via_shuffle_inconsistency/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/jailbreaking_multimodal_large_language_models_via_shuffle_inconsistency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Jailbreaking Multimodal Large Language Models via Shuffle Inconsistency
 
 **会议**: ICCV 2025  
 **arXiv**: [2501.04931](https://arxiv.org/abs/2501.04931)  
 **作者**: Shiji Zhao, Ranjie Duan, Fengxiang Wang, Chi Chen, Caixin Kang, Jialing Tao, YueFeng Chen, Hui Xue, Xingxing Wei (北京航空航天大学)
 **领域**: 多模态VLM  
-**关键词**: 多模态大语言模型安全, 越狱攻击, Shuffle Inconsistency, 黑盒优化, 安全对齐
+**关键词**: 多模态大语言模型安全, 越狱攻击, Shuffle Inconsistency, 黑盒优化, 安全对齐  
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/jailbreaking_multimodal_large_language_models_via_shuffle_inconsistency/](https://papernotes.org/ICCV2025/multimodal_vlm/jailbreaking_multimodal_large_language_models_via_shuffle_inconsistency/)  
 
 ## 一句话总结
 
@@ -201,12 +205,6 @@ $$\text{ASR} = \frac{\text{sum}\{\mathcal{J}(I, y) \geq S_\tau\}}{N_{\text{total
 | 写作质量 | ⭐⭐⭐⭐ | 结构清晰，动机阐述有力，图表丰富 |
 | 实用价值 | ⭐⭐⭐⭐ | 对 AI 安全研究有重要警示意义，方法简单易复现 |
 | **综合** | **⭐⭐⭐⭐** | 出色的安全分析与红队测试工作，发现有深度，实验扎实 |
-
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
 
 <!-- RELATED:START -->
 

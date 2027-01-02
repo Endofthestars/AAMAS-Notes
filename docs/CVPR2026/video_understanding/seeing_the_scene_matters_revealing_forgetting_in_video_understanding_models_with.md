@@ -13,13 +13,17 @@ tags:
   - "视觉语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/seeing_the_scene_matters_revealing_forgetting_in_video_understanding_models_with/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/seeing_the_scene_matters_revealing_forgetting_in_video_understanding_models_with/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing the Scene Matters: Revealing Forgetting in Video Understanding Models with a Scene-Aware Long-Video Benchmark
 
 **会议**: CVPR 2026 (Highlight)  
 **arXiv**: [2603.27259](https://arxiv.org/abs/2603.27259)  
 **代码**: 待确认  
 **领域**: 视频理解  
-**关键词**: 长视频理解, 场景级基准, 上下文遗忘, 检索增强生成, 视觉语言模型
+**关键词**: 长视频理解, 场景级基准, 上下文遗忘, 检索增强生成, 视觉语言模型  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/seeing_the_scene_matters_revealing_forgetting_in_video_understanding_models_with/](https://papernotes.org/CVPR2026/video_understanding/seeing_the_scene_matters_revealing_forgetting_in_video_understanding_models_with/)  
 
 > ⚠️ 本笔记基于 arXiv 摘要撰写（投稿时全文 HTML 尚未开放），方法与实验的具体细节标注 ⚠️ 处请以原文为准。
 
@@ -108,12 +112,6 @@ SceneBench 的核心不是"更长的视频"，而是"**必须跨场景整合才�
 - 实验充分度: ⭐⭐⭐ ⚠️ 摘要可确证的数据较少（仅 +2.50%），完整性以原文为准。
 - 写作质量: ⭐⭐⭐⭐ 问题—基准—反证的叙事链条清晰，动机明确。
 - 价值: ⭐⭐⭐⭐ 为长视频理解补上"场景级遗忘"诊断维度，对后续长程记忆研究有推动作用。
-
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
 
 <!-- RELATED:START -->
 

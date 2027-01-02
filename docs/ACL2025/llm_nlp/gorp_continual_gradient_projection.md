@@ -13,13 +13,17 @@ tags:
   - "low-rank optimization"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/gorp_continual_gradient_projection/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/gorp_continual_gradient_projection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GORP: Continual Gradient Low-Rank Projection Fine-Tuning for LLMs
 
 **会议**: ACL 2025  
 **arXiv**: [2507.02503](https://arxiv.org/abs/2507.02503)  
 **代码**: [https://github.com/Wcxwcxw/GORP](https://github.com/Wcxwcxw/GORP)  
 **领域**: LLM/NLP  
-**关键词**: 持续学习, 梯度投影, LoRA, 灾难性遗忘, low-rank optimization
+**关键词**: 持续学习, 梯度投影, LoRA, 灾难性遗忘, low-rank optimization  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/gorp_continual_gradient_projection/](https://papernotes.org/ACL2025/llm_nlp/gorp_continual_gradient_projection/)  
 
 ## 一句话总结
 GORP 提出将全秩参数和 LoRA 低秩参数的梯度统一投影到低秩梯度子空间中联合更新，利用 Adam 一阶矩隐式构建跨任务共享梯度空间来缓解灾难性遗忘，在 T5 和 LLaMA2 上持续学习性能接近多任务联合训练上界。
@@ -137,12 +141,6 @@ GORP 分两部分：(1) **梯度共享空间构建**：训练每个任务后，�
 
 ## 相关工作与启发
 - 详见论文原文 Related Work 部分的详细对比。
-
-## 评分
-- 新颖性: ⭐⭐⭐⭐ 全秩+低秩统一更新和隐式梯度空间构建有创新
-- 实验充分度: ⭐⭐⭐⭐ 多种持续学习设置对比
-- 写作质量: ⭐⭐⭐⭐ 算法伪代码清晰
-- 价值: ⭐⭐⭐⭐ 持续微调是重要方向，GORP 提供了简洁有效的方案
 
 <!-- RELATED:START -->
 

@@ -13,6 +13,9 @@ tags:
   - "In-Context Learning Attack"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_safety/elba-bench_an_efficient_learning_backdoor_attacks_benchmark_for_large_language_m/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/elba-bench_an_efficient_learning_backdoor_attacks_benchmark_for_large_language_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ELBA-Bench: An Efficient Learning Backdoor Attacks Benchmark for Large Language Models
 
 **会议**: ACL 2025  
@@ -20,12 +23,11 @@ tags:
 **代码**: 未公开（提供通用工具箱）  
 **领域**: AI Safety / 后门攻击  
 **关键词**: Backdoor Attack, LLM Security, Benchmark, PEFT Attack, In-Context Learning Attack  
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/elba-bench_an_efficient_learning_backdoor_attacks_benchmark_for_large_language_m/](https://papernotes.org/ACL2025/llm_safety/elba-bench_an_efficient_learning_backdoor_attacks_benchmark_for_large_language_m/)  
 
 ## 一句话总结
 
 建立了 ELBA-Bench——一个涵盖 12 种攻击方法、18 个数据集和 12 个 LLM 的综合后门攻击基准，系统评估 PEFT 和无微调两种范式下 LLM 后门攻击的有效性和隐蔽性。
-
----
 
 ## 研究背景与动机
 
@@ -44,8 +46,6 @@ tags:
 
 ### 研究动机
 构建一个全面、统一的 LLM 后门攻击评估框架，重点关注实际可行的攻击方式（PEFT 和无微调），提供多维度评估指标和深入分析。
-
----
 
 ## 方法详解
 

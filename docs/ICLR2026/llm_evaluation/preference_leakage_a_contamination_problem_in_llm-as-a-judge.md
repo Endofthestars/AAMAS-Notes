@@ -13,19 +13,21 @@ tags:
   - "合成数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/preference_leakage_a_contamination_problem_in_llm-as-a-judge/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/preference_leakage_a_contamination_problem_in_llm-as-a-judge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Preference Leakage: A Contamination Problem in LLM-as-a-judge
 
 **会议**: ICLR2026  
 **arXiv**: [2502.01534](https://arxiv.org/abs/2502.01534)  
 **代码**: [David-Li0406/Preference-Leakage](https://github.com/David-Li0406/Preference-Leakage)  
 **领域**: LLM评测  
-**关键词**: LLM-as-a-Judge, 偏好泄漏, 数据污染, 评估偏差, 合成数据
+**关键词**: LLM-as-a-Judge, 偏好泄漏, 数据污染, 评估偏差, 合成数据  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/preference_leakage_a_contamination_problem_in_llm-as-a-judge/](https://papernotes.org/ICLR2026/llm_evaluation/preference_leakage_a_contamination_problem_in_llm-as-a-judge/)  
 
 ## 一句话总结
 
 首次定义并系统研究 LLM-as-a-Judge 中的 **偏好泄漏 (Preference Leakage)** 问题——当合成数据生成器 $M_G$ 与评估器 $M_J$ 存在关联（同模型/继承/同家族）时，评委会对"相关学生模型"产生系统性偏好，同模型场景下 PLS 高达 28.7%（Arena-Hard），且该偏差比自中心偏差更隐蔽、更难检测。
-
----
 
 ## 研究背景与动机
 
@@ -40,8 +42,6 @@ tags:
 **检测极其困难**：大多数 LLM 不公开训练数据，蒸馏关系难以量化，使得偏好泄漏比数据污染更难发现。
 
 **核心研究问题**：本文围绕三个 RQ 展开——(RQ1) 偏好泄漏是否引入系统性偏差？(RQ2) 不同场景下偏好泄漏的严重度如何？(RQ3) 偏好泄漏的底层机制是什么？
-
----
 
 ## 方法详解
 

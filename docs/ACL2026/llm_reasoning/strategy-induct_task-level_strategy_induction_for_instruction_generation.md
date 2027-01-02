@@ -14,13 +14,17 @@ tags:
   - "跨模型泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/strategy-induct_task-level_strategy_induction_for_instruction_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/strategy-induct_task-level_strategy_induction_for_instruction_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Strategy-Induct: Task-Level Strategy Induction for Instruction Generation
 
 **会议**: ACL2026 Findings  
 **arXiv**: [2605.20924](https://arxiv.org/abs/2605.20924)  
 **代码**: 待确认  
 **领域**: LLM推理  
-**关键词**: 指令归纳, 推理策略, prompt 工程, question-only, 任务级指令, 跨模型泛化
+**关键词**: 指令归纳, 推理策略, prompt 工程, question-only, 任务级指令, 跨模型泛化  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/strategy-induct_task-level_strategy_induction_for_instruction_generation/](https://papernotes.org/ACL2026/llm_reasoning/strategy-induct_task-level_strategy_induction_for_instruction_generation/)  
 
 ## 一句话总结
 
@@ -123,12 +127,6 @@ N=3 为最优平衡点——N=1 多样性不足，N=5 对小模型可能超出�
 | 实用性 | 8 |
 | 清晰度 | 8 |
 | 实验充分度 | 9 |
-
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
 
 <!-- RELATED:START -->
 

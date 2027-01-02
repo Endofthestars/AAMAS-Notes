@@ -12,13 +12,17 @@ tags:
   - "图像分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/interpretability/partially_shared_concept_bottleneck_models/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/partially_shared_concept_bottleneck_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Partially Shared Concept Bottleneck Models
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.22170](https://arxiv.org/abs/2511.22170)  
 **代码**: [github.com/7494zdl/PS-CBM](https://github.com/7494zdl/PS-CBM)  
 **领域**: 可解释性  
-**关键词**: 概念瓶颈模型, 可解释性, 视觉-语言模型, 概念效率, 图像分类
+**关键词**: 概念瓶颈模型, 可解释性, 视觉-语言模型, 概念效率, 图像分类  
+**网页版**: [https://papernotes.org/AAAI2026/interpretability/partially_shared_concept_bottleneck_models/](https://papernotes.org/AAAI2026/interpretability/partially_shared_concept_bottleneck_models/)  
 
 ## 一句话总结
 
@@ -32,17 +36,17 @@ tags:
 
 ### 三大核心挑战
 
-#### 1. 视觉锚定不足（Poor Visual Grounding）
+### 1. 视觉锚定不足（Poor Visual Grounding）
 - LLM生成的概念语义丰富但常与实际视觉内容不对齐
 - VLM-based方法提升了视觉保真度但牺牲了类级语义一致性且计算代价高
 - 存在持续的**语义-视觉鸿沟**，削弱了精度和可解释性
 
-#### 2. 概念冗余（Concept Redundancy）
+### 2. 概念冗余（Concept Redundancy）
 - **独立池策略**：为每个类独立生成概念→语义重复，相似概念冗余分配给多个类
 - **全局共享策略**：统一去重→压缩了冗余但迫使无关类共享固定概念池，损害类别区分力
 - 两种策略都阻碍模型清晰度和训练稳定性
 
-#### 3. 评估指标不足（Inadequate Metrics）
+### 3. 评估指标不足（Inadequate Metrics）
 - 大多数CBM仅按分类精度评估，忽略了大型冗余概念集的可解释性代价
 - 没有原则性指标来捕捉精度和概念效率之间的权衡
 - 性能提升可能以可用性为代价

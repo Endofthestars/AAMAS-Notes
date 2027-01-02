@@ -13,13 +13,17 @@ tags:
   - "局部搜索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/reinforcement_learning/preference_optimization_for_combinatorial_optimization_problems/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/preference_optimization_for_combinatorial_optimization_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Preference Optimization for Combinatorial Optimization Problems
 
 **会议**: ICML 2025  
 **arXiv**: [2505.08735](https://arxiv.org/abs/2505.08735)  
 **代码**: 无  
 **领域**: LLM对齐  
-**关键词**: 偏好优化, 组合优化, REINFORCE, 熵正则化, 局部搜索
+**关键词**: 偏好优化, 组合优化, REINFORCE, 熵正则化, 局部搜索  
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/preference_optimization_for_combinatorial_optimization_problems/](https://papernotes.org/ICML2025/reinforcement_learning/preference_optimization_for_combinatorial_optimization_problems/)  
 
 ## 一句话总结
 
@@ -162,12 +166,6 @@ PO（Preference Optimization）框架包含三个核心模块：(1) 偏好比较
 - 实验充分度: ⭐⭐⭐⭐⭐ (覆盖3类COP、6种求解器、泛化实验、消融全面)
 - 写作质量: ⭐⭐⭐⭐⭐ (理论推导清晰，实验展示充分)
 - 价值: ⭐⭐⭐⭐ (通用框架且效果一致提升，但主要是训练效率改进而非突破性结果)
-
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
 
 <!-- RELATED:START -->
 

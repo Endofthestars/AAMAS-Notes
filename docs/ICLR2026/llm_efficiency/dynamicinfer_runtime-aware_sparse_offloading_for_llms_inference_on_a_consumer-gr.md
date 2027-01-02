@@ -13,6 +13,9 @@ tags:
   - "消费级GPU"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/dynamicinfer_runtime-aware_sparse_offloading_for_llms_inference_on_a_consumer-gr/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/dynamicinfer_runtime-aware_sparse_offloading_for_llms_inference_on_a_consumer-gr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DynamicInfer: Runtime-Aware Sparse Offloading for LLMs Inference on a Consumer-Grade GPU
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未确认  
 **领域**: LLM效率  
 **关键词**: 稀疏激活, 模型卸载, LLM推理, 动态调度, 消费级GPU  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/dynamicinfer_runtime-aware_sparse_offloading_for_llms_inference_on_a_consumer-gr/](https://papernotes.org/ICLR2026/llm_efficiency/dynamicinfer_runtime-aware_sparse_offloading_for_llms_inference_on_a_consumer-gr/)  
 
 ## 一句话总结
 DynamicInfer 面向显存不足的消费级 GPU，把 LLM FFN 神经元按运行时激活模式在 CPU/GPU 之间动态调度，并用跨层预测、分层神经元缓存和负载感知阈值让更多真正会被用到的神经元落到 GPU 上，最终在保持精度基本不变的前提下比 llama.cpp 和 PowerInfer 明显加速。
@@ -62,7 +66,7 @@ flowchart TD
 
 **1. 跨层稀疏预测：把“未来层会用哪些神经元”提前变成调度信号**
 
-PowerInfer 的稀疏预测发生在 FFN 计算附近，如果这时才决定要不要迁移神经元，PCIe 传输很容易直接阻塞当前计算。DynamicInfer 利用一个观察：相邻层甚至隔若干层的 hidden states 变化相对平滑，论文附录中不同模型相邻层隐藏状态平均 cosine similarity 超过 88%。因此，对第 $i+k$ 层的稀疏预测器 $	ext{MLP}_{i+k}$，可以提前使用第 $i$ 层 attention 输出的 hidden state $h_i$ 作为输入，得到未来层的预测向量 $z_{i+k}\in\mathbb{R}^d$。
+PowerInfer 的稀疏预测发生在 FFN 计算附近，如果这时才决定要不要迁移神经元，PCIe 传输很容易直接阻塞当前计算。DynamicInfer 利用一个观察：相邻层甚至隔若干层的 hidden states 变化相对平滑，论文附录中不同模型相邻层隐藏状态平均 cosine similarity 超过 88%。因此，对第 $i+k$ 层的稀疏预测器 $\text{MLP}_{i+k}$，可以提前使用第 $i$ 层 attention 输出的 hidden state $h_i$ 作为输入，得到未来层的预测向量 $z_{i+k}\in\mathbb{R}^d$。
 
 这个设计的价值不只是“预测激活”，而是把调度从同步路径里挪出来。第 $i$ 层 attention 完成后，系统启动一个调度子线程做稀疏预测和神经元迁移；主线程继续执行第 $i$ 层 FFN。只要预测提前量 $k$ 和当前计算窗口足够，未来层需要的冷神经元就可以在真正执行该 FFN 之前完成 CPU-to-GPU 预取。
 

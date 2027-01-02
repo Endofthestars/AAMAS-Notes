@@ -7,17 +7,19 @@ tags:
   - "ACL 2025"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/attention_entropy_parallel_encoding/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/attention_entropy_parallel_encoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attention Entropy is a Key Factor for Parallel Context Encoding
 
 **会议**: ACL 2025  
 **arXiv**: [2412.16545](https://arxiv.org/abs/2412.16545)  
 **领域**: 其他  
+**网页版**: [https://papernotes.org/ACL2025/others/attention_entropy_parallel_encoding/](https://papernotes.org/ACL2025/others/attention_entropy_parallel_encoding/)  
 
 ## 一句话总结
 
 发现并行上下文编码导致 query token 的注意力熵异常升高是性能下降的关键因素，并提出 Attention Sink 共享前缀和 Selective Attention 两种免微调方法有效缓解该问题。
-
----
 
 ## 研究背景与动机
 
@@ -30,8 +32,6 @@ tags:
 **并行上下文编码**（Parallel Context Encoding）是一种自然替代方案：将上下文拆分为 $P$ 个子片段独立编码，计算量降至约 $\frac{1}{P}$。但由于预训练阶段从未见过并行上下文模式，直接使用会导致显著性能下降。先前工作仅在有限场景（特定窗口数或特定任务）中探索，缺乏系统性分析和通用缓解方案。
 
 **本文核心问题**：为什么并行编码会失败？能否在不微调的前提下缓解性能退化？
-
----
 
 ## 方法详解
 

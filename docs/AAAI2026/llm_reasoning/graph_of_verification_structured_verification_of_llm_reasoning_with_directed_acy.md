@@ -13,19 +13,21 @@ tags:
   - "免训练方法"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_reasoning/graph_of_verification_structured_verification_of_llm_reasoning_with_directed_acy/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/graph_of_verification_structured_verification_of_llm_reasoning_with_directed_acy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph of Verification: Structured Verification of LLM Reasoning with Directed Acyclic Graphs
 
 **会议**: AAAI 2026  
 **arXiv**: [2506.12509](https://arxiv.org/abs/2506.12509)  
 **代码**: [Frevor/Graph-of-Verification](https://github.com/Frevor/Graph-of-Verification)  
 **领域**: LLM推理  
-**关键词**: 推理验证, 有向无环图, 多粒度验证, 分解验证, 免训练方法
+**关键词**: 推理验证, 有向无环图, 多粒度验证, 分解验证, 免训练方法  
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/graph_of_verification_structured_verification_of_llm_reasoning_with_directed_acy/](https://papernotes.org/AAAI2026/llm_reasoning/graph_of_verification_structured_verification_of_llm_reasoning_with_directed_acy/)  
 
 ## 一句话总结
 
 提出 Graph of Verification (GoV)，一种将 LLM 推理过程建模为有向无环图 (DAG) 的结构化验证框架，通过灵活的节点块(Node Block)架构实现多粒度验证——从形式化任务的原子步骤到自然语言叙述的段落级验证——在结构化和松散结构化推理基准上均显著优于整体验证和其他分解验证方法。
-
----
 
 ## 研究背景与动机
 
@@ -40,8 +42,6 @@ tags:
 **适应性缺口**：从高度结构化的形式证明到高度非结构化的自然语言叙述，目前缺乏一个统一的框架来灵活应对不同推理结构——这是实现真正可靠推理验证的关键障碍。
 
 **核心洞察**：受人类认知启发——面对复杂论证时，人们本能地将其分解为依赖序列逐步验证——这可以自然建模为 DAG。关键是验证粒度应该与推理结构匹配：结构化推理用原子粒度高精度验证，自然语言推理用块粒度保证鲁棒性。
-
----
 
 ## 方法详解
 

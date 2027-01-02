@@ -13,13 +13,17 @@ tags:
   - "flow matching"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/offline_reinforcement_learning_with_universal_horizon_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/offline_reinforcement_learning_with_universal_horizon_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Offline Reinforcement Learning with Universal Horizon Models
 
 **会议**: ICML 2026  
 **arXiv**: [2605.15603](https://arxiv.org/abs/2605.15603)  
 **代码**: https://rllab-snu.github.io/projects/UHM/  
 **领域**: 离线强化学习 / 模型基RL / 价值学习 / 世界模型  
-**关键词**: universal horizon model, geometric horizon model, n-step TD, winsorized geometric, flow matching
+**关键词**: universal horizon model, geometric horizon model, n-step TD, winsorized geometric, flow matching  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/offline_reinforcement_learning_with_universal_horizon_models/](https://papernotes.org/ICML2026/reinforcement_learning/offline_reinforcement_learning_with_universal_horizon_models/)  
 
 ## 一句话总结
 作者把"几何视界模型 (GHM) 只能采样一个固定折扣分布"这个限制打开，提出能在任意视界 $n$ 上直接采样未来状态的 universal horizon model (UHM)，再用 Winsorized 几何分布把过长视界截断，在 OGBench 100 个任务上比最强基线平均成功率提升约 14%。
@@ -155,12 +159,6 @@ bootstrapping 这种"用模型预测训模型"的形态最怕"早期大 $n$ 不�
 - 实验充分度: ⭐⭐⭐⭐⭐ 100 个 OGBench 任务 + 标准/噪声/长视界三类 + 完整消融（调度、$\beta$、$q$、terminal）。
 - 写作质量: ⭐⭐⭐⭐ 数学定义与命题严谨，但 Algorithm 1 部分细节（ODE 嵌套、reward stop-gradient）需要细读才看清。
 - 价值: ⭐⭐⭐⭐ 对离线 MBRL 是个直接可插拔的改进，且把 GHM/单步/TD($\lambda$) 收到同一框架，理论与实操两端都受益。
-
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
 
 <!-- RELATED:START -->
 

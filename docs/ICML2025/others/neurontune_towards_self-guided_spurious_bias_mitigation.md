@@ -12,13 +12,17 @@ tags:
   - "worst-group accuracy"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/others/neurontune_towards_self-guided_spurious_bias_mitigation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/others/neurontune_towards_self-guided_spurious_bias_mitigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NeuronTune: Towards Self-Guided Spurious Bias Mitigation
 
 **会议**: ICML2025  
 **arXiv**: [2505.24048](https://arxiv.org/abs/2505.24048)  
 **代码**: [GitHub](https://github.com/gtzheng/NeuronTune)  
 **领域**: 鲁棒性/去偏 (Robustness / Debiasing)  
-**关键词**: 虚假相关性, 偏差缓解, 神经元剪枝, 最后一层重训练, worst-group accuracy
+**关键词**: 虚假相关性, 偏差缓解, 神经元剪枝, 最后一层重训练, worst-group accuracy  
+**网页版**: [https://papernotes.org/ICML2025/others/neurontune_towards_self-guided_spurious_bias_mitigation/](https://papernotes.org/ICML2025/others/neurontune_towards_self-guided_spurious_bias_mitigation/)  
 
 ## 一句话总结
 
@@ -122,8 +126,6 @@ $$\theta_2^* = \arg\min_{\theta_2} \mathbb{E}_{\mathcal{B} \sim \mathcal{D}_{\te
 - **线性假设**：理论分析基于线性数据模型和线性回归，实际深度网络中特征纠缠更复杂
 - **阈值固定**：$\lambda = 0$ 在所有数据集上统一使用，未探索自适应阈值策略
 - **仅操控最后一层**：特征提取器冻结不变，若特征本身已严重纠缠则改善空间有限
-
-## 评分
 
 ⭐⭐⭐⭐ — 理论推导严谨、方法简洁实用、无需额外标注即可获得接近半监督方法的去偏效果，是一篇兼顾理论与实践的扎实工作。局限在于线性假设与实际深度网络的 gap，以及 avg acc 的损失。
 

@@ -13,13 +13,17 @@ tags:
   - "lexicographic minimax"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/video_generation/lemica_lexicographic_minimax_path_caching_for_efficient_diffusion-based_video_ge/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_generation/lemica_lexicographic_minimax_path_caching_for_efficient_diffusion-based_video_ge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LeMiCa: Lexicographic Minimax Path Caching for Efficient Diffusion-Based Video Generation
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2511.00090](https://arxiv.org/abs/2511.00090)  
 **代码**: [GitHub](https://github.com/UnicomAI/LeMiCa)  
 **领域**: 视频生成  
-**关键词**: diffusion acceleration, video generation, caching, DAG optimization, lexicographic minimax
+**关键词**: diffusion acceleration, video generation, caching, DAG optimization, lexicographic minimax  
+**网页版**: [https://papernotes.org/NeurIPS2025/video_generation/lemica_lexicographic_minimax_path_caching_for_efficient_diffusion-based_video_ge/](https://papernotes.org/NeurIPS2025/video_generation/lemica_lexicographic_minimax_path_caching_for_efficient_diffusion-based_video_ge/)  
 
 ## 一句话总结
 
@@ -134,7 +138,6 @@ LeMiCa 在所有模型上一致超越 TeaCache。LeMiCa-slow 在 Open-Sora 上 L
 - 写作质量: ⭐⭐⭐⭐ — 局部 vs 全局误差的分析深入，图示清晰
 - 价值: ⭐⭐⭐⭐⭐ — 为扩散视频生成提供了强大的免训练加速基线
 
-## 实验关键数据
 
 ## 亮点
 
@@ -143,8 +146,6 @@ LeMiCa 在所有模型上一致超越 TeaCache。LeMiCa-slow 在 Open-Sora 上 L
 ## 与相关工作的对比
 
 ## 启发与关联
-
-## 评分
 
 <!-- RELATED:START -->
 

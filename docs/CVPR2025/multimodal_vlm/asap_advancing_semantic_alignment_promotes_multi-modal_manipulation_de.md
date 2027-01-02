@@ -13,6 +13,9 @@ tags:
   - "Hard Negative Mining"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/asap_advancing_semantic_alignment_promotes_multi-modal_manipulation_de/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/asap_advancing_semantic_alignment_promotes_multi-modal_manipulation_de/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ASAP: Advancing Semantic Alignment Promotes Multi-Modal Manipulation Detecting and Grounding
 
 **会议**: CVPR 2025  
@@ -20,7 +23,8 @@ tags:
 **代码**: [https://github.com/CriliasMiller/ASAP](https://github.com/CriliasMiller/ASAP)  
 **领域**: 机器人  
 **关键词**: Multi-Modal Manipulation Detection, Semantic Alignment, Cross Attention, DGM4, Hard Negative Mining  
-**作者**: Zhenxing Zhang, Yaxiong Wang 等 (合肥工业大学)
+**作者**: Zhenxing Zhang, Yaxiong Wang 等 (合肥工业大学)  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/asap_advancing_semantic_alignment_promotes_multi-modal_manipulation_de/](https://papernotes.org/CVPR2025/multimodal_vlm/asap_advancing_semantic_alignment_promotes_multi-modal_manipulation_de/)  
 
 ## 一句话总结
 提出ASAP框架，通过大模型辅助对齐(LMA)、篡改引导交叉注意力(MGCA)和补丁篡改建模(PMM)三个核心模块，系统性地推进图文语义对齐以提升多模态篡改检测与定位性能——在DGM4基准上AUC达94.38%，文本定位F1达76.52%，显著超越现有方法。
@@ -40,9 +44,9 @@ tags:
 ### 整体框架
 ASAP构建在CLIP双编码器架构之上，包含三个核心模块，总损失函数为：
 
-35714L = L_{DGM} + L_{LMA} + lpha \cdot L_{MGCA} + \lambda \cdot L_{PMM}35714
+35714L = L_{DGM} + L_{LMA} + \alpha \cdot L_{MGCA} + \lambda \cdot L_{PMM}35714
 
-其中 $lpha=0.1$，$\lambda=0.01$。{DGM}$ 是基础的DGM4多任务损失。
+其中 $\alpha=0.1$，$\lambda=0.01$。{DGM}$ 是基础的DGM4多任务损失。
 
 ### 模块一：大模型辅助对齐 (LMA)
 LMA模块利用预训练大模型生成丰富的文本描述，增强视觉-语言对齐学习：
@@ -66,7 +70,7 @@ MGCA模块通过显式的篡改区域引导，增强跨模态注意力对篡改�
 1. **引导掩码生成**：根据图像篡改标注生成二值引导掩码 $，标记哪些patch被篡改
 2. **掩码增强注意力**：在标准交叉注意力基础上，通过引导掩码调制注意力权重，使模型更多关注篡改相关的区域：
 
-35714Attn_{MGCA} = 	ext{softmax}(rac{QK^T}{\sqrt{d}} + eta \cdot M_g)35714
+35714Attn_{MGCA} = \text{softmax}(\frac{QK^T}{\sqrt{d}} + \beta \cdot M_g)35714
 
 3. **辅助损失**：额外的交叉注意力对齐损失 {MGCA}$ 鼓励注意力权重集中在实际篡改区域
 
@@ -77,7 +81,7 @@ PMM模块通过难负例补丁选择策略提升区域级篡改定位精度：
 2. **对比学习**：在patch级别构建对比学习目标，拉近同一篡改区域的patch表示、推远与难负例的表示
 3. **区域定位增强**：通过HNP策略，模型学习区分视觉相似但语义不同的patch，从而提升定位精度
 
-35714L_{PMM} = -\log rac{\exp(sim(z_i^+, z_i) / 	au)}{\exp(sim(z_i^+, z_i) / 	au) + \sum_j \exp(sim(z_j^-, z_i) / 	au)}35714
+35714L_{PMM} = -\log \frac{\exp(sim(z_i^+, z_i) / \tau)}{\exp(sim(z_i^+, z_i) / \tau) + \sum_j \exp(sim(z_j^-, z_i) / \tau)}35714
 
 ## 实验结果
 

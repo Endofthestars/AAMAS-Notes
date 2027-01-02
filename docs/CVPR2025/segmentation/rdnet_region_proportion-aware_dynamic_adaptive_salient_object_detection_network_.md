@@ -13,13 +13,17 @@ tags:
   - "区域比例引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/segmentation/rdnet_region_proportion-aware_dynamic_adaptive_salient_object_detection_network_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/rdnet_region_proportion-aware_dynamic_adaptive_salient_object_detection_network_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RDNet: Region Proportion-Aware Dynamic Adaptive Salient Object Detection Network in Optical Remote Sensing Images
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.12215](https://arxiv.org/abs/2603.12215)  
 **代码**: 待确认  
 **领域**: 分割 / 遥感  
-**关键词**: 显著性目标检测, 遥感图像, 动态卷积核, 小波变换, 区域比例引导
+**关键词**: 显著性目标检测, 遥感图像, 动态卷积核, 小波变换, 区域比例引导  
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/rdnet_region_proportion-aware_dynamic_adaptive_salient_object_detection_network_/](https://papernotes.org/CVPR2025/segmentation/rdnet_region_proportion-aware_dynamic_adaptive_salient_object_detection_network_/)  
 
 ## 一句话总结
 RDNet 针对遥感图像中目标尺度剧烈变化的问题，提出区域比例感知的动态自适应显著性检测网络，通过动态自适应细节感知模块（DAD，根据目标区域比例选择不同大小卷积核组合）、频率匹配上下文增强模块（FCE，小波域特征交互）和区域比例感知定位模块（RPL，交叉注意力+比例引导），在 EORSSD/ORSSD/ORSI-4199 三个数据集上取得 SOTA。
@@ -122,12 +126,6 @@ RDNet 针对遥感图像中目标尺度剧烈变化的问题，提出区域比�
 - **vs GeleNet**: GeleNet 用图推理建模区域和边界，RDNet 用动态卷积核更直接地适应尺度
 - **vs ADSTNet**: ADSTNet 用 Transformer+CNN 双分支，RDNet 用纯 SwinTransformer 配合三个专用模块
 - **vs HFCNet**: HFCNet 的 MAE 更低但 $F_\beta$ 和 $E_\xi$ 不如 RDNet，说明 RDNet 在整体检测质量上更优
-
-## 评分
-- 新颖性: ⭐⭐⭐ 动态卷积核选择的思路直观但不算新颖，小波交互有一定新意
-- 实验充分度: ⭐⭐⭐⭐ 三个数据集、15+对比方法、t-test、消融、可视化
-- 写作质量: ⭐⭐⭐ 公式描述清晰但文字偏冗长
-- 价值: ⭐⭐⭐ 遥感 SOD 领域的增量改进，方法的通用性和迁移性有限
 
 <!-- RELATED:START -->
 

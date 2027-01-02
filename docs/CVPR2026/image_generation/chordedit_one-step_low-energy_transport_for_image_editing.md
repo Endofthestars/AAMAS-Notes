@@ -13,13 +13,17 @@ tags:
   - "无训练编辑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/chordedit_one-step_low-energy_transport_for_image_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/chordedit_one-step_low-energy_transport_for_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChordEdit: One-Step Low-Energy Transport for Image Editing
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.19083](https://arxiv.org/abs/2602.19083)  
 **代码**: 有 (项目页: [https://chordedit.github.io](https://chordedit.github.io))  
 **领域**: 图像生成  
-**关键词**: 图像编辑, 最优传输, 单步推理, 扩散蒸馏模型, 无训练编辑
+**关键词**: 图像编辑, 最优传输, 单步推理, 扩散蒸馏模型, 无训练编辑  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/chordedit_one-step_low-energy_transport_for_image_editing/](https://papernotes.org/CVPR2026/image_generation/chordedit_one-step_low-energy_transport_for_image_editing/)  
 
 ## 一句话总结
 
@@ -172,8 +176,6 @@ ChordEdit 是**完全无训练**的方法。其核心公式（Eq. 4.5）来自�
 - **SwiftEdit**：唯一的单步编辑竞争者，但需训练反演网络且显存开销大（15GB vs 7GB）
 - **InfEdit**：少步方法中背景保持最好（PSNR 24.14），但仍需 4 步推理
 - **动态 OT 启发**：将 Benamou-Brenier 框架应用于生成模型编辑是新颖的视角，可能启发更多 OT-guided 的生成控制方法
-
-## 评分
 
 ⭐⭐⭐⭐ — 理论推导扎实优雅、方法极简高效、模型无关性强，是单步图像编辑领域的重要突破。LPIPS 偏高和编辑强度有限是主要不足，但核心贡献（低能量传输场的理论保证+实时性能）极具价值。
 

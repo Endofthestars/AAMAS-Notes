@@ -13,6 +13,9 @@ tags:
   - "可解释预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/reasoning_on_time-series_for_financial_technical_analysis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/reasoning_on_time-series_for_financial_technical_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning on Time-Series for Financial Technical Analysis
 
 **会议**: ICLR2026  
@@ -20,15 +23,14 @@ tags:
 **代码**: [chen-jan/VTA](https://github.com/chen-jan/VTA)  
 **领域**: 时间序列  
 **关键词**: 时间序列推理, 金融技术分析, 强化学习, LLM微调, 可解释预测  
-**作者**: Kelvin J.L. Koa, Jan Chen, Yunshan Ma, Huanhuan Zheng, Tat-Seng Chua (NUS, TUM, SMU, CityU HK)
+**作者**: Kelvin J.L. Koa, Jan Chen, Yunshan Ma, Huanhuan Zheng, Tat-Seng Chua (NUS, TUM, SMU, CityU HK)  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/reasoning_on_time-series_for_financial_technical_analysis/](https://papernotes.org/ICLR2026/time_series/reasoning_on_time-series_for_financial_technical_analysis/)  
 
 ---
 
 ## 一句话总结
 
 提出 Verbal Technical Analysis (VTA) 框架，结合 LLM 的语言推理能力与时间序列模型的模式捕捉能力，通过 Time-GRPO 强化学习优化推理链，并以推理属性条件化时序预测，实现了兼具准确性和可解释性的金融时间序列预测。
-
----
 
 ## 研究背景与动机
 
@@ -43,8 +45,6 @@ tags:
 **跨域挑战**：任务需要在两个域之间切换——输入/输出为时序域（股价），推理过程为自然语言域，这增加了建模难度。
 
 **金融时序的内在可解释信号**：与一般时序不同，金融数据包含大量经专家研究的技术指标（MACD、RSI、布林带等），为语言化推理提供了天然抓手。
-
----
 
 ## 方法详解
 

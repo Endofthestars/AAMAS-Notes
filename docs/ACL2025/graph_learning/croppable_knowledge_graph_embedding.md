@@ -13,13 +13,17 @@ tags:
   - "parameter sharing"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/graph_learning/croppable_knowledge_graph_embedding/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/graph_learning/croppable_knowledge_graph_embedding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Croppable Knowledge Graph Embedding
 
 **会议**: ACL 2025  
 **arXiv**: [2407.02779](https://arxiv.org/abs/2407.02779)  
 **代码**: 基于 OpenKE 框架实现  
 **领域**: 图学习  
-**关键词**: knowledge graph embedding, croppable model, mutual learning, multi-dimensional, parameter sharing
+**关键词**: knowledge graph embedding, croppable model, mutual learning, multi-dimensional, parameter sharing  
+**网页版**: [https://papernotes.org/ACL2025/graph_learning/croppable_knowledge_graph_embedding/](https://papernotes.org/ACL2025/graph_learning/croppable_knowledge_graph_embedding/)  
 
 ## 一句话总结
 提出 MED 框架训练"可裁剪"知识图谱嵌入——一次训练同时优化 64 个不同维度的子模型（共享嵌入前缀），通过互学习、进化改进和动态损失权重，各维度子模型直接裁剪使用即超越独立训练和蒸馏方法，训练速度快 10 倍。
@@ -148,12 +152,6 @@ Adam 优化器 + 线性学习率衰减，batch size 1024，每个正样本生成
 ## 局限与展望
 - 子模型数量 $n$ 和各维度 $d_i$ 需预先设定，无法动态调整。
 - 仅在中等规模 KG 上验证，超大规模 KG 的效果有待测试。
-
-## 评分
-- 新颖性: ⭐⭐⭐⭐ "可裁剪"KGE 概念新颖，三机制设计完整
-- 实验充分度: ⭐⭐⭐⭐⭐ 4 模型 × 4 数据集 + 真实场景 + BERT 扩展
-- 写作质量: ⭐⭐⭐⭐ 公式推导清晰
-- 价值: ⭐⭐⭐⭐ 大幅降低多维度 KGE 的训练和部署成本
 
 <!-- RELATED:START -->
 

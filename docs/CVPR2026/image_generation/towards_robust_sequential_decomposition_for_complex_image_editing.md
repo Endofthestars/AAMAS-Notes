@@ -13,13 +13,17 @@ tags:
   - "sim-to-real"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/towards_robust_sequential_decomposition_for_complex_image_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/towards_robust_sequential_decomposition_for_complex_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Robust Sequential Decomposition for Complex Image Editing
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.09233](https://arxiv.org/abs/2605.09233)  
 **代码**: 待确认  
 **领域**: 图像编辑 / 扩散模型 / 多模态统一模型  
-**关键词**: 复杂指令编辑、序列分解、in-context editing、合成数据、sim-to-real
+**关键词**: 复杂指令编辑、序列分解、in-context editing、合成数据、sim-to-real  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/towards_robust_sequential_decomposition_for_complex_image_editing/](https://papernotes.org/CVPR2026/image_generation/towards_robust_sequential_decomposition_for_complex_image_editing/)  
 
 ## 一句话总结
 针对"一条指令里塞了多个编辑操作还互相依赖"的复杂图像编辑，本文把"序列分解"放进 in-context editing 框架里研究，用 Blender 合成出带分解标注的高质量编辑链来微调 BAGEL，并设计了一个能调节"历史编辑结果影响力"的 Context-Guided Sequential Editing 范式，使得分解步数越多反而越稳，并能通过和真实数据共训迁移到真实图像。
@@ -188,12 +192,6 @@ $$v_{\text{CGSE}} = v_d + \gamma_{ctx}\big(v_\theta(X_t,t,I_0,\{T_j\}_{j=1}^i,\{
 - 实验充分度: ⭐⭐⭐⭐ 合成域按操作数/依赖比做了细致的 controlled study，并补了 sim-to-real + 33 人主观实验；但 PQ 下降和真实域步数不增益暴露了短板。
 - 写作质量: ⭐⭐⭐⭐ 框架统一、动机递进清楚，CFG 公式略多需对照原文，整体逻辑自洽。
 - 价值: ⭐⭐⭐⭐ 复杂组合编辑是真实刚需，"合成确定性监督 + 可调历史引导"的范式对其他需逐步准确监督的生成任务有借鉴意义。
-
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
 
 <!-- RELATED:START -->
 

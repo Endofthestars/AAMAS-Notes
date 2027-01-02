@@ -13,13 +13,17 @@ tags:
   - "低秩噪声整形"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/projq_project-and-quantize_for_adapter-aware_llm_compression/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/projq_project-and-quantize_for_adapter-aware_llm_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProjQ: Project-and-Quantize for Adapter-Aware LLM Compression
 
 **会议**: ICML 2026  
 **arXiv**: [2606.00494](https://arxiv.org/abs/2606.00494)  
 **代码**: https://github.com/yy9301/ProjQ  
 **领域**: 模型压缩 / LLM效率  
-**关键词**: 后训练量化, LoRA, 子空间投影, 激活感知, 低秩噪声整形
+**关键词**: 后训练量化, LoRA, 子空间投影, 激活感知, 低秩噪声整形  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/projq_project-and-quantize_for_adapter-aware_llm_compression/](https://papernotes.org/ICML2026/model_compression/projq_project-and-quantize_for_adapter-aware_llm_compression/)  
 
 ## 一句话总结
 ProjQ 把 PTQ 的量化噪声主动"塑形"到一个低秩子空间里、并把这部分让给后续 LoRA 适配器去消除，从而保住 LoRA 容量学下游任务，在 LLaMA-2 / Qwen2.5 / Qwen3 上用 3 bit 就能追平标准 4 bit baseline。
@@ -129,12 +133,6 @@ ProjQ 本身不引入额外训练损失，只在量化阶段调用 PTQ 求解器
 - 实验充分度: ⭐⭐⭐⭐ 覆盖三大模型族 + 多档比特 + 多基线，理论与实验互证；缺少长上下文与生成质量评估。
 - 写作质量: ⭐⭐⭐⭐ 几何直觉、算法、理论、实验四部分衔接清晰，命题与定理表述规范。
 - 价值: ⭐⭐⭐⭐ 直接命中"边缘部署 LLM"刚需，3-bit 追平 4-bit 是非常实际的收益。
-
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
 
 <!-- RELATED:START -->
 

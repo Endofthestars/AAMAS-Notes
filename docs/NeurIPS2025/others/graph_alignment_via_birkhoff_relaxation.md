@@ -13,19 +13,23 @@ tags:
   - "Gaussian Wigner Model"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/graph_alignment_via_birkhoff_relaxation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/graph_alignment_via_birkhoff_relaxation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph Alignment via Birkhoff Relaxation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.05323](https://arxiv.org/abs/2503.05323)  
 **代码**: [smv30/convex_rel_for_graph_alignment](https://github.com/smv30/convex_rel_for_graph_alignment)  
 **领域**: 图算法 / 组合优化  
-**关键词**: graph alignment, quadratic assignment, Birkhoff polytope, convex relaxation, phase transition, Gaussian Wigner Model
+**关键词**: graph alignment, quadratic assignment, Birkhoff polytope, convex relaxation, phase transition, Gaussian Wigner Model  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/graph_alignment_via_birkhoff_relaxation/](https://papernotes.org/NeurIPS2025/others/graph_alignment_via_birkhoff_relaxation/)  
 
 ## 一句话总结
 
 首次为 Birkhoff 松弛（QAP 的紧凸松弛）在高斯 Wigner 模型下建立理论保证：当噪声 $\sigma = o(n^{-1})$ 时松弛解近似真实排列，$\sigma = \Omega(n^{-0.5})$ 时松弛解远离真实排列，揭示了相变现象。
 
-## Problem
+## 研究背景与动机
 
 **图对齐问题 (Graph Alignment)**：给定两个 $n$ 个顶点的无向图 $G_1, G_2$，要找到一个顶点映射使得边重叠最大化。数学上等价于 Quadratic Assignment Problem (QAP)：
 

@@ -13,13 +13,17 @@ tags:
   - "语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_pretraining/metadata_conditioning_accelerates_language_model_pre-training/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_pretraining/metadata_conditioning_accelerates_language_model_pre-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Metadata Conditioning Accelerates Language Model Pre-training
 
 **会议**: ICML 2025  
 **arXiv**: [2501.01956](https://arxiv.org/abs/2501.01956)  
 **代码**: [princeton-pli/MeCo](https://github.com/princeton-pli/MeCo)  
 **领域**: LLM预训练  
-**关键词**: 预训练加速, 元数据条件化, 数据效率, 可控生成, 语言模型
+**关键词**: 预训练加速, 元数据条件化, 数据效率, 可控生成, 语言模型  
+**网页版**: [https://papernotes.org/ICML2025/llm_pretraining/metadata_conditioning_accelerates_language_model_pre-training/](https://papernotes.org/ICML2025/llm_pretraining/metadata_conditioning_accelerates_language_model_pre-training/)  
 
 ## 一句话总结
 
@@ -172,12 +176,6 @@ MeCo 解锁了推理时的可控性——在 prompt 前加上特定 URL（真实
 | 实用性 | 5 | 零额外开销、几行代码实现、即插即用 |
 | 写作质量 | 4 | 结构清晰，图表丰富，核心信息传达到位 |
 | **综合** | **4.2** | 简洁高效的方法，工程价值极高，值得在任何预训练流程中尝试 |
-
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
 
 <!-- RELATED:START -->
 

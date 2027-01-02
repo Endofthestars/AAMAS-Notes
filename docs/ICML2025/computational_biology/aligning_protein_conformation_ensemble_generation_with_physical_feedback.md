@@ -13,13 +13,17 @@ tags:
   - "偏好优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/computational_biology/aligning_protein_conformation_ensemble_generation_with_physical_feedback/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/aligning_protein_conformation_ensemble_generation_with_physical_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligning Protein Conformation Ensemble Generation with Physical Feedback
 
 **会议**: ICML 2025  
 **arXiv**: [2505.24203](https://arxiv.org/abs/2505.24203)  
 **代码**: 无  
 **领域**: 计算生物  
-**关键词**: 蛋白质构象生成, 扩散模型, 物理对齐, Boltzmann分布, 偏好优化
+**关键词**: 蛋白质构象生成, 扩散模型, 物理对齐, Boltzmann分布, 偏好优化  
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/aligning_protein_conformation_ensemble_generation_with_physical_feedback/](https://papernotes.org/ICML2025/computational_biology/aligning_protein_conformation_ensemble_generation_with_physical_feedback/)  
 
 ## 一句话总结
 
@@ -169,12 +173,6 @@ EBA 在所有 14 个指标上均达到最优或次优，运行效率为 0.9 GPU�
 - **实验充分度**: ⭐⭐⭐⭐⭐ — 在标准 ATLAS 基准上全面评估，14 个指标均领先；消融实验覆盖了关键设计选择
 - **写作质量**: ⭐⭐⭐⭐⭐ — 数学推导清晰完整，DPO 特例的推导优雅，动机-方法-实验逻辑连贯
 - **价值**: ⭐⭐⭐⭐ — 为蛋白质动力学建模提供了新范式，但应用场景受限于特定领域
-
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
 
 <!-- RELATED:START -->
 

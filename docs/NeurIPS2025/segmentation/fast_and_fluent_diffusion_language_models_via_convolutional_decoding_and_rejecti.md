@@ -13,19 +13,21 @@ tags:
   - "time-gap expansion"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/segmentation/fast_and_fluent_diffusion_language_models_via_convolutional_decoding_and_rejecti/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/fast_and_fluent_diffusion_language_models_via_convolutional_decoding_and_rejecti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast and Fluent Diffusion Language Models via Convolutional Decoding and Rejective Fine-tuning
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2509.15188](https://arxiv.org/abs/2509.15188)  
 **代码**: 未开源  
 **领域**: 图像分割  
-**关键词**: diffusion language model, convolutional decoding normalization, rejective fine-tuning, semi-autoregressive, time-gap expansion
+**关键词**: diffusion language model, convolutional decoding normalization, rejective fine-tuning, semi-autoregressive, time-gap expansion  
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/fast_and_fluent_diffusion_language_models_via_convolutional_decoding_and_rejecti/](https://papernotes.org/NeurIPS2025/segmentation/fast_and_fluent_diffusion_language_models_via_convolutional_decoding_and_rejecti/)  
 
 ## 一句话总结
 
 通过卷积解码归一化（替代硬半自回归分块）和基于规则的拒绝微调 R2FT，在 128 步推理下实现与 512+ 步相当的扩散语言模型生成质量，达到 DLM 领域 SOTA。
-
----
 
 ## 研究背景与动机
 
@@ -40,8 +42,6 @@ tags:
 **缺乏系统分析**：现有工作缺乏对 DLM 步数-质量 trade-off 的数学分析，也没有区分"窗口不匹配"和"内容退化"这两类独立问题。
 
 **核心思路**：作者提出两个正交解决方案——卷积解码归一化通过连续收缩（而非硬切块）解决窗口不匹配问题；R2FT 通过 DPO 风格后训练消除退化 token，二者组合在 128 步达到 512 步水平。
-
----
 
 ## 方法详解
 

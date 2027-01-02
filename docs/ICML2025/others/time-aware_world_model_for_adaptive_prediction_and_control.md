@@ -12,7 +12,12 @@ tags:
   - "multi-scale dynamics"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/others/time-aware_world_model_for_adaptive_prediction_and_control/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/others/time-aware_world_model_for_adaptive_prediction_and_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Time-Aware World Model for Adaptive Prediction and Control
+
+**网页版**: [https://papernotes.org/ICML2025/others/time-aware_world_model_for_adaptive_prediction_and_control/](https://papernotes.org/ICML2025/others/time-aware_world_model_for_adaptive_prediction_and_control/)  
 
 ---
 
@@ -25,8 +30,6 @@ tags:
 ## 一句话总结
 
 提出时间感知世界模型 TAWM，通过将时间步长 $\Delta t$ 作为显式输入条件并在训练中混合多种 $\Delta t$ 采样，使模型能以单步预测适应任意时间分辨率的推理，且不增加训练样本量。
-
----
 
 ## 研究背景与动机
 

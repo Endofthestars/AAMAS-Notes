@@ -13,7 +13,12 @@ tags:
   - "positional embedding"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/audio_speech/musecontrollite_multifunctional_music_generation_with_lightweight_conditioners/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/audio_speech/musecontrollite_multifunctional_music_generation_with_lightweight_conditioners/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MuseControlLite: Multifunctional Music Generation with Lightweight Conditioners
+
+**网页版**: [https://papernotes.org/ICML2025/audio_speech/musecontrollite_multifunctional_music_generation_with_lightweight_conditioners/](https://papernotes.org/ICML2025/audio_speech/musecontrollite_multifunctional_music_generation_with_lightweight_conditioners/)  
 
 ---
 
@@ -26,8 +31,6 @@ tags:
 ## 一句话总结
 
 提出 MuseControlLite，通过在解耦交叉注意力层中引入旋转位置编码（RoPE），以仅 85M 可训练参数（比 ControlNet 少 6.75 倍）实现对文本到音乐生成的精确时变条件控制，同时首次统一支持音乐属性控制与音频修复/续写。
-
----
 
 ## 研究背景与动机
 

@@ -7,21 +7,23 @@ tags:
   - "ACL 2025"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/decoding_reading_goals_from_eye_movements/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/decoding_reading_goals_from_eye_movements/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decoding Reading Goals from Eye Movements
 
 **会议**: ACL 2025  
 **作者**: Omer Shubi, Cfir Avraham Hadar, Yevgeni Berzak
 **机构**: Technion - Israel Institute of Technology; MIT
 **arXiv**: [2410.20779](https://arxiv.org/abs/2410.20779)  
-**领域**: 眼动追踪 / 阅读认知 / 多模态分类
+**领域**: 眼动追踪 / 阅读认知 / 多模态分类  
+**网页版**: [https://papernotes.org/ACL2025/others/decoding_reading_goals_from_eye_movements/](https://papernotes.org/ACL2025/others/decoding_reading_goals_from_eye_movements/)  
 
 ---
 
 ## 一句话总结
 
 本文首次提出从眼动轨迹中解码读者阅读目标（信息检索 vs. 普通阅读）的任务，通过 12 种模型的系统比较发现基于 Transformer 的扫视路径+语言建模方案（RoBERTa-Eye-F）最优，可在阅读早期即实现高精度实时预测。
-
----
 
 ## 研究背景与动机
 
@@ -39,8 +41,6 @@ tags:
 ### 与现有工作的差距
 
 已有工作（Hahn & Keller, 2023; Malmaud et al., 2020）仅做描述性统计分析，未尝试自动分类。Hollenstein et al. (2023) 的分类工作局限于单句级别且任务为特殊语言学标注，不具备日常阅读代表性。
-
----
 
 ## 方法详解
 

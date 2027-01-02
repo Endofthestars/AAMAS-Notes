@@ -12,13 +12,17 @@ tags:
   - "谱聚类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/others/tango_clustering_with_typicality-aware_nonlocal_mode-seeking_and_graph-cut_optim/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/others/tango_clustering_with_typicality-aware_nonlocal_mode-seeking_and_graph-cut_optim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TANGO: Clustering with Typicality-Aware Nonlocal Mode-Seeking and Graph-Cut Optimization
 
 **会议**: ICML2025  
 **arXiv**: [2408.10084](https://arxiv.org/abs/2408.10084)  
 **代码**: [GitHub](https://github.com/SWJTU-ML/TANGO_code)  
 **领域**: 聚类  
-**关键词**: 密度聚类, 模式搜索, 典型性, 图割优化, 谱聚类
+**关键词**: 密度聚类, 模式搜索, 典型性, 图割优化, 谱聚类  
+**网页版**: [https://papernotes.org/ICML2025/others/tango_clustering_with_typicality-aware_nonlocal_mode-seeking_and_graph-cut_optim/](https://papernotes.org/ICML2025/others/tango_clustering_with_typicality-aware_nonlocal_mode-seeking_and_graph-cut_optim/)  
 
 ## 一句话总结
 
@@ -237,13 +241,6 @@ $O(nk^2d)$，由相似度矩阵计算主导（可并行化），其中 $k, q \ll
 - **DPC (Rodriguez & Laio, 2014)** → 决策图的半自动化 vs TANGO 的全自动化
 - **LDP-SC / DCDP-ASC** → 同属"先过分割再聚合"范式，但 TANGO 在 mode 检测和路径相似度上有创新
 - **PageRank** → typicality 的理论根基，启发：图上的信息传播 + 密度估计可产生有力的全局指标
-
-## 评分
-
-- 新颖性: ⭐⭐⭐⭐ (typicality 概念新颖，将 mode-seeking 从局部提升到全局视角)
-- 实验充分度: ⭐⭐⭐⭐ (16 数据集 + 10 对比方法 + 统计检验 + 消融 + 图像分割)
-- 写作质量: ⭐⭐⭐⭐ (定义—定理—算法结构清晰，图示直观)
-- 价值: ⭐⭐⭐⭐ (解决了密度聚类中 mode 检测依赖人工干预的关键痛点)
 
 <!-- RELATED:START -->
 

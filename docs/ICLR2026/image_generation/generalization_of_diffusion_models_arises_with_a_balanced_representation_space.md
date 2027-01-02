@@ -8,11 +8,15 @@ tags:
   - "图像生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/generalization_of_diffusion_models_arises_with_a_balanced_representation_space/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/generalization_of_diffusion_models_arises_with_a_balanced_representation_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalization of Diffusion Models Arises with a Balanced Representation Space
 
 **会议**: ICLR 2026  
 **arXiv**: [2512.20963](https://arxiv.org/abs/2512.20963)  
 **领域**: 图像生成 / 扩散模型理论  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/generalization_of_diffusion_models_arises_with_a_balanced_representation_space/](https://papernotes.org/ICLR2026/image_generation/generalization_of_diffusion_models_arises_with_a_balanced_representation_space/)  
 
 ## 一句话总结
 本文是扩散模型泛化理论领域的重要突破。通过分析两层非线性 ReLU DAE 的最优解，统一刻画了记忆化和泛化两种行为模式，并创造性地从表征空间的角度提供了一个以表征为中心的泛化理解。理论结论在 EDM、DiT 和 Stable Diffusion v1.4 上获得了一致的实验验证，且催生了两个实用应用：记忆化检测和可控编辑。理论的深度与实用性兼备。
@@ -35,8 +39,6 @@ tags:
 **核心矛盾**：现有理论各有硬伤——随机特征模型过度简化架构；线性模型分析能刻画泛化却抓不住记忆化；手工构造的闭式解只能模拟特定行为，结论碎片化、停在现象学层面。始终缺一个能**同时**解释记忆化与泛化的统一数学框架。
 
 **核心 idea**：分析两层非线性 ReLU 去噪自编码器（DAE）的最优解，建立统一框架——数据局部稀疏时权重存下单个样本（记忆化），数据局部丰富时权重捕获数据统计（泛化）；并从**表征视角**给出判据：记忆化样本的表征是尖锐的（spiky），泛化样本的表征是均衡的（balanced）。
-
----
 
 ## 方法详解
 

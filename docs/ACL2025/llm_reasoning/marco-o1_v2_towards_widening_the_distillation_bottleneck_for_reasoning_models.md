@@ -13,6 +13,9 @@ tags:
   - "Formalistic Thinking"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_reasoning/marco-o1_v2_towards_widening_the_distillation_bottleneck_for_reasoning_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/marco-o1_v2_towards_widening_the_distillation_bottleneck_for_reasoning_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Marco-o1 v2: Towards Widening The Distillation Bottleneck for Reasoning Models
 
 **会议**: ACL 2025  
@@ -20,12 +23,11 @@ tags:
 **代码**: [AIDC-AI/Marco-o1](https://github.com/AIDC-AI/Marco-o1)  
 **领域**: LLM Reasoning / 知识蒸馏  
 **关键词**: Reasoning Distillation, MCTS, Chain-of-Thought, DPO, Formalistic Thinking  
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/marco-o1_v2_towards_widening_the_distillation_bottleneck_for_reasoning_models/](https://papernotes.org/ACL2025/llm_reasoning/marco-o1_v2_towards_widening_the_distillation_bottleneck_for_reasoning_models/)  
 
 ## 一句话总结
 
 揭示了直接蒸馏大推理模型（如 DeepSeek-R1）的长 CoT 数据到小模型时的「形式化长时间思考」瓶颈，提出基于 MCTS 从头构造树状 CoT 数据并结合思维长度平衡、细粒度 DPO 和联合训练目标来缓解该问题。
-
----
 
 ## 研究背景与动机
 
@@ -48,8 +50,6 @@ tags:
 
 ### 研究问题
 如何通过数据构造、SFT 和 RL 方法有效地将长 CoT 推理迁移到小模型？
-
----
 
 ## 方法详解
 

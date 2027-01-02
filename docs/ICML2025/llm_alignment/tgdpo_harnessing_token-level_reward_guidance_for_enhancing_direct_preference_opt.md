@@ -13,13 +13,17 @@ tags:
   - "细粒度奖励引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_alignment/tgdpo_harnessing_token-level_reward_guidance_for_enhancing_direct_preference_opt/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_alignment/tgdpo_harnessing_token-level_reward_guidance_for_enhancing_direct_preference_opt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TGDPO: Harnessing Token-Level Reward Guidance for Enhancing Direct Preference Optimization
 
 **会议**: ICML 2025  
 **arXiv**: [2506.14574](https://arxiv.org/abs/2506.14574)  
 **代码**: [dvlab-research/TGDPO](https://github.com/dvlab-research/TGDPO)  
 **领域**: LLM对齐/RLHF  
-**关键词**: DPO, token-level reward, preference optimization, RLHF, 细粒度奖励引导
+**关键词**: DPO, token-level reward, preference optimization, RLHF, 细粒度奖励引导  
+**网页版**: [https://papernotes.org/ICML2025/llm_alignment/tgdpo_harnessing_token-level_reward_guidance_for_enhancing_direct_preference_opt/](https://papernotes.org/ICML2025/llm_alignment/tgdpo_harnessing_token-level_reward_guidance_for_enhancing_direct_preference_opt/)  
 
 ## 一句话总结
 
@@ -242,19 +246,6 @@ $$\mathcal{L}_{\text{TGDPO}}(\pi_\theta) = -\mathbb{E}_{(x,y_w,y_l)\sim\mathcal{
 - **TDPO-R (Shao et al., 2025)**：从时间衰减角度学习DPO，也关注token级差异性
 
 **启发**：token级奖励引导的思路可推广到其他序列级优化问题（如diffusion alignment, code generation），核心insight是"不同位置的决策应有不同的偏离自由度"。
-
-## 评分
-
-- 新颖性: ⭐⭐⭐⭐ — 理论框架新颖，但核心思路（重加权token）并非全新概念
-- 实验充分度: ⭐⭐⭐⭐ — 三个benchmark、三个模型、丰富的消融，但缺少更多任务类型验证
-- 写作质量: ⭐⭐⭐⭐⭐ — 推导清晰，动机描述充分，理论与实践衔接自然
-- 价值: ⭐⭐⭐⭐ — 解决了DPO收敛-性能不一致的实际痛点，实用性strong
-
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
 
 <!-- RELATED:START -->
 

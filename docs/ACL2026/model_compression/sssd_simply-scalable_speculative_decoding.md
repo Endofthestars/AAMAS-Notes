@@ -13,13 +13,17 @@ tags:
   - "硬件感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/model_compression/sssd_simply-scalable_speculative_decoding/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/sssd_simply-scalable_speculative_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SSSD: Simply-Scalable Speculative Decoding
 
 **会议**: ACL2026  
 **arXiv**: [2411.05894](https://arxiv.org/abs/2411.05894)  
 **代码**: [GitHub](https://github.com/huawei-csl/sssd_speculator)  
 **领域**: 模型压缩  
-**关键词**: 推测解码, LLM推理加速, n-gram匹配, 无训练, 硬件感知
+**关键词**: 推测解码, LLM推理加速, n-gram匹配, 无训练, 硬件感知  
+**网页版**: [https://papernotes.org/ACL2026/model_compression/sssd_simply-scalable_speculative_decoding/](https://papernotes.org/ACL2026/model_compression/sssd_simply-scalable_speculative_decoding/)  
 
 ## 一句话总结
 
@@ -136,12 +140,6 @@ DeepSeek-R1-Distill-Llama-8B (MATH-500): SSSD 达到 2.29× 加速（batch=1）�
 | 表达清晰度 | 8 |
 | 实用价值 | 9 |
 | 总分 | 8.3 |
-
-## 评分
-- 新颖性: 待评
-- 实验充分度: 待评
-- 写作质量: 待评
-- 价值: 待评
 
 <!-- RELATED:START -->
 

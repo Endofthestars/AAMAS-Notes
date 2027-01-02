@@ -13,13 +13,17 @@ tags:
   - "LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/gora_gradient-driven_adaptive_low_rank_adaptation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/gora_gradient-driven_adaptive_low_rank_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GoRA: Gradient-Driven Adaptive Low Rank Adaptation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.12171](https://arxiv.org/abs/2502.12171)  
 **代码**: [GitHub](https://github.com/hhnqqq/MyTransformers)  
 **领域**: 模型压缩 / LLM效率  
-**关键词**: LoRA, 自适应秩分配, 梯度驱动初始化, 参数高效微调, LLM
+**关键词**: LoRA, 自适应秩分配, 梯度驱动初始化, 参数高效微调, LLM  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/gora_gradient-driven_adaptive_low_rank_adaptation/](https://papernotes.org/NeurIPS2025/model_compression/gora_gradient-driven_adaptive_low_rank_adaptation/)  
 
 ## 一句话总结
 
@@ -180,13 +184,10 @@ GoRA ($r^{\text{ref}}=128$) 在 GSM8k 和 HumanEval 上**超越全参数微调**
 - **实用性**: ⭐⭐⭐⭐⭐ — 即插即用，兼容 LoRA 生态，代码已开源
 - **总体**: ⭐⭐⭐⭐
 
-## 背景与动机
 
 ## 核心问题
 
-## 方法详解
 
-## 实验关键数据
 
 ## 亮点
 
@@ -195,8 +196,6 @@ GoRA ($r^{\text{ref}}=128$) 在 GSM8k 和 HumanEval 上**超越全参数微调**
 ## 与相关工作的对比
 
 ## 启发与关联
-
-## 评分
 
 <!-- RELATED:START -->
 

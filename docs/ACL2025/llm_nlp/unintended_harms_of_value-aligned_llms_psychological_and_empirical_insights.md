@@ -8,21 +8,23 @@ tags:
   - "LLM 其他"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/unintended_harms_of_value-aligned_llms_psychological_and_empirical_insights/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/unintended_harms_of_value-aligned_llms_psychological_and_empirical_insights/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unintended Harms of Value-Aligned LLMs: Psychological and Empirical Insights
 
 **会议**: ACL 2025  
 **arXiv**: [2506.06404](https://arxiv.org/abs/2506.06404)  
 **作者**: Sooyung Choi, Jaehyeok Lee, Xiaoyuan Yi, Jing Yao, Xing Xie, JinYeong Bak (成均馆大学 & 微软亚洲研究院)  
 **代码**: [GitHub](https://github.com/Human-Language-Intelligence/Unintended-Harms-LLM)  
-**领域**: LLM安全, 价值对齐, 个性化LLM
+**领域**: LLM安全, 价值对齐, 个性化LLM  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/unintended_harms_of_value-aligned_llms_psychological_and_empirical_insights/](https://papernotes.org/ACL2025/llm_nlp/unintended_harms_of_value-aligned_llms_psychological_and_empirical_insights/)  
 
 ---
 
 ## 一句话总结
 
 本文首次系统揭示了基于Schwartz价值观对齐的LLM存在非预期安全风险——特定价值维度与特定安全风险类别显著相关，并从心理学视角解释了这些关联的根源，进而提出通过提示抑制相关价值来降低有害行为的缓解策略。
-
----
 
 ## 研究背景与动机
 
@@ -35,8 +37,6 @@ tags:
 3. 这些关联的心理学机制是什么？能否据此设计缓解策略？
 
 **理论基础**: 采用Schwartz基本人类价值理论作为框架，该理论定义了10种基本价值（成就、权力、享乐主义、自我导向、刺激、安全、遵从、传统、仁慈、普世主义），并分为4个高阶组（开放性变革、自我提升、保守、自我超越）。已有心理学研究表明，人类价值观与暴力倾向、药物使用、犯罪行为等存在系统性关联，这为研究LLM中价值-安全风险关系提供了依据。
-
----
 
 ## 方法详解
 

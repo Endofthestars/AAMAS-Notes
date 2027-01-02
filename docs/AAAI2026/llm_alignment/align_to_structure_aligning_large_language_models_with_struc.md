@@ -13,6 +13,9 @@ tags:
   - "密集奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_alignment/align_to_structure_aligning_large_language_models_with_struc/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_alignment/align_to_structure_aligning_large_language_models_with_struc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Align to Structure: Aligning Large Language Models with Structural Information
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/minnesotanlp/struct_align](https://github.com/minnesotanlp/struct_align)  
 **领域**: LLM对齐  
 **关键词**: 结构对齐, 篇章结构, PPO强化学习, 长文本生成, 密集奖励  
+**网页版**: [https://papernotes.org/AAAI2026/llm_alignment/align_to_structure_aligning_large_language_models_with_struc/](https://papernotes.org/AAAI2026/llm_alignment/align_to_structure_aligning_large_language_models_with_struc/)  
 
 ## 一句话总结
 提出 Structural Alignment 方法，通过将语言学篇章结构框架（表层文本结构评分 + 基于RST的篇章motif分类器）融入PPO强化学习训练，并设计基于篇章motif的密集奖励机制，使LLM生成更连贯、更具人类写作风格的长文本，在论文写作和长文档摘要任务上均优于标准RLHF模型。
@@ -107,12 +111,6 @@ tags:
 - 实验充分度: ⭐⭐⭐ 仅用1.5B模型，仅评估essay和摘要两个任务，缺少大规模人工评估，下游任务多样性不足
 - 写作质量: ⭐⭐⭐⭐ 论文结构清晰，方法描述详细，语言学动机阐述充分
 - 价值: ⭐⭐⭐⭐ 提出了从"对齐偏好"到"对齐结构"的新范式，密集奖励设计可复用，但实际应用影响受限于模型规模和场景覆盖
-
-## 评分
-- 新颖性: ⭐⭐⭐⭐ 将 RST 篇章结构引入 LLM 对齐是跨领域创新，结构感知偏好数据构建方法新颖
-- 实验充分度: ⭐⭐⭐⭐ essay 写作和摘要两个任务，自动+人工评估覆盖全面
-- 写作质量: ⭐⭐⭐⭐ 语言学理论与 NLP 方法的结合论述清楚
-- 对我的价值: ⭐⭐⭐ 结构化写作对齐有参考意义但应用场景相对窄
 
 ## 补充说明
 - 对结构化输出（如 JSON/XML/代码生成）的对齐方法有启发，可结合树结构约束做更精细的格式控制

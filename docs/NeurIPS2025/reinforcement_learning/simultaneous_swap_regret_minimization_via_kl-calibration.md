@@ -13,19 +13,21 @@ tags:
   - "Blum-Mansour Reduction"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/simultaneous_swap_regret_minimization_via_kl-calibration/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/simultaneous_swap_regret_minimization_via_kl-calibration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Simultaneous Swap Regret Minimization via KL-Calibration
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2502.16387](https://arxiv.org/abs/2502.16387)  
 **代码**: 无  
 **领域**: 在线学习 / 校准理论  
-**关键词**: Swap Regret, KL-Calibration, Proper Loss, Online Forecasting, Blum-Mansour Reduction
+**关键词**: Swap Regret, KL-Calibration, Proper Loss, Online Forecasting, Blum-Mansour Reduction  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/simultaneous_swap_regret_minimization_via_kl-calibration/](https://papernotes.org/NeurIPS2025/reinforcement_learning/simultaneous_swap_regret_minimization_via_kl-calibration/)  
 
 ## 一句话总结
 
 提出 KL-Calibration 这一更强的校准度量，证明其等价于 log loss 的 swap regret，并通过非均匀离散化和新型随机取整方案实现 $\tilde{\mathcal{O}}(T^{1/3})$ 的同时 swap regret 上界，覆盖比已有工作更广的 proper loss 类。
-
----
 
 ## 研究背景与动机
 

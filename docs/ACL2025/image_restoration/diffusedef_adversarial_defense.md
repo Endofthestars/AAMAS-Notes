@@ -13,6 +13,9 @@ tags:
   - "集成鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/image_restoration/diffusedef_adversarial_defense/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/image_restoration/diffusedef_adversarial_defense/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiffuseDef: Improved Robustness to Adversarial Attacks via Iterative Denoising
 
 **会议**: ACL 2025  
@@ -20,7 +23,8 @@ tags:
 **代码**: [https://github.com/Nickeilf/DiffuseDef](https://github.com/Nickeilf/DiffuseDef)  
 **机构**: Imperial College London (LAMA Lab)
 **领域**: 图像复原  
-**关键词**: 对抗防御, 扩散模型, 文本对抗攻击, 隐状态去噪, 集成鲁棒性
+**关键词**: 对抗防御, 扩散模型, 文本对抗攻击, 隐状态去噪, 集成鲁棒性  
+**网页版**: [https://papernotes.org/ACL2025/image_restoration/diffusedef_adversarial_defense/](https://papernotes.org/ACL2025/image_restoration/diffusedef_adversarial_defense/)  
 
 ## 一句话总结
 
@@ -164,12 +168,6 @@ DiffuseDef 在编码器与分类器之间插入一个扩散去噪层，训练时
 | 表达质量 | 8 | 论文结构清晰，公式推导完整，消融和效率分析全面 |
 - **vs ATINTER**: ATINTER 用 T5 重写对抗文本，DiffuseDef 直接在表示空间操作更高效
 - **vs CV 中的 DiffPure**: DiffPure 对整个输入图像做扩散净化，DiffuseDef 只在最后一层隐状态做
-
-## 评分
-- 新颖性: ⭐⭐⭐⭐ 扩散去噪用于NLP对抗防御的思路新颖
-- 实验充分度: ⭐⭐⭐⭐ 3数据集+5种攻击+多基线+白盒+效率分析
-- 写作质量: ⭐⭐⭐⭐ 方法描述清晰，算法框图直观
-- 价值: ⭐⭐⭐⭐ 即插即用的防御方法，实用价值高
 
 <!-- RELATED:START -->
 

@@ -14,13 +14,17 @@ tags:
   - "Text-Image Alignment"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/rethinking_cross-modal_interaction_in_multimodal_diffusion_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/rethinking_cross-modal_interaction_in_multimodal_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Cross-Modal Interaction in Multimodal Diffusion Transformers
 
 **会议**: ICCV 2025  
 **arXiv**: [2506.07986](https://arxiv.org/abs/2506.07986)  
 **代码**: [https://github.com/Vchitect/TACA](https://github.com/Vchitect/TACA)  
 **领域**: 图像生成 / 扩散Transformer / 文图对齐  
-**关键词**: MM-DiT, Cross-Attention Suppression, Temperature Scaling, FLUX, SD3.5, Text-Image Alignment
+**关键词**: MM-DiT, Cross-Attention Suppression, Temperature Scaling, FLUX, SD3.5, Text-Image Alignment  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/rethinking_cross-modal_interaction_in_multimodal_diffusion_transformers/](https://papernotes.org/ICCV2025/image_generation/rethinking_cross-modal_interaction_in_multimodal_diffusion_transformers/)  
 
 ## 一句话总结
 分析发现 MM-DiT 架构（FLUX、SD3.5）中视觉与文本 token 数量不对称导致交叉注意力被抑制、且注意力权重对时间步不敏感，提出 TACA（Temperature-Adjusted Cross-modal Attention）通过温度缩放和时间步自适应调整重新平衡多模态交互，结合 LoRA 微调在 T2I-CompBench 上显著提升文图对齐（空间关系+16.4%、形状+5.9%），且几乎无额外计算开销。
@@ -32,14 +36,14 @@ tags:
 
 ### 两个核心问题
 
-#### 问题一：交叉注意力被抑制
+### 问题一：交叉注意力被抑制
 MM-DiT 的统一 softmax 中，视觉 token 数量远大于文本 token（如 FLUX 生成 1024×1024 时 $N_{vis}/N_{txt} = 4096/512 = 8$），导致视觉 token 对文本 token 的注意力概率被严重压低：
 
 $$P_{\text{vis-txt}}^{(i,j)} = \frac{e^{s_{ij}^{vt}/\tau}}{\sum_{k=1}^{N_{txt}} e^{s_{ik}^{vt}/\tau} + \sum_{k=1}^{N_{vis}} e^{s_{ik}^{vv}/\tau}} \approx \frac{e^{s_{ij}^{vt}/\tau}}{\sum_{k=1}^{N_{vis}} e^{s_{ik}^{vv}/\tau}}$$
 
 分母被大量视觉-视觉交互项主导，使文本引导信号被"淹没"。这与传统 cross-attention（分母只含文本 token）形成鲜明对比。
 
-#### 问题二：时间步不敏感的 QK 权重
+### 问题二：时间步不敏感的 QK 权重
 去噪初期（大 $t$）需要强文本引导建立全局布局，后期（小 $t$）侧重视觉细节。但 MM-DiT 的投影矩阵 $W^Q$、$W^K$ 在所有时间步共享，无法根据去噪阶段动态调整交叉注意力强度——初始步骤中 $s_{ik}^{vt}$ 并未获得相对于 $s_{ik}^{vv}$ 的更大权重。
 
 ### 关键观察

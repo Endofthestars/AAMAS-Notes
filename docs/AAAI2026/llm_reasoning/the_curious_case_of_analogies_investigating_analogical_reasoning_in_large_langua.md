@@ -13,19 +13,21 @@ tags:
   - "注意力干预"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_reasoning/the_curious_case_of_analogies_investigating_analogical_reasoning_in_large_langua/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/the_curious_case_of_analogies_investigating_analogical_reasoning_in_large_langua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Curious Case of Analogies: Investigating Analogical Reasoning in Large Language Models
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.20344](https://arxiv.org/abs/2511.20344)  
 **代码**: [dmis-lab/analogical-reasoning](https://github.com/dmis-lab/analogical-reasoning)  
 **领域**: LLM效率  
-**关键词**: 类比推理, 机制可解释性, 关系信息编码, 结构对齐, 注意力干预
+**关键词**: 类比推理, 机制可解释性, 关系信息编码, 结构对齐, 注意力干预  
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/the_curious_case_of_analogies_investigating_analogical_reasoning_in_large_langua/](https://papernotes.org/AAAI2026/llm_reasoning/the_curious_case_of_analogies_investigating_analogical_reasoning_in_large_langua/)  
 
 ## 一句话总结
 
 通过 Patchscopes、注意力屏蔽和线性探针等机制可解释性工具，系统揭示了 LLM 类比推理的内部机制：模型能在中上层有效编码关系信息，但**应用**关系信息到新实体是比**提取**更大的瓶颈；成功的类比推理与故事间强结构对齐相关联，失败则反映弱化或错位的对齐。
-
----
 
 ## 研究背景与动机
 
@@ -40,8 +42,6 @@ tags:
    - **故事类比**：考察在表面细节完全不同的叙事间建立结构对应的能力
 
 **核心研究问题**：LLM 如何提取实体间的关系并应用于预测？模型如何在语义差异巨大的上下文间建立结构对齐？这些机制与人类认知有何异同？
-
----
 
 ## 方法详解
 
